@@ -187,7 +187,13 @@ def create(remote=False, final=False):
             if name=='care':
                 return {'cards':[c for c in catalog() if c['id'] in s['saved'] and (s['opt'] or c['type']=='education')]}
             if name=='report':
-                return {'play':report(s['plays']),'example':report(s['history'])}
+                # 상담 권유 신호: 합성 시연 이력에서 반복 관찰(Q1·Q2)일 때만 True. 분류값(Q) 자체는 내보내지 않는다.
+                q=None
+                if not remote and s['history']:
+                    try: q=decide(s['history'],s['score'],datetime.fromisoformat(s['history'][-1]['started_at']))
+                    except Exception: q=None
+                return {'play':report(s['plays']),'example':report(s['history']),
+                        'consult':{'suggested':q in ('Q1','Q2'),'source':'example' if s['history'] else None}}
             fail(404)
 
     @app.post('/api/v1/{name:path}')
