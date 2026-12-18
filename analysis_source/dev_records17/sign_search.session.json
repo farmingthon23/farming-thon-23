@@ -1,0 +1,602 @@
+{
+ "schema_version": "0.2.0",
+ "session_id": "0c092673-4d53-4d4c-b996-887ffbe9b67f",
+ "child_id": "haneul01",
+ "grade": 2,
+ "game_id": "sign_search",
+ "domain": "attention",
+ "level": 3,
+ "form_id": "B",
+ "session_no_overall": 1,
+ "session_no_game": 1,
+ "started_at": "2026-12-18T17:08:53.403Z",
+ "duration_ms": 1165,
+ "status": "completed",
+ "device": {
+  "os": "Linux",
+  "screen_w_px": null,
+  "screen_h_px": null
+ },
+ "app_version": "0.1.0",
+ "motor_baseline_ms": 520,
+ "level_result": {
+  "passed": false,
+  "finished": true,
+  "hint_used": false,
+  "first_try_acc": 0.75,
+  "expected_trials": 8,
+  "played_trials": 8,
+  "pass_rule": "끝까지 + 힌트 0회 + 첫 시도 정답률 ≥ 0.8",
+  "level": 3,
+  "next_level": 3,
+  "max_level_cleared": false
+ },
+ "summary": {
+  "n_trials": 8,
+  "accuracy_rate": 0.75,
+  "rt_median_ms": 25,
+  "hint_rate": 0,
+  "max_load": 13,
+  "top_error_type": "false_alarm"
+ },
+ "trials": [
+  {
+   "trial_no": 1,
+   "item_id": "ss_B_P1",
+   "is_practice": true,
+   "level": 3,
+   "load": 6,
+   "load_unit": "objects",
+   "presented_at_ms": 36,
+   "input_enabled_at_ms": 36,
+   "rt_ms": 37,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "targets": 2,
+    "distractors": 4,
+    "target_icon": "🍎",
+    "time_limit_ms": 25000,
+    "hits": 2,
+    "misses": 0,
+    "false_alarms": 0,
+    "repeat_taps": 0,
+    "tap_log": [
+     {
+      "t_ms": 37,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     },
+     {
+      "t_ms": 51,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     }
+    ],
+    "miss_quadrants": [],
+    "acc_by_third": [
+     1,
+     null,
+     null
+    ],
+    "duration_ms": 52,
+    "hit_times_ms": [
+     37,
+     51
+    ]
+   }
+  },
+  {
+   "trial_no": 2,
+   "item_id": "ss_B_L03_01",
+   "is_practice": false,
+   "level": 3,
+   "load": 13,
+   "load_unit": "objects",
+   "presented_at_ms": 196,
+   "input_enabled_at_ms": 196,
+   "rt_ms": 34,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "targets": 3,
+    "distractors": 10,
+    "target_icon": "🐶",
+    "time_limit_ms": 25000,
+    "hits": 3,
+    "misses": 0,
+    "false_alarms": 0,
+    "repeat_taps": 0,
+    "tap_log": [
+     {
+      "t_ms": 34,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     },
+     {
+      "t_ms": 49,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     },
+     {
+      "t_ms": 64,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     }
+    ],
+    "miss_quadrants": [],
+    "acc_by_third": [
+     1,
+     null,
+     null
+    ],
+    "duration_ms": 64,
+    "hit_times_ms": [
+     34,
+     49,
+     64
+    ]
+   }
+  },
+  {
+   "trial_no": 3,
+   "item_id": "ss_B_L03_02",
+   "is_practice": false,
+   "level": 3,
+   "load": 13,
+   "load_unit": "objects",
+   "presented_at_ms": 325,
+   "input_enabled_at_ms": 325,
+   "rt_ms": 25,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "targets": 3,
+    "distractors": 10,
+    "target_icon": "🚗",
+    "time_limit_ms": 25000,
+    "hits": 3,
+    "misses": 0,
+    "false_alarms": 0,
+    "repeat_taps": 0,
+    "tap_log": [
+     {
+      "t_ms": 25,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     },
+     {
+      "t_ms": 40,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     },
+     {
+      "t_ms": 55,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     }
+    ],
+    "miss_quadrants": [],
+    "acc_by_third": [
+     1,
+     null,
+     null
+    ],
+    "duration_ms": 55,
+    "hit_times_ms": [
+     25,
+     40,
+     55
+    ]
+   }
+  },
+  {
+   "trial_no": 4,
+   "item_id": "ss_B_L03_03",
+   "is_practice": false,
+   "level": 3,
+   "load": 13,
+   "load_unit": "objects",
+   "presented_at_ms": 445,
+   "input_enabled_at_ms": 445,
+   "rt_ms": 26,
+   "is_correct_first": false,
+   "result": "correct_after_retry",
+   "wrong_count": 1,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [
+    "false_alarm"
+   ],
+   "extra": {
+    "targets": 3,
+    "distractors": 10,
+    "target_icon": "🌸",
+    "time_limit_ms": 25000,
+    "hits": 3,
+    "misses": 0,
+    "false_alarms": 1,
+    "repeat_taps": 0,
+    "tap_log": [
+     {
+      "t_ms": 10,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": false
+     },
+     {
+      "t_ms": 26,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     },
+     {
+      "t_ms": 41,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     },
+     {
+      "t_ms": 56,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     }
+    ],
+    "miss_quadrants": [],
+    "acc_by_third": [
+     0.75,
+     null,
+     null
+    ],
+    "duration_ms": 56,
+    "hit_times_ms": [
+     26,
+     41,
+     56
+    ]
+   }
+  },
+  {
+   "trial_no": 5,
+   "item_id": "ss_B_L03_04",
+   "is_practice": false,
+   "level": 3,
+   "load": 13,
+   "load_unit": "objects",
+   "presented_at_ms": 565,
+   "input_enabled_at_ms": 565,
+   "rt_ms": 25,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "targets": 3,
+    "distractors": 10,
+    "target_icon": "🛑",
+    "time_limit_ms": 25000,
+    "hits": 3,
+    "misses": 0,
+    "false_alarms": 0,
+    "repeat_taps": 0,
+    "tap_log": [
+     {
+      "t_ms": 25,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     },
+     {
+      "t_ms": 40,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     },
+     {
+      "t_ms": 55,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     }
+    ],
+    "miss_quadrants": [],
+    "acc_by_third": [
+     1,
+     null,
+     null
+    ],
+    "duration_ms": 55,
+    "hit_times_ms": [
+     25,
+     40,
+     55
+    ]
+   }
+  },
+  {
+   "trial_no": 6,
+   "item_id": "ss_B_L03_05",
+   "is_practice": false,
+   "level": 3,
+   "load": 13,
+   "load_unit": "objects",
+   "presented_at_ms": 685,
+   "input_enabled_at_ms": 685,
+   "rt_ms": 25,
+   "is_correct_first": false,
+   "result": "correct_after_retry",
+   "wrong_count": 1,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [
+    "false_alarm"
+   ],
+   "extra": {
+    "targets": 3,
+    "distractors": 10,
+    "target_icon": "⭐",
+    "time_limit_ms": 25000,
+    "hits": 3,
+    "misses": 0,
+    "false_alarms": 1,
+    "repeat_taps": 0,
+    "tap_log": [
+     {
+      "t_ms": 10,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": false
+     },
+     {
+      "t_ms": 25,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     },
+     {
+      "t_ms": 40,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     },
+     {
+      "t_ms": 55,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     }
+    ],
+    "miss_quadrants": [],
+    "acc_by_third": [
+     0.75,
+     null,
+     null
+    ],
+    "duration_ms": 55,
+    "hit_times_ms": [
+     25,
+     40,
+     55
+    ]
+   }
+  },
+  {
+   "trial_no": 7,
+   "item_id": "ss_B_L03_06",
+   "is_practice": false,
+   "level": 3,
+   "load": 13,
+   "load_unit": "objects",
+   "presented_at_ms": 805,
+   "input_enabled_at_ms": 805,
+   "rt_ms": 25,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "targets": 3,
+    "distractors": 10,
+    "target_icon": "🍎",
+    "time_limit_ms": 25000,
+    "hits": 3,
+    "misses": 0,
+    "false_alarms": 0,
+    "repeat_taps": 0,
+    "tap_log": [
+     {
+      "t_ms": 25,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     },
+     {
+      "t_ms": 40,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     },
+     {
+      "t_ms": 55,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     }
+    ],
+    "miss_quadrants": [],
+    "acc_by_third": [
+     1,
+     null,
+     null
+    ],
+    "duration_ms": 55,
+    "hit_times_ms": [
+     25,
+     40,
+     55
+    ]
+   }
+  },
+  {
+   "trial_no": 8,
+   "item_id": "ss_B_L03_07",
+   "is_practice": false,
+   "level": 3,
+   "load": 13,
+   "load_unit": "objects",
+   "presented_at_ms": 925,
+   "input_enabled_at_ms": 925,
+   "rt_ms": 26,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "targets": 3,
+    "distractors": 10,
+    "target_icon": "🐶",
+    "time_limit_ms": 25000,
+    "hits": 3,
+    "misses": 0,
+    "false_alarms": 0,
+    "repeat_taps": 0,
+    "tap_log": [
+     {
+      "t_ms": 26,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     },
+     {
+      "t_ms": 41,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     },
+     {
+      "t_ms": 56,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     }
+    ],
+    "miss_quadrants": [],
+    "acc_by_third": [
+     1,
+     null,
+     null
+    ],
+    "duration_ms": 56,
+    "hit_times_ms": [
+     26,
+     41,
+     56
+    ]
+   }
+  },
+  {
+   "trial_no": 9,
+   "item_id": "ss_B_L03_08",
+   "is_practice": false,
+   "level": 3,
+   "load": 13,
+   "load_unit": "objects",
+   "presented_at_ms": 1046,
+   "input_enabled_at_ms": 1046,
+   "rt_ms": 24,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "targets": 3,
+    "distractors": 10,
+    "target_icon": "🚗",
+    "time_limit_ms": 25000,
+    "hits": 3,
+    "misses": 0,
+    "false_alarms": 0,
+    "repeat_taps": 0,
+    "tap_log": [
+     {
+      "t_ms": 24,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     },
+     {
+      "t_ms": 39,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     },
+     {
+      "t_ms": 54,
+      "x": -0.554,
+      "y": -0.212,
+      "is_target": true
+     }
+    ],
+    "miss_quadrants": [],
+    "acc_by_third": [
+     1,
+     null,
+     null
+    ],
+    "duration_ms": 54,
+    "hit_times_ms": [
+     24,
+     39,
+     54
+    ]
+   }
+  }
+ ]
+}

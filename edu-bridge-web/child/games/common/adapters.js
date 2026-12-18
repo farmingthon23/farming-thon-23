@@ -22,14 +22,14 @@
     }catch(e){ console.warn('[edu] event bus error', e); }
     // 이벤트 버스와 상관없이 화면 안에서도 들을 수 있게 같은 이벤트를 문서에 한 번 더 보낸다 (확인용)
     try{ document.dispatchEvent(new CustomEvent('edu-game-event', {detail: detail})); }catch(e){}
-    (window.__EDU_EVENTS = window.__EDU_EVENTS || []).push(detail);
+    
     // 통합 화면(child/play)의 iframe 안에서 열렸다면, 게임이 끝났다는 사실만 바깥 화면에 알려 준다 (진행 n/10 자동 체크용).
     // 점수·정답률 같은 내용은 보내지 않는다. 끝까지 했는지(finished)만 보낸다.
     try{
       if(type === 'game_end' && window.parent && window.parent !== window){
         const lr = payload && payload.session && payload.session.level_result;
         window.parent.postMessage({source: 'edu-game', type: 'game_end', game_id: payload.game_id,
-          status: payload.status, finished: !!(lr && lr.finished)}, '*');
+          status: payload.status, finished: !!(lr && lr.finished)}, location.origin);
       }
     }catch(e){}
   }
@@ -37,6 +37,8 @@
   // ---- 2) 지금 게임하는 아이 -----------------------------------------
   // 로그인 정보 입력은 다른 담당(auth/, shared/session.js)이다. 여기서는 아이 코드와 학년만 읽는다.
   function getChild(){
+    if(window.BridgeUser && BridgeUser.role === "child") return {child_id:BridgeUser.child,grade:BridgeUser.grade};
+    if(window.EDU_CONFIG && !EDU_CONFIG.USE_MOCK) throw Error("아동 인증 필요");
     try{
       const s = window.EduSession || window.session;
       if(s){
@@ -71,6 +73,7 @@
     let p = null;
     try{ p = JSON.parse(localStorage.getItem(key(child.child_id)) || 'null'); }catch(e){}
     if(!p) p = emptyProgress(child);
+    if(window.BridgeUser){p.runs_total=BridgeUser.runs;p.runs_game=BridgeUser.counts||{};}
     p.child_id = child.child_id; p.grade = child.grade;
     if(p.stars == null) p.stars = 0;
     if(!p.cleared) p.cleared = {};

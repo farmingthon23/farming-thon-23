@@ -23,7 +23,7 @@
         <h2 id="pl-title" class="e-w7" style="margin:0 0 24px;font-size:1.25rem">로그인</h2>
         <form id="login-form" novalidate>
           <div class="e-field">
-            <label class="e-label" for="login-nickname">보호자 닉네임</label>
+            <label class="e-label" for="login-nickname">보호자 이메일</label>
             <input class="e-input" id="login-nickname" type="text" maxlength="20" autocomplete="nickname" placeholder="예: 하늘맘" aria-describedby="err-nickname">
             <p class="e-error" id="err-nickname"></p>
           </div>
@@ -39,7 +39,7 @@
           <p class="e-error" id="login-error" role="alert"></p>
           <div class="e-auth__actions">
             <button class="e-btn e-btn--primary e-btn--block" type="submit">로그인</button>
-            <button class="e-btn e-btn--line e-btn--block" id="login-demo" type="button">데모로 둘러보기</button>
+            <button class="e-btn e-btn--line e-btn--block" id="login-demo" type="button">테스트 계정 만들기</button>
           </div>
         </form>
       </section>
@@ -60,20 +60,20 @@
       var errorBox = document.getElementById("login-error");
       var FEED = "../parent/feed/index.html";
 
-      form.addEventListener("submit", function (event) {
+      form.addEventListener("submit", async function (event) {
         event.preventDefault();
         errorBox.textContent = "";
 
         // 빈칸 오류: 비어 있는 칸마다 안내하고 로그인하지 않는다.
         var filled = EduAuthUi.validateRequired([
-          { id: "login-nickname", errId: "err-nickname", message: "보호자 닉네임을 입력해 주세요." },
+          { id: "login-nickname", errId: "err-nickname", message: "보호자 이메일을 입력해 주세요." },
           { id: "login-password", errId: "err-password", message: "비밀번호를 입력해 주세요." }
         ]);
         if (!filled) return;
 
         if (!EDU_CONFIG.USE_MOCK) {
           // TODO(USE_MOCK=false): HTTPS 로 EDU_CONFIG.API_BASE_URL 의 로그인 API 에 보낸다. 비밀번호는 브라우저에 저장하지 않는다.
-          errorBox.textContent = "실제 API 로그인은 아직 연결되지 않았습니다. (USE_MOCK=true 에서 사용하세요)";
+          try {await BridgeApi('auth/parent-login',{email:nickname.value,password:document.getElementById('login-password').value});location.href=FEED;}catch(e){errorBox.textContent='로그인 정보를 확인하세요.';}
           return;
         }
 
@@ -88,7 +88,7 @@
 
       // Show Preview 용 데모: 입력 없이 데모 세션(demo-child)으로 메인을 연다.
       document.getElementById("login-demo").addEventListener("click", function () {
-        location.href = FEED;
+        location.href = "./parent-signup.html";
       });
     })();
   </script>

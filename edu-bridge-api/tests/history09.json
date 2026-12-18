@@ -1,0 +1,1782 @@
+[
+  {
+    "schema_version": "0.2.0",
+    "synthetic": true,
+    "session_id": "9ab3ec18-b503-1862-d80f-82a81512ac51",
+    "child_id": "example09",
+    "grade": 3,
+    "game_id": "seq_tap",
+    "domain": "working_memory",
+    "started_at": "2026-12-19T09:00:00+09:00",
+    "duration_ms": 25633,
+    "level": 1,
+    "form_id": "A",
+    "session_no_overall": 1,
+    "session_no_game": 1,
+    "status": "completed",
+    "stopped_early": false,
+    "device": {
+      "os": "synthetic"
+    },
+    "app_version": "synthetic09",
+    "motor_baseline_ms": null,
+    "summary": {},
+    "level_result": {
+      "passed": false,
+      "finished": true,
+      "expected_trials": 10,
+      "played_trials": 10,
+      "next_level": 1,
+      "first_try_acc": 0.4
+    },
+    "trials": [
+      {
+        "trial_no": 1,
+        "item_id": "seq_tap-A-1-1",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 0,
+        "input_enabled_at_ms": 1000,
+        "rt_ms": 1415,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            9,
+            5
+          ],
+          "direction": "forward",
+          "input_seq": [
+            5,
+            9
+          ],
+          "synthetic_target": [
+            9,
+            5
+          ],
+          "synthetic_submission": [
+            5,
+            9
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 2,
+        "item_id": "seq_tap-A-1-2",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 2515,
+        "input_enabled_at_ms": 3515,
+        "rt_ms": 1226,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            7,
+            2
+          ],
+          "direction": "forward",
+          "input_seq": [
+            2,
+            7
+          ],
+          "synthetic_target": [
+            7,
+            2
+          ],
+          "synthetic_submission": [
+            2,
+            7
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 3,
+        "item_id": "seq_tap-A-1-3",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 4841,
+        "input_enabled_at_ms": 5841,
+        "rt_ms": 1540,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            1,
+            5
+          ],
+          "direction": "forward",
+          "input_seq": [
+            5,
+            1
+          ],
+          "synthetic_target": [
+            1,
+            5
+          ],
+          "synthetic_submission": [
+            5,
+            1
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 4,
+        "item_id": "seq_tap-A-1-4",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 7481,
+        "input_enabled_at_ms": 8481,
+        "rt_ms": 1476,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            1,
+            9
+          ],
+          "direction": "forward",
+          "input_seq": [
+            9,
+            1
+          ],
+          "synthetic_target": [
+            1,
+            9
+          ],
+          "synthetic_submission": [
+            9,
+            1
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 5,
+        "item_id": "seq_tap-A-1-5",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 10057,
+        "input_enabled_at_ms": 11057,
+        "rt_ms": 1136,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            5,
+            2
+          ],
+          "direction": "forward",
+          "input_seq": [
+            2,
+            5
+          ],
+          "synthetic_target": [
+            5,
+            2
+          ],
+          "synthetic_submission": [
+            2,
+            5
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 6,
+        "item_id": "seq_tap-A-1-6",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 12293,
+        "input_enabled_at_ms": 13293,
+        "rt_ms": 1165,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            5,
+            3
+          ],
+          "direction": "forward",
+          "input_seq": [
+            3,
+            5
+          ],
+          "synthetic_target": [
+            5,
+            3
+          ],
+          "synthetic_submission": [
+            3,
+            5
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 7,
+        "item_id": "seq_tap-A-1-7",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 14558,
+        "input_enabled_at_ms": 15558,
+        "rt_ms": 1251,
+        "is_correct_first": true,
+        "result": "correct_first",
+        "wrong_count": 0,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [],
+        "extra": {
+          "target_seq": [
+            2,
+            5
+          ],
+          "direction": "forward",
+          "input_seq": [
+            2,
+            5
+          ],
+          "synthetic_target": [
+            2,
+            5
+          ],
+          "synthetic_submission": [
+            2,
+            5
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 8,
+        "item_id": "seq_tap-A-1-8",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 16909,
+        "input_enabled_at_ms": 17909,
+        "rt_ms": 1425,
+        "is_correct_first": true,
+        "result": "correct_first",
+        "wrong_count": 0,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [],
+        "extra": {
+          "target_seq": [
+            1,
+            9
+          ],
+          "direction": "forward",
+          "input_seq": [
+            1,
+            9
+          ],
+          "synthetic_target": [
+            1,
+            9
+          ],
+          "synthetic_submission": [
+            1,
+            9
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 9,
+        "item_id": "seq_tap-A-1-9",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 19434,
+        "input_enabled_at_ms": 20434,
+        "rt_ms": 2195,
+        "is_correct_first": true,
+        "result": "correct_first",
+        "wrong_count": 0,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [],
+        "extra": {
+          "target_seq": [
+            2,
+            5
+          ],
+          "direction": "forward",
+          "input_seq": [
+            2,
+            5
+          ],
+          "synthetic_target": [
+            2,
+            5
+          ],
+          "synthetic_submission": [
+            2,
+            5
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 10,
+        "item_id": "seq_tap-A-1-10",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 22729,
+        "input_enabled_at_ms": 23729,
+        "rt_ms": 1804,
+        "is_correct_first": true,
+        "result": "correct_first",
+        "wrong_count": 0,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [],
+        "extra": {
+          "target_seq": [
+            9,
+            4
+          ],
+          "direction": "forward",
+          "input_seq": [
+            9,
+            4
+          ],
+          "synthetic_target": [
+            9,
+            4
+          ],
+          "synthetic_submission": [
+            9,
+            4
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "0.2.0",
+    "synthetic": true,
+    "session_id": "310694cc-4701-d078-f278-f5ae17d697d0",
+    "child_id": "example09",
+    "grade": 3,
+    "game_id": "digit_back",
+    "domain": "working_memory",
+    "started_at": "2026-12-19T10:00:00+09:00",
+    "duration_ms": 24950,
+    "level": 1,
+    "form_id": "B",
+    "session_no_overall": 2,
+    "session_no_game": 1,
+    "status": "completed",
+    "stopped_early": false,
+    "device": {
+      "os": "synthetic"
+    },
+    "app_version": "synthetic09",
+    "motor_baseline_ms": null,
+    "summary": {},
+    "level_result": {
+      "passed": false,
+      "finished": true,
+      "expected_trials": 10,
+      "played_trials": 10,
+      "next_level": 1,
+      "first_try_acc": 0.4
+    },
+    "trials": [
+      {
+        "trial_no": 1,
+        "item_id": "digit_back-B-1-1",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 0,
+        "input_enabled_at_ms": 1000,
+        "rt_ms": 1172,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            9,
+            5
+          ],
+          "direction": "backward",
+          "input_seq": [
+            9,
+            5
+          ],
+          "synthetic_target": [
+            5,
+            9
+          ],
+          "synthetic_submission": [
+            9,
+            5
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 2,
+        "item_id": "digit_back-B-1-2",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 2272,
+        "input_enabled_at_ms": 3272,
+        "rt_ms": 1133,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            6,
+            3
+          ],
+          "direction": "backward",
+          "input_seq": [
+            6,
+            3
+          ],
+          "synthetic_target": [
+            3,
+            6
+          ],
+          "synthetic_submission": [
+            6,
+            3
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 3,
+        "item_id": "digit_back-B-1-3",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 4505,
+        "input_enabled_at_ms": 5505,
+        "rt_ms": 1682,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            7,
+            4
+          ],
+          "direction": "backward",
+          "input_seq": [
+            7,
+            4
+          ],
+          "synthetic_target": [
+            4,
+            7
+          ],
+          "synthetic_submission": [
+            7,
+            4
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 4,
+        "item_id": "digit_back-B-1-4",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 7287,
+        "input_enabled_at_ms": 8287,
+        "rt_ms": 1352,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            9,
+            1
+          ],
+          "direction": "backward",
+          "input_seq": [
+            9,
+            1
+          ],
+          "synthetic_target": [
+            1,
+            9
+          ],
+          "synthetic_submission": [
+            9,
+            1
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 5,
+        "item_id": "digit_back-B-1-5",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 9739,
+        "input_enabled_at_ms": 10739,
+        "rt_ms": 1426,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            9,
+            4
+          ],
+          "direction": "backward",
+          "input_seq": [
+            9,
+            4
+          ],
+          "synthetic_target": [
+            4,
+            9
+          ],
+          "synthetic_submission": [
+            9,
+            4
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 6,
+        "item_id": "digit_back-B-1-6",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 12265,
+        "input_enabled_at_ms": 13265,
+        "rt_ms": 1531,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            2,
+            8
+          ],
+          "direction": "backward",
+          "input_seq": [
+            2,
+            8
+          ],
+          "synthetic_target": [
+            8,
+            2
+          ],
+          "synthetic_submission": [
+            2,
+            8
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 7,
+        "item_id": "digit_back-B-1-7",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 14896,
+        "input_enabled_at_ms": 15896,
+        "rt_ms": 1274,
+        "is_correct_first": true,
+        "result": "correct_first",
+        "wrong_count": 0,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [],
+        "extra": {
+          "target_seq": [
+            7,
+            3
+          ],
+          "direction": "backward",
+          "input_seq": [
+            3,
+            7
+          ],
+          "synthetic_target": [
+            3,
+            7
+          ],
+          "synthetic_submission": [
+            3,
+            7
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 8,
+        "item_id": "digit_back-B-1-8",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 17270,
+        "input_enabled_at_ms": 18270,
+        "rt_ms": 1438,
+        "is_correct_first": true,
+        "result": "correct_first",
+        "wrong_count": 0,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [],
+        "extra": {
+          "target_seq": [
+            4,
+            1
+          ],
+          "direction": "backward",
+          "input_seq": [
+            1,
+            4
+          ],
+          "synthetic_target": [
+            1,
+            4
+          ],
+          "synthetic_submission": [
+            1,
+            4
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 9,
+        "item_id": "digit_back-B-1-9",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 19808,
+        "input_enabled_at_ms": 20808,
+        "rt_ms": 1762,
+        "is_correct_first": true,
+        "result": "correct_first",
+        "wrong_count": 0,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [],
+        "extra": {
+          "target_seq": [
+            5,
+            2
+          ],
+          "direction": "backward",
+          "input_seq": [
+            2,
+            5
+          ],
+          "synthetic_target": [
+            2,
+            5
+          ],
+          "synthetic_submission": [
+            2,
+            5
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 10,
+        "item_id": "digit_back-B-1-10",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 22670,
+        "input_enabled_at_ms": 23670,
+        "rt_ms": 1180,
+        "is_correct_first": true,
+        "result": "correct_first",
+        "wrong_count": 0,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [],
+        "extra": {
+          "target_seq": [
+            7,
+            4
+          ],
+          "direction": "backward",
+          "input_seq": [
+            4,
+            7
+          ],
+          "synthetic_target": [
+            4,
+            7
+          ],
+          "synthetic_submission": [
+            4,
+            7
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "0.2.0",
+    "synthetic": true,
+    "session_id": "fc5e72e7-9991-490e-d3f8-502a806ef4e9",
+    "child_id": "example09",
+    "grade": 3,
+    "game_id": "seq_tap",
+    "domain": "working_memory",
+    "started_at": "2026-12-20T09:00:00+09:00",
+    "duration_ms": 26411,
+    "level": 1,
+    "form_id": "C",
+    "session_no_overall": 3,
+    "session_no_game": 2,
+    "status": "completed",
+    "stopped_early": false,
+    "device": {
+      "os": "synthetic"
+    },
+    "app_version": "synthetic09",
+    "motor_baseline_ms": null,
+    "summary": {},
+    "level_result": {
+      "passed": false,
+      "finished": true,
+      "expected_trials": 10,
+      "played_trials": 10,
+      "next_level": 1,
+      "first_try_acc": 0.4
+    },
+    "trials": [
+      {
+        "trial_no": 1,
+        "item_id": "seq_tap-C-1-1",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 0,
+        "input_enabled_at_ms": 1000,
+        "rt_ms": 1493,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            2,
+            9
+          ],
+          "direction": "forward",
+          "input_seq": [
+            9,
+            2
+          ],
+          "synthetic_target": [
+            2,
+            9
+          ],
+          "synthetic_submission": [
+            9,
+            2
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 2,
+        "item_id": "seq_tap-C-1-2",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 2593,
+        "input_enabled_at_ms": 3593,
+        "rt_ms": 1745,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            5,
+            6
+          ],
+          "direction": "forward",
+          "input_seq": [
+            6,
+            5
+          ],
+          "synthetic_target": [
+            5,
+            6
+          ],
+          "synthetic_submission": [
+            6,
+            5
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 3,
+        "item_id": "seq_tap-C-1-3",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 5438,
+        "input_enabled_at_ms": 6438,
+        "rt_ms": 1991,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            3,
+            9
+          ],
+          "direction": "forward",
+          "input_seq": [
+            9,
+            3
+          ],
+          "synthetic_target": [
+            3,
+            9
+          ],
+          "synthetic_submission": [
+            9,
+            3
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 4,
+        "item_id": "seq_tap-C-1-4",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 8529,
+        "input_enabled_at_ms": 9529,
+        "rt_ms": 1493,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 1,
+        "hint_level_max": 1,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            2,
+            4
+          ],
+          "direction": "forward",
+          "input_seq": [
+            4,
+            2
+          ],
+          "synthetic_target": [
+            2,
+            4
+          ],
+          "synthetic_submission": [
+            4,
+            2
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": 400
+        }
+      },
+      {
+        "trial_no": 5,
+        "item_id": "seq_tap-C-1-5",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 11522,
+        "input_enabled_at_ms": 12522,
+        "rt_ms": 928,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            8,
+            6
+          ],
+          "direction": "forward",
+          "input_seq": [
+            6,
+            8
+          ],
+          "synthetic_target": [
+            8,
+            6
+          ],
+          "synthetic_submission": [
+            6,
+            8
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 6,
+        "item_id": "seq_tap-C-1-6",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 13550,
+        "input_enabled_at_ms": 14550,
+        "rt_ms": 1610,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            5,
+            6
+          ],
+          "direction": "forward",
+          "input_seq": [
+            6,
+            5
+          ],
+          "synthetic_target": [
+            5,
+            6
+          ],
+          "synthetic_submission": [
+            6,
+            5
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 7,
+        "item_id": "seq_tap-C-1-7",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 16260,
+        "input_enabled_at_ms": 17260,
+        "rt_ms": 1279,
+        "is_correct_first": true,
+        "result": "correct_first",
+        "wrong_count": 0,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [],
+        "extra": {
+          "target_seq": [
+            4,
+            9
+          ],
+          "direction": "forward",
+          "input_seq": [
+            4,
+            9
+          ],
+          "synthetic_target": [
+            4,
+            9
+          ],
+          "synthetic_submission": [
+            4,
+            9
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 8,
+        "item_id": "seq_tap-C-1-8",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 18639,
+        "input_enabled_at_ms": 19639,
+        "rt_ms": 1353,
+        "is_correct_first": true,
+        "result": "correct_first",
+        "wrong_count": 0,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [],
+        "extra": {
+          "target_seq": [
+            2,
+            8
+          ],
+          "direction": "forward",
+          "input_seq": [
+            2,
+            8
+          ],
+          "synthetic_target": [
+            2,
+            8
+          ],
+          "synthetic_submission": [
+            2,
+            8
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 9,
+        "item_id": "seq_tap-C-1-9",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 21092,
+        "input_enabled_at_ms": 22092,
+        "rt_ms": 1572,
+        "is_correct_first": true,
+        "result": "correct_first",
+        "wrong_count": 0,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [],
+        "extra": {
+          "target_seq": [
+            7,
+            5
+          ],
+          "direction": "forward",
+          "input_seq": [
+            7,
+            5
+          ],
+          "synthetic_target": [
+            7,
+            5
+          ],
+          "synthetic_submission": [
+            7,
+            5
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 10,
+        "item_id": "seq_tap-C-1-10",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "cells",
+        "presented_at_ms": 23764,
+        "input_enabled_at_ms": 24764,
+        "rt_ms": 1547,
+        "is_correct_first": true,
+        "result": "correct_first",
+        "wrong_count": 0,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [],
+        "extra": {
+          "target_seq": [
+            6,
+            3
+          ],
+          "direction": "forward",
+          "input_seq": [
+            6,
+            3
+          ],
+          "synthetic_target": [
+            6,
+            3
+          ],
+          "synthetic_submission": [
+            6,
+            3
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      }
+    ]
+  },
+  {
+    "schema_version": "0.2.0",
+    "synthetic": true,
+    "session_id": "1d9c98bc-1c6c-8c36-8cce-2c665f2b49a4",
+    "child_id": "example09",
+    "grade": 3,
+    "game_id": "digit_back",
+    "domain": "working_memory",
+    "started_at": "2026-12-20T10:00:00+09:00",
+    "duration_ms": 27243,
+    "level": 1,
+    "form_id": "C",
+    "session_no_overall": 4,
+    "session_no_game": 2,
+    "status": "completed",
+    "stopped_early": false,
+    "device": {
+      "os": "synthetic"
+    },
+    "app_version": "synthetic09",
+    "motor_baseline_ms": null,
+    "summary": {},
+    "level_result": {
+      "passed": false,
+      "finished": true,
+      "expected_trials": 10,
+      "played_trials": 10,
+      "next_level": 1,
+      "first_try_acc": 0.4
+    },
+    "trials": [
+      {
+        "trial_no": 1,
+        "item_id": "digit_back-C-1-1",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 0,
+        "input_enabled_at_ms": 1000,
+        "rt_ms": 1514,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            2,
+            3
+          ],
+          "direction": "backward",
+          "input_seq": [
+            2,
+            3
+          ],
+          "synthetic_target": [
+            3,
+            2
+          ],
+          "synthetic_submission": [
+            2,
+            3
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 2,
+        "item_id": "digit_back-C-1-2",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 2614,
+        "input_enabled_at_ms": 3614,
+        "rt_ms": 1591,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            1,
+            4
+          ],
+          "direction": "backward",
+          "input_seq": [
+            1,
+            4
+          ],
+          "synthetic_target": [
+            4,
+            1
+          ],
+          "synthetic_submission": [
+            1,
+            4
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 3,
+        "item_id": "digit_back-C-1-3",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 5305,
+        "input_enabled_at_ms": 6305,
+        "rt_ms": 1290,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            6,
+            3
+          ],
+          "direction": "backward",
+          "input_seq": [
+            6,
+            3
+          ],
+          "synthetic_target": [
+            3,
+            6
+          ],
+          "synthetic_submission": [
+            6,
+            3
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 4,
+        "item_id": "digit_back-C-1-4",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 7695,
+        "input_enabled_at_ms": 8695,
+        "rt_ms": 2024,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            6,
+            7
+          ],
+          "direction": "backward",
+          "input_seq": [
+            6,
+            7
+          ],
+          "synthetic_target": [
+            7,
+            6
+          ],
+          "synthetic_submission": [
+            6,
+            7
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 5,
+        "item_id": "digit_back-C-1-5",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 10819,
+        "input_enabled_at_ms": 11819,
+        "rt_ms": 1775,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            4,
+            3
+          ],
+          "direction": "backward",
+          "input_seq": [
+            4,
+            3
+          ],
+          "synthetic_target": [
+            3,
+            4
+          ],
+          "synthetic_submission": [
+            4,
+            3
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 6,
+        "item_id": "digit_back-C-1-6",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 13694,
+        "input_enabled_at_ms": 14694,
+        "rt_ms": 1921,
+        "is_correct_first": false,
+        "result": "wrong",
+        "wrong_count": 1,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [
+          "swap"
+        ],
+        "extra": {
+          "target_seq": [
+            9,
+            6
+          ],
+          "direction": "backward",
+          "input_seq": [
+            9,
+            6
+          ],
+          "synthetic_target": [
+            6,
+            9
+          ],
+          "synthetic_submission": [
+            9,
+            6
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 7,
+        "item_id": "digit_back-C-1-7",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 16715,
+        "input_enabled_at_ms": 17715,
+        "rt_ms": 1738,
+        "is_correct_first": true,
+        "result": "correct_first",
+        "wrong_count": 0,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [],
+        "extra": {
+          "target_seq": [
+            6,
+            2
+          ],
+          "direction": "backward",
+          "input_seq": [
+            2,
+            6
+          ],
+          "synthetic_target": [
+            2,
+            6
+          ],
+          "synthetic_submission": [
+            2,
+            6
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 8,
+        "item_id": "digit_back-C-1-8",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 19553,
+        "input_enabled_at_ms": 20553,
+        "rt_ms": 1377,
+        "is_correct_first": true,
+        "result": "correct_first",
+        "wrong_count": 0,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [],
+        "extra": {
+          "target_seq": [
+            8,
+            1
+          ],
+          "direction": "backward",
+          "input_seq": [
+            1,
+            8
+          ],
+          "synthetic_target": [
+            1,
+            8
+          ],
+          "synthetic_submission": [
+            1,
+            8
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 9,
+        "item_id": "digit_back-C-1-9",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 22030,
+        "input_enabled_at_ms": 23030,
+        "rt_ms": 1277,
+        "is_correct_first": true,
+        "result": "correct_first",
+        "wrong_count": 0,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [],
+        "extra": {
+          "target_seq": [
+            3,
+            8
+          ],
+          "direction": "backward",
+          "input_seq": [
+            8,
+            3
+          ],
+          "synthetic_target": [
+            8,
+            3
+          ],
+          "synthetic_submission": [
+            8,
+            3
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      },
+      {
+        "trial_no": 10,
+        "item_id": "digit_back-C-1-10",
+        "is_practice": false,
+        "level": 1,
+        "load": 2,
+        "load_unit": "digits",
+        "presented_at_ms": 24407,
+        "input_enabled_at_ms": 25407,
+        "rt_ms": 1736,
+        "is_correct_first": true,
+        "result": "correct_first",
+        "wrong_count": 0,
+        "hint_count": 0,
+        "hint_level_max": 0,
+        "retry_count": 0,
+        "rt_after_help_ms": null,
+        "error_type": [],
+        "extra": {
+          "target_seq": [
+            8,
+            7
+          ],
+          "direction": "backward",
+          "input_seq": [
+            7,
+            8
+          ],
+          "synthetic_target": [
+            7,
+            8
+          ],
+          "synthetic_submission": [
+            7,
+            8
+          ],
+          "synthetic_retry_submission": null,
+          "synthetic_hint_ms": null
+        }
+      }
+    ]
+  }
+]

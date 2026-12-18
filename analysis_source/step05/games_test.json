@@ -1,0 +1,25 @@
+{
+  "status": "temporary_not_team_contract",
+  "games": [
+    {
+      "game_id": "DEMO",
+      "variant_id": "A",
+      "hint_allowed": true,
+      "retry_allowed": true,
+      "observable_errors": [
+        "sequence_confusion"
+      ],
+      "task_rule": "시험용 순서 맞추기: 제시된 순서와 제출 순서가 다르면 순서 혼동"
+    },
+    {
+      "game_id": "DEMO",
+      "variant_id": "B",
+      "hint_allowed": false,
+      "retry_allowed": false,
+      "observable_errors": [
+        "sequence_confusion"
+      ],
+      "task_rule": "동일 시험 과제, 도움 기능 없음"
+    }
+  ]
+}
