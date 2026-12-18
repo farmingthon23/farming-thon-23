@@ -75,17 +75,18 @@ python -m http.server 5500
 # http://localhost:5500/
 ```
 
-**지도 화면(`parent/map/`)은 3000 또는 5500 포트(카카오 등록 도메인)로 여세요.** 카카오 JavaScript SDK 도메인에 `http://127.0.0.1:3000`, `http://localhost:3000`, `http://127.0.0.1:5500`, `http://localhost:5500`이 등록되어 있어야 지도가 뜹니다. 다른 포트로 열면 SDK 로딩이 실패해 목록 전용 모드가 됩니다.
+**지도 화면(`parent/map/`): 로컬은 3000 또는 5500 포트, 배포는 GitHub Pages 주소로 여세요.** 카카오 JavaScript SDK 도메인에 등록된 주소에서만 지도가 뜹니다. 등록되지 않은 포트나 주소로 열면 SDK 로딩이 실패해 목록 전용 모드가 됩니다.
 
-- 저장소 루트(`edu-bridge-web/`의 한 단계 위)에서 `python -m http.server 3000` → `http://127.0.0.1:3000/edu-bridge-web/parent/map/index.html`
-- 또는 `edu-bridge-web/`에서 `python -m http.server 5500` → `http://127.0.0.1:5500/parent/map/index.html`
-- 또는 VS Code Live Server 포트를 3000 또는 5500으로 설정해 열기 (서빙 루트에 따라 주소의 `/edu-bridge-web` 앞부분이 달라집니다.)
+- **로컬 3000:** 저장소 루트(`edu-bridge-web/`의 한 단계 위)에서 `python -m http.server 3000` → `http://127.0.0.1:3000/edu-bridge-web/parent/map/index.html`
+- **로컬 5500:** `edu-bridge-web/`에서 `python -m http.server 5500` → `http://127.0.0.1:5500/parent/map/index.html`
+- **VS Code Live Server:** 포트를 3000 또는 5500으로 설정해 열기 (서빙 루트에 따라 주소의 `/edu-bridge-web` 앞부분이 달라집니다.)
+- **배포:** GitHub Pages 주소(`https://<user>.github.io/<repo>/parent/map/index.html`)로 엽니다. 이 주소의 출처(`https://<user>.github.io`)가 카카오 JavaScript SDK 도메인에 등록되어 있어야 합니다.
 
 지도 핀이 안 뜨면 주소 끝에 `?debug=1`을 붙여 진단 패널로 원인을 확인하세요. (키 값과 좌표는 표시하지 않습니다.)
 
 ## 우리 동네 교육기관 지도 (`parent/map/`)
 
-### 1) 카카오맵 설정 (로컬 전용, JavaScript 키만 사용)
+### 1) 카카오맵 설정 (JavaScript 키만 사용, 개발·배포 공용)
 
 REST 키는 쓰지 않습니다. 좌표·주소 검색은 브라우저에서 카카오맵 JavaScript SDK(`libraries=services,clusterer`)로 **페이지가 열릴 때 실시간으로만** 하고, 결과는 메모리에만 두며 localStorage·sessionStorage·파일에 저장하지 않습니다.
 
@@ -95,10 +96,11 @@ REST 키는 쓰지 않습니다. 좌표·주소 검색은 브라우저에서 카
    - `http://localhost:3000`
    - `http://127.0.0.1:5500`
    - `http://localhost:5500`
-3. `parent/map/kakao-config.example.js`를 같은 폴더에 `kakao-config.js`로 복사하고 `JS_KEY`에 **JavaScript 키**를 넣습니다. `kakao-config.js`는 `.gitignore` 대상이라 커밋되지 않습니다.
+   - 배포 주소: `https://<user>.github.io` (GitHub Pages 출처)
+3. **개발·배포 공용 JS 키 포함(카카오 등록 도메인에서만 동작).** `parent/map/kakao-config.js`에 JavaScript 키가 들어 있고 저장소에 함께 커밋됩니다. `kakao-config.example.js`는 키가 빈 예시 파일입니다. JavaScript 키는 브라우저에 노출되는 값이라, 등록한 도메인이 아닌 곳에서는 동작하지 않는 것으로 보호합니다. 따라서 **카카오 개발자 콘솔의 도메인 등록을 반드시 유지**하고, REST 키·Admin 키 같은 비공개 키는 이 파일에 넣지 마세요.
 4. 키 파일이 없거나 SDK 로딩에 실패하면 지도 없이 **목록 전용 모드**로 동작합니다. (목록·필터·상세 안내는 그대로 사용 가능)
 
-실행 방법과 지도 화면 주소는 위의 "로컬 실행"을 따르세요. 내 위치(geolocation)는 `localhost`/`127.0.0.1`에서는 동작하지만, **배포할 때는 HTTPS가 필요**합니다. 키 파일은 커밋하지 않으므로 GitHub Pages 배포본에서는 지도가 뜨지 않고 목록 전용 모드가 됩니다. (배포 방식은 추후 결정)
+실행 방법과 지도 화면 주소는 위의 "로컬 실행"을 따르세요. 내 위치(geolocation)는 `localhost`/`127.0.0.1`에서는 동작하지만, **배포할 때는 HTTPS가 필요**합니다. GitHub Pages는 HTTPS이므로 위치 기능도 그대로 동작합니다.
 
 ### 2) 기관 데이터 만들기 (한 번만 실행)
 
@@ -144,7 +146,7 @@ python scripts/build-institutions.py
 ## 알려진 제한
 
 - PWA 아이콘은 파일 수 최소화를 위해 아직 포함하지 않았습니다. 추후 `manifest.json`에 추가하세요.
-- 지도(`parent/map`)는 카카오 JavaScript 키 파일(`kakao-config.js`)이 있을 때만 표시됩니다. 없으면 목록 전용 모드입니다. 길찾기는 카카오맵 링크로 새 창을 엽니다.
+- 지도(`parent/map`)는 카카오 JavaScript 키(`kakao-config.js`)가 있고, 현재 주소가 카카오에 등록된 도메인일 때만 표시됩니다. 그렇지 않으면 목록 전용 모드입니다. 길찾기는 카카오맵 링크로 새 창을 엽니다.
 - 좌표는 저장하지 않고 열 때마다 실시간으로 찾으므로, 목록이 먼저 나오고 위치는 잠시 뒤 채워집니다. 못 찾은 장소는 "지도 위치 확인 중"으로 목록에만 표시됩니다.
 - 푸터의 개인정보처리방침·아동 개인정보 보호 정책·이용약관·데이터 출처 링크는 문서가 없어 `#` 자리 링크입니다.
 - 아이 놀이 화면의 게임 영역은 `[추후 구현]` 자리이고, 진행 n/5는 화면 안에서만 세며 저장하지 않습니다.
