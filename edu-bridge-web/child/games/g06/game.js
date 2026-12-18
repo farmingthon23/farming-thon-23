@@ -42,7 +42,7 @@ GAMEDEFS.rule_shift = {
       if(!correct){
         log.wrong_count = 1; log.result = 'failed';
         log.error_type.push(prevRule && rule !== prevRule && slot.s === card.slot_by_rule[prevRule] ? 'perseverative' : 'other');
-        keys[right].classList.add('reveal'); $('#fb').textContent = '❌';
+        keys[right].classList.add('reveal'); $('#fb').textContent = '💡';
       } else {
         log.result = log.hint_count > 0 ? 'correct_after_hint' : 'correct_first'; $('#fb').textContent = '✔️';
       }

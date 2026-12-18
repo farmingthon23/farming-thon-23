@@ -36,6 +36,18 @@
   .cell.press{background:#8fb4ff}
   .cell.num{color:#2b3a8c}
   .shake{animation:shake .3s}
+  /* 보상 연출 */
+  .reward{margin-top:10px}
+  .stars{font-size:34px;letter-spacing:2px}
+  .stars span{display:inline-block;animation:pop .5s both}
+  @keyframes pop{0%{transform:scale(0) rotate(-30deg);opacity:0}70%{transform:scale(1.4) rotate(8deg);opacity:1}100%{transform:scale(1) rotate(0)}}
+  .lvup{display:flex;justify-content:center;align-items:center;gap:12px;font-size:20px;font-weight:800;margin:6px 0 10px}
+  .lvup .new{background:var(--main);color:#fff;border-radius:14px;padding:6px 14px;animation:pop .6s .2s both}
+  .newsticker span{display:inline-block;font-size:64px;animation:pop .7s .5s both}
+  .confetti{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:50}
+  .confetti i{position:absolute;top:-40px;font-style:normal;animation:fall linear forwards}
+  @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+  @media (prefers-reduced-motion:reduce){.stars span,.lvup .new,.newsticker span{animation:none}.confetti{display:none}}
   @keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
   /* ② */
   .pad{display:grid;grid-template-columns:repeat(3,clamp(70px,22vw,96px));gap:10px;justify-content:center;margin-top:10px}

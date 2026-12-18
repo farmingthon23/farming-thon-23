@@ -316,6 +316,32 @@ function evaluate(ctx){
     pass_rule: `끝까지 + 힌트 0회 + 첫 시도 정답률 ≥ ${PASS_ACC}`, level: ctx.level, next_level: next, max_level_cleared: passed && ctx.level === LEVELS};
 }
 
+/* ---------- 보상 (별·스티커): 아이가 다시 하고 싶어지게 하는 장치. 분석 데이터에는 넣지 않는다 ---------- */
+let REWARD = {stars: 0, sticker: false};
+const todayStr = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+function giveReward(ctx, sess){
+  const lr = sess.level_result, r = {stars: 0, sticker: false};
+  if(sess.status !== 'completed') return r;                  // 중간에 나가면 보상 없음(벌도 없음)
+  r.stars = lr.finished ? 1 : 0;                             // 끝까지 하면 별 1개
+  if(lr.passed){ r.stars += 2; r.sticker = true; }          // 클리어하면 별 2개 + 스티커
+  ME.stars = (ME.stars || 0) + r.stars;
+  if(lr.passed) ME.cleared[ctx.gid] = Math.max(ME.cleared[ctx.gid] || 0, ctx.level);
+  ME.played_day[ctx.gid] = todayStr(); ME.last_game = ctx.gid;
+  r.total = ME.stars;
+  return r;
+}
+function confetti(){
+  if(AUTO) return;
+  const box = document.createElement('div'); box.className = 'confetti'; box.setAttribute('aria-hidden', 'true');
+  const em = ['🎉', '⭐', '✨', '🎈', '🌟'];
+  for(let i = 0; i < 26; i++){
+    const e = document.createElement('i'); e.textContent = em[i % em.length];
+    e.style.left = (Math.random() * 100) + '%'; e.style.animationDelay = (Math.random() * 0.9) + 's'; e.style.animationDuration = (2 + Math.random() * 1.5) + 's';
+    e.style.fontSize = (18 + Math.random() * 18) + 'px'; box.appendChild(e);
+  }
+  document.body.appendChild(box); setTimeout(() => box.remove(), 4200);
+}
+
 function finish(ctx, goHub){
   if(ctx.dead) return;
   ctx.dead = true; ctx.cleanups.forEach(f => { try{ f(); }catch(e){} });
@@ -325,6 +351,7 @@ function finish(ctx, goHub){
   sess.level_result = evaluate(ctx);
   if(sess.level_result.passed){ ME.levels[ctx.gid] = sess.level_result.next_level; }
   else if(!ME.levels[ctx.gid]) ME.levels[ctx.gid] = ctx.level;
+  REWARD = giveReward(ctx, sess);
   saveProgress();
   SESSIONS.push(sess);
   emit('game_end', {game_id: ctx.gid, session_id: sess.session_id, status: sess.status, session: sess});   // 저장·전송은 이벤트를 받는 쪽이 한다
@@ -346,22 +373,29 @@ function showResult(sess){
   let head, sub;
   if(sess.status === 'abandoned'){ head = '여기까지 했어요 👍'; sub = '다음에 또 해봐요!'; }
   else if(lr.passed && lr.max_level_cleared){ head = '🏆 마지막 레벨까지 클리어!'; sub = '정말 대단해요!'; }
-  else if(lr.passed){ head = `🎉 레벨 ${lr.level} 클리어!`; sub = `다음에는 레벨 ${lr.next_level}에 도전해요`; }
-  else if(lr.finished && lr.hint_used){ head = '수고했어요! 🌟'; sub = '힌트 없이 하면 다음 레벨로 갈 수 있어요. 한 번 더 해볼까요?'; }
-  else { head = '수고했어요! 🌟'; sub = `레벨 ${lr.level}, 한 번 더 도전해 봐요!`; }
+  else if(lr.passed){ head = '🎉 레벨이 올랐어요!'; sub = `다음에는 레벨 ${lr.next_level}에 도전해요`; }
+  else if(lr.finished){ head = '끝까지 해냈어요! 🌟'; sub = lr.hint_used ? '다음에 또 해봐요. 스스로 풀면 레벨이 올라가요!' : '다음에 또 해봐요. 점점 더 잘하게 될 거예요!'; }
+  else { head = '잘했어요! 🌟'; sub = '다음에 또 해봐요!'; }
+  const stars = '⭐'.repeat(REWARD.stars);
+  const reward = (REWARD.stars || REWARD.sticker) ? `<div class="reward">
+      ${lr.passed && !lr.max_level_cleared ? `<div class="lvup"><span>레벨 ${lr.level}</span><b>➜</b><span class="new">레벨 ${lr.next_level}</span></div>` : ''}
+      ${stars ? `<div class="stars">${[...stars].map((c, i) => `<span style="animation-delay:${0.15 * i}s">${c}</span>`).join('')}</div><p class="note">별 ${REWARD.stars}개를 모았어요 · 모두 ${REWARD.total}개</p>` : ''}
+      ${REWARD.sticker ? `<div class="newsticker"><span>${meta.sticker}</span><p class="note">새 스티커를 받았어요!</p></div>` : ''}
+    </div>` : '';
   let dev = '';
   if(DEV){
     const rows = Object.entries(s).filter(([k, v]) => typeof v !== 'object').map(([k, v]) => `<tr><td>${k}</td><td>${v == null ? '-' : esc(v)}</td></tr>`).join('');
     const nested = Object.entries(s).filter(([k, v]) => v && typeof v === 'object').map(([k, v]) => `<tr><td>${k}</td><td>${esc(JSON.stringify(v))}</td></tr>`).join('');
     dev = `<details open><summary class="note">개발자용 (?dev=1)</summary><table class="sm"><tr><td>level_result</td><td>${esc(JSON.stringify(lr))}</td></tr><tr><td>form / 실행번호</td><td>${sess.form_id} / 전체 ${sess.session_no_overall}번째, 이 게임 ${sess.session_no_game}번째</td></tr>${rows}${nested}</table><div class="row" style="margin-top:8px"><button class="btn sub small" id="dl">로그 내려받기(JSON)</button></div><pre>${esc(JSON.stringify(Object.assign({}, sess, {trials: sess.trials.slice(0, 3)}), null, 1))}</pre></details>`;
   }
-  stage().innerHTML = `<h1>${head}</h1><div class="card" style="text-align:center"><p class="msg" style="margin-top:0">${meta.no} ${meta.name}</p><p>${sub}</p>
+  stage().innerHTML = `<h1>${head}</h1><div class="card" style="text-align:center"><p class="msg" style="margin-top:0">${meta.no} ${meta.name}</p><p>${sub}</p>${reward}
     ${ctxErr() ? `<p class="note" style="color:#c00">오류가 있었어요: ${esc(ctxErr())}</p>` : ''}
     <div class="row" style="margin-top:14px"><button class="btn" id="again">${lr.passed && !lr.max_level_cleared ? `레벨 ${lr.next_level} 하기` : '다시 하기'}</button><button class="btn sub" id="home">다른 게임</button></div>${dev}</div>`;
   $('#again').onclick = () => runGame(sess.game_id);
   $('#home').onclick = () => { location.href = HUB_URL; };
   if($('#dl')) $('#dl').onclick = () => download(`session_${sess.game_id}_${sess.session_id.slice(0, 8)}.json`, sess);
   window.__CUR = {id: uniq(), kind: 'result'};
+  if(lr.passed) confetti();
 }
 
 /* ---------- 몸풀기: 터치 기준 반응시간 (이 아이가 처음 게임할 때 한 번) ---------- */

@@ -43,7 +43,8 @@
   // 지금은 브라우저(localStorage)에만 저장한다. 서버 저장은 이진우 모듈로 교체할 것.
   const key = id => 'edu-child-progress-' + id;
   function emptyProgress(child){
-    return {child_id: child.child_id, grade: child.grade, levels: {}, runs_total: 0, runs_game: {}, last_form: {}, baseline_ms: null};
+    return {child_id: child.child_id, grade: child.grade, levels: {}, runs_total: 0, runs_game: {}, last_form: {}, baseline_ms: null,
+            stars: 0, cleared: {}, played_day: {}, last_game: null};   // 보상용(별·스티커·오늘의 게임). 분석 데이터가 아니다
   }
   function loadProgress(){
     const child = getChild();
@@ -51,6 +52,9 @@
     try{ p = JSON.parse(localStorage.getItem(key(child.child_id)) || 'null'); }catch(e){}
     if(!p) p = emptyProgress(child);
     p.child_id = child.child_id; p.grade = child.grade;
+    if(p.stars == null) p.stars = 0;
+    if(!p.cleared) p.cleared = {};
+    if(!p.played_day) p.played_day = {};
     return p;
   }
   function saveProgress(p){
