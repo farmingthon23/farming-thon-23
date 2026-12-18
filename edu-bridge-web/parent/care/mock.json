@@ -1,0 +1,7 @@
+{
+  "items": [
+    { "id": "care-1", "title": "코칭 샘플", "description": "코칭 목업 데이터입니다." },
+    { "id": "care-2", "title": "리포트 샘플", "description": "리포트 목업 데이터입니다." },
+    { "id": "care-3", "title": "기관 연계 샘플", "description": "기관 연계 목업 데이터입니다." }
+  ]
+}

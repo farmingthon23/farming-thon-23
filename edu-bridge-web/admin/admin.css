@@ -1,0 +1,24 @@
+/* 관리자 전용 스타일 (접두어: .admin-*) */
+.admin-back {
+  display: inline-block;
+  color: var(--color-text-muted);
+}
+
+.admin-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.admin-card {
+  padding: var(--space);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.admin-card-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}

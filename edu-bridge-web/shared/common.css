@@ -1,0 +1,193 @@
+/* 기본 초기화 + 색상 변수 (공통). 영역별 CSS는 자기 접두어만 사용한다. */
+:root {
+  --color-primary: #4f7cff;
+  --color-primary-dark: #3a63d8;
+  --color-secondary: #6b7280;
+  --color-accent: #ffb84d;
+  --color-bg: #f7f9fc;
+  --color-surface: #ffffff;
+  --color-text: #1f2937;
+  --color-text-muted: #6b7280;
+  --color-border: #e5e7eb;
+  --color-danger: #ef4444;
+  --color-success: #22c55e;
+
+  --radius: 12px;
+  --space: 16px;
+  --font-base: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans KR", sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-base);
+  color: var(--color-text);
+  background: var(--color-bg);
+  line-height: 1.5;
+}
+
+h1, h2, h3, p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+video {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+/* 최소 공통 유틸 (필요한 것만) */
+.container {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: var(--space);
+}
+
+.stack > * + * {
+  margin-top: var(--space);
+}
+
+.text-muted {
+  color: var(--color-text-muted);
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 14px var(--space);
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--color-primary);
+  color: #fff;
+  text-align: center;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: var(--color-primary-dark);
+}
+
+.btn-secondary {
+  background: var(--color-secondary);
+}
+
+.btn-secondary:hover {
+  background: #4b5563;
+}
+
+/* 세션 상태 바 (shared/session.js 가 생성) */
+.session-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 12px;
+  padding: 8px var(--space);
+  background: #eef2ff;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+}
+
+.session-bar.is-demo {
+  background: #fff7e6;
+}
+
+.session-bar-links a {
+  margin-left: 10px;
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+/* 폼 공통 (auth 페이지 등) */
+.form-back {
+  display: inline-block;
+  color: var(--color-text-muted);
+}
+
+.form-field {
+  display: block;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.form-input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  background: var(--color-surface);
+  font: inherit;
+}
+
+.form-input:focus {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 1px;
+}
+
+.form-row {
+  display: flex;
+  gap: 8px;
+}
+
+.form-row .form-input {
+  flex: 1;
+}
+
+.form-row .btn {
+  width: auto;
+  white-space: nowrap;
+}
+
+.form-hint {
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.form-error {
+  min-height: 1.25em;
+  color: var(--color-danger);
+  font-size: 0.9rem;
+}
+
+.notice {
+  padding: 12px;
+  border-radius: var(--radius);
+  background: #eef2ff;
+  font-size: 0.9rem;
+}
+
+.notice[hidden] {
+  display: none;
+}
+
+.notice a {
+  color: var(--color-primary);
+  text-decoration: underline;
+}

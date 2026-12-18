@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edu Bridge · 아동 입장</title>
+  <link rel="stylesheet" href="../shared/common.css">
+</head>
+<body>
+  <main class="container stack">
+    <a class="form-back" href="../index.html">← 시작 페이지</a>
+    <h1>아동 입장</h1>
+    <p class="text-muted">보호자가 만들어 준 아이디를 입력해 주세요.</p>
+
+    <form id="login-form" class="stack" novalidate>
+      <div class="form-field">
+        <label class="form-label" for="login-id">내 아이디</label>
+        <input class="form-input" id="login-id" type="text" maxlength="20" autocapitalize="none" autocomplete="off" placeholder="예: sky-kid" required>
+        <p class="form-hint" id="login-hint"></p>
+      </div>
+
+      <p class="form-error" id="login-error" role="alert"></p>
+      <button class="btn" type="submit">입장하기</button>
+      <button class="btn btn-secondary" id="login-demo" type="button">데모 아이디로 간편 입장</button>
+    </form>
+
+    <p class="text-muted" style="text-align:center">
+      아이디가 없나요? <a href="./parent-signup.html" style="text-decoration:underline">보호자 가입·연동</a>
+    </p>
+  </main>
+
+  <script src="../shared/config.js"></script>
+  <script src="../shared/session.js"></script>
+  <script>
+    (function () {
+      "use strict";
+
+      var input = document.getElementById("login-id");
+      var errorBox = document.getElementById("login-error");
+      var hint = document.getElementById("login-hint");
+
+      // 등록된 아이디가 있으면 미리 채워 주고 안내한다. (데모 세션이면 비워 둠)
+      var session = EduSession.get();
+      if (!session.isDemo) {
+        input.value = session.activeChildId;
+        hint.textContent = "등록된 아이디: " + session.children.map(function (c) { return c.id; }).join(", ");
+      }
+
+      function enter(id) {
+        errorBox.textContent = "";
+        var result = EduSession.loginChild(id);
+        if (!result.ok) {
+          errorBox.textContent = result.error;
+          return;
+        }
+        location.href = "../child/index.html";
+      }
+
+      document.getElementById("login-form").addEventListener("submit", function (event) {
+        event.preventDefault();
+        if (!EDU_CONFIG.USE_MOCK) {
+          // TODO: EDU_CONFIG.API_BASE_URL 로 실제 아동 로그인 API 호출
+          errorBox.textContent = "실제 API 로그인은 아직 연결되지 않았습니다. (USE_MOCK=true 에서 사용하세요)";
+          return;
+        }
+        enter(input.value);
+      });
+
+      document.getElementById("login-demo").addEventListener("click", function () {
+        enter(EduSession.DEMO_CHILD_ID);
+      });
+    })();
+  </script>
+</body>
+</html>

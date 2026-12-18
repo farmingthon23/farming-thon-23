@@ -1,0 +1,17 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env / Secrets (절대 커밋 금지)
+.env
+.env.*
+*.pem
+*.key
+
+# Node (선택 사용 시)
+node_modules/
+
+# Logs
+*.log

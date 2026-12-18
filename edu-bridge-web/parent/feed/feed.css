@@ -1,0 +1,21 @@
+/* 보호자 피드 전용 스타일 (접두어: .feed-*) */
+.feed-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.feed-item {
+  padding: var(--space);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+}
+
+.feed-item + .feed-item {
+  margin-top: 12px;
+}
+
+.feed-item-title {
+  font-weight: 700;
+}

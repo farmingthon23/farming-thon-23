@@ -1,0 +1,15 @@
+/* 아동 영역 전용 스타일 (접두어: .child-*) */
+.child-back {
+  display: inline-block;
+  color: var(--color-text-muted);
+}
+
+.child-game-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.child-game-list li + li {
+  margin-top: 12px;
+}

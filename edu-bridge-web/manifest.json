@@ -1,0 +1,12 @@
+{
+  "name": "Edu Bridge",
+  "short_name": "EduBridge",
+  "description": "아동·보호자 듀얼 플랫폼 MVP",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f9fc",
+  "theme_color": "#4f7cff",
+  "icons": []
+}

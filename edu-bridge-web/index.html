@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4f7cff">
+  <title>Edu Bridge · 시작하기</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./shared/common.css">
+  <style>
+    /* 시작 페이지 전용 (접두어: .start-*) */
+    .start-page { min-height: 100vh; display: flex; flex-direction: column; }
+    .start-main { flex: 1; display: flex; flex-direction: column; justify-content: center; text-align: center; width: 100%; }
+    .start-title { font-size: 2rem; color: var(--color-primary); }
+    .start-choice { padding: 20px var(--space); font-size: 1.15rem; }
+    .start-choice-sub { display: block; margin-top: 2px; font-size: 0.8rem; font-weight: 400; opacity: 0.9; }
+    .start-choice-child { background: var(--color-accent); color: #3b2a00; }
+    .start-choice-child:hover { background: #f0a52e; }
+    .start-dev { padding: 12px var(--space); text-align: center; font-size: 0.75rem; color: var(--color-text-muted); opacity: 0.7; }
+    .start-dev a { margin: 0 6px; text-decoration: underline; }
+  </style>
+</head>
+<body class="start-page">
+  <main class="container stack start-main">
+    <div>
+      <h1 class="start-title">Edu Bridge</h1>
+      <p class="text-muted">아이와 보호자가 함께 자라는 공간</p>
+    </div>
+
+    <a class="btn start-choice start-choice-child" href="./auth/child-login.html">
+      아동용 시작하기
+      <span class="start-choice-sub">내 아이디로 입장해요</span>
+    </a>
+    <a class="btn start-choice" href="./auth/parent-signup.html">
+      보호자용 시작하기
+      <span class="start-choice-sub">가입하고 아이 아이디를 연결해요</span>
+    </a>
+  </main>
+
+  <footer class="start-dev">
+    개발용:
+    <a href="./parent/feed/index.html">메인 피드 바로 열기</a>
+    <a href="./admin/index.html">관리자 대시보드</a>
+  </footer>
+
+  <script src="./shared/config.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js").catch(function (err) {
+        console.warn("[sw] register failed:", err);
+      });
+    }
+  </script>
+</body>
+</html>
