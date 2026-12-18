@@ -1,7 +1,7 @@
 {
-  "name": "Edu Bridge",
-  "short_name": "EduBridge",
-  "description": "아동·보호자 듀얼 플랫폼 MVP",
+  "name": "쏙쏙!다리 - 배움의 사각지대로부터",
+  "short_name": "쏙쏙!다리",
+  "description": "아이의 놀이에서 우리 집에 필요한 학습·돌봄 지원까지 이어 주는 서비스",
   "lang": "ko",
   "start_url": "./index.html",
   "scope": "./",
