@@ -35,7 +35,7 @@
           <p class="e-error" id="login-error" role="alert"></p>
           <div class="e-auth__actions">
             <label>입장 PIN<input class="e-input" id="child-pin" type="password" inputmode="numeric"></label><button class="e-btn e-btn--yellow e-btn--kid e-btn--block" type="submit">들어가기</button>
-            <button class="e-btn e-btn--line e-btn--kid e-btn--block" id="login-demo" type="button">구경하러 가기 (데모)</button>
+            <a class="e-btn e-btn--line e-btn--kid e-btn--block" id="login-demo" href="../child/play/index.html?demo=1">구경하러 가기 (데모)</a>
           </div>
         </form>
       </section>
@@ -56,8 +56,9 @@
       var hint = document.getElementById("login-hint");
 
       // 등록된 아이디가 있으면 미리 채워 주고 안내한다. (데모 세션이면 비워 둠)
-      var session = EduSession.get();
-      if (!session.isDemo) {
+      var session = null;
+      try { session = EduSession.get(); } catch (e) { /* 비회원 입장 화면 */ }
+      if (session && !session.isDemo) {
         input.value = session.activeChildId;
         hint.textContent = "등록된 아이디: " + session.children.map(function (c) { return c.id; }).join(", ");
       }
@@ -87,9 +88,7 @@
         enter(input.value);
       });
 
-      document.getElementById("login-demo").addEventListener("click", function () {
-        location.href="./child-signup.html";
-      });
+
     })();
   </script>
 </body>

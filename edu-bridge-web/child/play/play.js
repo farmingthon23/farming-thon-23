@@ -94,7 +94,7 @@
       screenEl.textContent = "";
       var frame = document.createElement("iframe");
       frame.className = "play-stage__frame";
-      frame.src = game.href;
+      frame.src = game.href + (EDU_CONFIG.CHILD_DEMO ? "?demo=1" : "");
       frame.title = game.name;
       screenEl.appendChild(frame);
     }
@@ -113,7 +113,7 @@
   // 그만하기·오류로 끝난 경우(finished=false)는 체크하지 않는다.
   window.addEventListener("message", function (event) {
     var data = event.data;
-    if (!data || data.source !== "edu-game") return;
+    if (event.origin !== location.origin || !data || data.source !== "edu-game") return;
     var frame = screenEl.querySelector("iframe");
     if (!frame || event.source !== frame.contentWindow) return;
     // 게임 결과 화면의 "다음 놀이" 버튼
@@ -146,9 +146,12 @@
   document.getElementById("play-hello").textContent = "안녕, " + child.id + "!";
   EduEventBus.emit("child:ready", { childId: child.id, at: Date.now() });
 
-  if (!EDU_CONFIG.USE_MOCK) {
+  if (EDU_CONFIG.CHILD_DEMO) {
+    statusEl.textContent = "체험 모드 · 기록은 서버에 저장되지 않아요.";
+    document.getElementById("play-hello").textContent = "안녕! 체험 놀이를 시작해요.";
+  } else if (!EDU_CONFIG.USE_MOCK) {
     // TODO: EDU_CONFIG.API_BASE_URL 로 실제 놀이 목록·참여 기록 API 연동
-    statusEl.textContent = "API 모드는 아직 연결되지 않았습니다.";
+    statusEl.textContent = "";
   }
   render();
 })();

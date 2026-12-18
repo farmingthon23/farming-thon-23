@@ -37,6 +37,7 @@
   // ---- 2) 지금 게임하는 아이 -----------------------------------------
   // 로그인 정보 입력은 다른 담당(auth/, shared/session.js)이다. 여기서는 아이 코드와 학년만 읽는다.
   function getChild(){
+    if(window.EDU_CONFIG && EDU_CONFIG.CHILD_DEMO) return {child_id:"demo-child",grade:3};
     if(window.BridgeUser && BridgeUser.role === "child") return {child_id:BridgeUser.child,grade:BridgeUser.grade};
     if(window.EDU_CONFIG && !EDU_CONFIG.USE_MOCK) throw Error("아동 인증 필요");
     try{
@@ -73,7 +74,7 @@
     let p = null;
     try{ p = JSON.parse(localStorage.getItem(key(child.child_id)) || 'null'); }catch(e){}
     if(!p) p = emptyProgress(child);
-    if(window.BridgeUser){p.runs_total=BridgeUser.runs;p.runs_game=BridgeUser.counts||{};}
+    if(window.BridgeUser && !EDU_CONFIG.CHILD_DEMO){p.runs_total=BridgeUser.runs;p.runs_game=BridgeUser.counts||{};}
     p.child_id = child.child_id; p.grade = child.grade;
     if(p.stars == null) p.stars = 0;
     if(!p.cleared) p.cleared = {};

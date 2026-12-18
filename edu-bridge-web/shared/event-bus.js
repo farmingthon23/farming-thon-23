@@ -36,7 +36,7 @@
 
 // STEP09 v4: 게임 종료 이벤트 구독 및 영속 전송 대기열.
 (function(){
-  if (!window.EDU_CONFIG || EDU_CONFIG.USE_MOCK) return;
+  if (!window.EDU_CONFIG || EDU_CONFIG.USE_MOCK || EDU_CONFIG.CHILD_DEMO) return;
   const open = () => new Promise((resolve,reject)=>{
     const r=indexedDB.open('edu-outbox-v4',1);
     r.onupgradeneeded=()=>r.result.createObjectStore('records',{keyPath:'id'});

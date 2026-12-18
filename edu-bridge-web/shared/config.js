@@ -9,6 +9,7 @@
 
   global.EDU_CONFIG = {
     API_BASE_URL: location.origin,
-    USE_MOCK: false
+    USE_MOCK: false,
+    CHILD_DEMO: new URLSearchParams(location.search).get("demo") === "1" && /^\/child\/(play\/index\.html|games\/g(?:0[1-9]|10)\/index\.html)$/.test(location.pathname)
   };
 })(window);

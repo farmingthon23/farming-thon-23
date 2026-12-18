@@ -92,7 +92,8 @@
 
   /** 현재 보호자 세션. 저장된 값이 없거나 형식이 올바르지 않으면 데모 세션. */
   function get() {
-    if (!EDU_CONFIG.USE_MOCK) { if (!window.BridgeSession) throw Error("인증 필요"); return window.BridgeSession; }
+    if (EDU_CONFIG.CHILD_DEMO) return demoSession();
+    if (!EDU_CONFIG.USE_MOCK) { if (BridgePublicPage() && (!window.BridgeUser || BridgeUser.role !== "parent")) return {parent:{nickname:"",region:""},children:[],activeChildId:null,childGrade:null,consentSigned:false,isDemo:false,isGuest:true}; if (!window.BridgeSession) throw Error("인증 필요"); return window.BridgeSession; }
     var s = readJson(KEYS.SESSION);
     if (!s || !s.parent || !s.parent.nickname || !Array.isArray(s.children)) return demoSession();
 
@@ -122,6 +123,7 @@
 
   /** 아동 화면의 현재 아동. 아동 로그인 기록 → 보호자 세션의 활성 아동 → 데모 순. */
   function getChild() {
+    if (EDU_CONFIG.CHILD_DEMO) return {id:DEMO_CHILD_ID,isDemo:true};
     if (!EDU_CONFIG.USE_MOCK) { if (!window.BridgeUser || BridgeUser.role!=="child") throw Error("아동 인증 필요"); return {id:BridgeSession.activeChildId,isDemo:false}; }
     var loginId = readRaw(KEYS.CHILD_LOGIN);
     if (loginId) return { id: loginId, isDemo: loginId === DEMO_CHILD_ID };
@@ -242,7 +244,7 @@
 
   /** 저장함: 기관·지원 제도의 id 문자열 목록만 보관한다. (개인 정보·선택 항목 원문 없음) */
   global.EduSession.getSaved = function () {
-    if (!EDU_CONFIG.USE_MOCK) return window.BridgeSaved || [];
+    if (!EDU_CONFIG.USE_MOCK) return window.BridgeUser && BridgeUser.role === "parent" ? (window.BridgeSaved || []) : [];
     var list = readJson(KEYS.SAVED);
     return Array.isArray(list)
       ? list.filter(function (v) { return typeof v === "string" && v; })
@@ -254,7 +256,7 @@
     var key = String(id || "");
     if (!key) return false;
     var list = global.EduSession.getSaved();
-    if (!EDU_CONFIG.USE_MOCK) { try { window.BridgeSaved=BridgeSync("auth/saved",{id:key}).ids; return BridgeSaved.includes(key); } catch(e) { alert("저장하지 못했어요."); return list.includes(key); } }
+    if (!EDU_CONFIG.USE_MOCK) { if (!window.BridgeUser || BridgeUser.role !== "parent") { location.href="/auth/parent-login.html"; return false; } try { window.BridgeSaved=BridgeSync("auth/saved",{id:key}).ids; return BridgeSaved.includes(key); } catch(e) { alert("저장하지 못했어요."); return list.includes(key); } }
     var idx = list.indexOf(key);
     if (idx === -1) list.push(key);
     else list.splice(idx, 1);
@@ -319,6 +321,7 @@
   };
 })(window);
 
+function BridgePublicPage(){return ["/about.html","/parent/map/index.html","/parent/support/index.html","/parent/support/detail.html","/parent/faq/index.html"].includes(location.pathname)}
 function BridgeSync(path,data){const x=new XMLHttpRequest();x.open(data===undefined?'GET':'POST','/api/v1/'+path,false);x.setRequestHeader('X-Bridge','09');x.setRequestHeader('Content-Type','application/json');x.send(data===undefined?null:JSON.stringify(data));if(x.status!==200)throw Error('request');return JSON.parse(x.responseText)}
 async function BridgeApi(path,data){const r=await fetch('/api/v1/'+path,{method:data===undefined?'GET':'POST',headers:{'X-Bridge':'09','Content-Type':'application/json'},body:data===undefined?undefined:JSON.stringify(data),cache:'no-store'});if(!r.ok){const e=Error('request');e.status=r.status;throw e;}return r.json()}
-if(!EDU_CONFIG.USE_MOCK){try{const u=BridgeSync('auth/session');window.BridgeUser=u;window.BridgeSession={parent:{nickname:u.nickname||'',region:u.region||''},children:[{id:u.child,name:u.childName||'',grade:u.grade}],activeChildId:u.child,childGrade:u.grade,consentSigned:u.consent,consentSignedAt:u.consentSignedAt,hasSupportFilter:!!u.hasSupportFilter,isDemo:false};if(u.role==='parent')window.BridgeSaved=BridgeSync('auth/saved').ids}catch(e){if(/^\/(child|parent)\//.test(location.pathname))location.replace('/auth/'+(location.pathname.startsWith('/child')?'child':'parent')+'-login.html')}}
+if(!EDU_CONFIG.USE_MOCK && !EDU_CONFIG.CHILD_DEMO){try{const u=BridgeSync('auth/session');window.BridgeUser=u;window.BridgeSession={parent:{nickname:u.nickname||'',region:u.region||''},children:[{id:u.child,name:u.childName||'',grade:u.grade}],activeChildId:u.child,childGrade:u.grade,consentSigned:u.consent,consentSignedAt:u.consentSignedAt,hasSupportFilter:!!u.hasSupportFilter,isDemo:false};if(u.role==='parent')window.BridgeSaved=BridgeSync('auth/saved').ids}catch(e){if(!BridgePublicPage() && /^\/(child|parent)\//.test(location.pathname))location.replace('/auth/'+(location.pathname.startsWith('/child')?'child':'parent')+'-login.html')}}
