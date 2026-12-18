@@ -23,6 +23,15 @@
     // 이벤트 버스와 상관없이 화면 안에서도 들을 수 있게 같은 이벤트를 문서에 한 번 더 보낸다 (확인용)
     try{ document.dispatchEvent(new CustomEvent('edu-game-event', {detail: detail})); }catch(e){}
     (window.__EDU_EVENTS = window.__EDU_EVENTS || []).push(detail);
+    // 통합 화면(child/play)의 iframe 안에서 열렸다면, 게임이 끝났다는 사실만 바깥 화면에 알려 준다 (진행 n/10 자동 체크용).
+    // 점수·정답률 같은 내용은 보내지 않는다. 끝까지 했는지(finished)만 보낸다.
+    try{
+      if(type === 'game_end' && window.parent && window.parent !== window){
+        const lr = payload && payload.session && payload.session.level_result;
+        window.parent.postMessage({source: 'edu-game', type: 'game_end', game_id: payload.game_id,
+          status: payload.status, finished: !!(lr && lr.finished)}, '*');
+      }
+    }catch(e){}
   }
 
   // ---- 2) 지금 게임하는 아이 -----------------------------------------

@@ -2,8 +2,38 @@
   "intro": "몰라서, 혹은 망설여져서 건너지 못한 지원까지.",
   "weeklyPlay": { "done": null, "total": 5 },
   "items": [
-    { "id": "feed-1", "title": "[예시] 숏폼 제목 1", "description": "[예시] 1분 영상 설명이 들어갈 자리입니다." },
-    { "id": "feed-2", "title": "[예시] 숏폼 제목 2", "description": "[예시] 1분 영상 설명이 들어갈 자리입니다." },
-    { "id": "feed-3", "title": "[예시] 숏폼 제목 3", "description": "[예시] 1분 영상 설명이 들어갈 자리입니다." }
-  ]
+    { "id": "feed-1", "title": "1분 카드로 만나는 우리 아이 교육 정보", "description": "바쁜 하루 틈에 가볍게 넘겨 보세요. 필요한 이야기만 쏙쏙 담았어요." },
+    { "id": "feed-2", "title": "오늘의 교육·돌봄 소식, 카드로 한눈에", "description": "교육과 돌봄에 도움이 되는 정보를 위아래로 넘기며 편하게 살펴봐요." },
+    { "id": "feed-3", "title": "집에서 이어 가는 작은 배움의 다리", "description": "학교와 집이 자연스럽게 이어지도록 도와주는 학습 가이드 카드도 만나 보세요." }
+  ],
+  "shortform": {
+    "queueOptions": { "mode": "baseline", "guideRatio": null },
+    "bgm": [
+      "./assets/bgm/01.mp3",
+      "./assets/bgm/02.mp3",
+      "./assets/bgm/03.mp3",
+      "./assets/bgm/04.mp3",
+      "./assets/bgm/05.mp3",
+      "./assets/bgm/06.mp3",
+      "./assets/bgm/07.mp3",
+      "./assets/bgm/08.mp3"
+    ],
+    "cards": [
+      { "id": "card-01", "category": "education", "image": "./assets/cards/01-education.png", "alt": "교육 카드 1" },
+      { "id": "card-02", "category": "education", "image": "./assets/cards/02-education.png", "alt": "교육 카드 2" },
+      { "id": "card-03", "category": "education", "image": "./assets/cards/03-education.png", "alt": "교육 카드 3" },
+      { "id": "card-04", "category": "education", "image": "./assets/cards/04-education.png", "alt": "교육 카드 4" },
+      { "id": "card-05", "category": "education", "image": "./assets/cards/05-education.png", "alt": "교육 카드 5" },
+      { "id": "card-06", "category": "education", "image": "./assets/cards/06-education.png", "alt": "교육 카드 6" },
+      { "id": "card-07", "category": "education", "image": "./assets/cards/07-education.png", "alt": "교육 카드 7" },
+      { "id": "card-08", "category": "education", "image": "./assets/cards/08-education.png", "alt": "교육 카드 8" },
+      { "id": "card-09", "category": "education", "image": "./assets/cards/09-education.png", "alt": "교육 카드 9" },
+      { "id": "card-10", "category": "education", "image": "./assets/cards/10-education.png", "alt": "교육 카드 10" },
+      { "id": "card-11", "category": "education", "image": "./assets/cards/11-education.png", "alt": "교육 카드 11" },
+      { "id": "card-12", "category": "education", "image": "./assets/cards/12-education.png", "alt": "교육 카드 12" },
+      { "id": "card-13", "category": "learning-guide", "image": "./assets/cards/13-learning-guide.png", "alt": "학습 가이드 카드 13" },
+      { "id": "card-14", "category": "learning-guide", "image": "./assets/cards/14-learning-guide.png", "alt": "학습 가이드 카드 14" },
+      { "id": "card-15", "category": "learning-guide", "image": "./assets/cards/15-learning-guide.png", "alt": "학습 가이드 카드 15" }
+    ]
+  }
 }

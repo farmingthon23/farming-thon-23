@@ -20,15 +20,16 @@
 
     <div class="feed-grid">
       <section class="feed-banner e-on-dark" aria-roledescription="carousel" aria-label="숏폼 배너">
-        <div class="feed-banner__thumb" role="img" aria-label="9:16 영상 썸네일 자리">
-          <span>[9:16 썸네일]</span>
-        </div>
+        <button class="feed-banner__thumb" id="feed-thumb" type="button" aria-label="숏폼 카드 보기">
+          <img class="feed-banner__thumb-img" id="feed-thumb-img" alt="" draggable="false" hidden>
+          <span class="feed-banner__thumb-cue" aria-hidden="true"></span>
+        </button>
         <div class="feed-banner__body">
           <span class="e-tag e-tag--yellow">숏폼</span>
           <h2 class="feed-banner__title" id="feed-banner-title">불러오는 중...</h2>
           <p class="feed-banner__desc" id="feed-banner-desc"></p>
           <div class="feed-banner__actions">
-            <button class="e-btn e-btn--yellow" id="feed-play" type="button">1분 영상 보기</button>
+            <button class="e-btn e-btn--yellow" id="feed-play" type="button" aria-haspopup="dialog">숏폼 보기</button>
             <button class="e-btn feed-btn-onaccent" id="feed-all-toggle" type="button" aria-expanded="false" aria-controls="feed-all">전체 피드 보기</button>
           </div>
           <p class="feed-banner__status" id="feed-status" role="status"></p>
@@ -72,11 +73,29 @@
     </section>
   </main>
 
+  <div class="feed-reels-modal" id="feed-reels" role="dialog" aria-modal="true" aria-label="숏폼 카드 보기" hidden>
+    <div class="feed-reels__stage">
+      <div class="feed-reels__bar feed-reels__bar--top">
+        <span class="feed-reels__count" id="feed-reels-count" aria-live="polite">1 / 1</span>
+        <div class="feed-reels__tools">
+          <button class="feed-reels__btn" id="feed-reels-mute" type="button">소리 끄기</button>
+          <button class="feed-reels__btn feed-reels__btn--close" id="feed-reels-close" type="button" aria-label="닫기">&times;</button>
+        </div>
+      </div>
+      <div class="feed-reels__track" id="feed-reels-track"></div>
+      <div class="feed-reels__bar feed-reels__bar--bottom">
+        <p class="feed-reels__hint" id="feed-reels-hint">위아래로 넘겨 보세요</p>
+      </div>
+    </div>
+  </div>
+
   <script src="../../shared/config.js"></script>
   <script src="../../shared/event-bus.js"></script>
   <script src="../../shared/session.js"></script>
   <script src="../_shared/contract.js"></script>
   <script src="../_shared/parent-nav.js"></script>
+  <script src="./queue.js"></script>
+  <script src="./reels.js"></script>
   <script src="./feed.js"></script>
 </body>
 </html>

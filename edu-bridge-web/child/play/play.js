@@ -8,19 +8,21 @@
 (function () {
   "use strict";
 
-  // 놀이 이름은 [ ] 자리 표시. 실제 놀이가 정해지면 이 배열만 바꾼다.
-  var GAMES = [
-    { id: "g01", name: "놀이 1", href: "../games/g01/index.html" },
-    { id: "g02", name: "놀이 2", href: "../games/g02/index.html" },
-    { id: "g03", name: "놀이 3", href: "../games/g03/index.html" },
-    { id: "g04", name: "놀이 4", href: "../games/g04/index.html" },
-    { id: "g05", name: "놀이 5", href: "../games/g05/index.html" },
-    { id: "g06", name: "놀이 6", href: "../games/g06/index.html" },
-    { id: "g07", name: "놀이 7", href: "../games/g07/index.html" },
-    { id: "g08", name: "놀이 8", href: "../games/g08/index.html" },
-    { id: "g09", name: "놀이 9", href: "../games/g09/index.html" },
-    { id: "g10", name: "놀이 10", href: "../games/g10/index.html" }
-  ];
+  // 놀이 목록은 games/common/games-meta.js 의 EDU_GAMES 를 그대로 쓴다 (이름·영역을 한 곳에서 관리).
+  var GAMES = EDU_GAMES.map(function (g) {
+    return { id: g.folder, name: g.name, dom: g.dom, sticker: g.sticker, href: "../games/" + g.folder + "/index.html" };
+  });
+
+  // 영역(dom) 순서대로 묶는다: [{ dom, items: [{ game, index }] }]
+  var DOMAINS = [];
+  GAMES.forEach(function (game, i) {
+    var last = DOMAINS[DOMAINS.length - 1];
+    if (!last || last.dom !== game.dom) {
+      last = { dom: game.dom, items: [] };
+      DOMAINS.push(last);
+    }
+    last.items.push({ game: game, index: i });
+  });
 
   var screenEl = document.getElementById("play-stage-screen");
   var listEl = document.getElementById("play-list");
@@ -51,30 +53,40 @@
     textEl.textContent = label;
     dotsEl.setAttribute("aria-label", "오늘 한 놀이 " + label);
     dotsEl.textContent = "";
-    GAMES.forEach(function (g) {
-      dotsEl.appendChild(el("span", "play-dot" + (done[g.id] ? " is-done" : "")));
+    // 몇 번 게임을 했는지와 상관없이, 완료한 개수(n)만큼 첫 칸부터 차례로 채운다.
+    GAMES.forEach(function (g, i) {
+      dotsEl.appendChild(el("span", "play-dot" + (i < n ? " is-done" : "")));
     });
   }
 
   function renderList() {
     listEl.textContent = "";
-    GAMES.forEach(function (game, i) {
-      var li = el("li");
-      var btn = el("button", "play-item" + (done[game.id] ? " is-done" : ""));
-      btn.type = "button";
-      btn.setAttribute("aria-current", i === current ? "true" : "false");
-      btn.appendChild(el("span", "play-item__no", String(i + 1)));
-      btn.appendChild(el("span", "", game.name));
-      btn.appendChild(el("span", "play-item__state", done[game.id] ? "했어요" : ""));
-      btn.addEventListener("click", function () { go(i); });
-      li.appendChild(btn);
-      listEl.appendChild(li);
+    DOMAINS.forEach(function (group) {
+      var groupLi = el("li", "play-group");
+      groupLi.appendChild(el("h3", "play-group__title", group.dom));
+      var ul = el("ul", "play-group__items");
+      group.items.forEach(function (entry) {
+        var game = entry.game;
+        var i = entry.index;
+        var li = el("li");
+        var btn = el("button", "play-item" + (done[game.id] ? " is-done" : ""));
+        btn.type = "button";
+        btn.setAttribute("aria-current", i === current ? "true" : "false");
+        btn.appendChild(el("span", "play-item__no", String(i + 1)));
+        btn.appendChild(el("span", "play-item__name", game.name));
+        btn.appendChild(el("span", "play-item__state", done[game.id] ? "했어요" : ""));
+        btn.addEventListener("click", function () { go(i); });
+        li.appendChild(btn);
+        ul.appendChild(li);
+      });
+      groupLi.appendChild(ul);
+      listEl.appendChild(groupLi);
     });
   }
 
   function render() {
     var game = GAMES[current];
-    titleEl.textContent = "놀이 " + (current + 1) + " · " + game.name;
+    titleEl.textContent = game.dom + " · " + game.name;
 
     // 이미 같은 게임이 열려 있지 않을 때만 iframe 교체 (다 했어요 클릭 시 게임 리셋 방지)
     if (screenEl.dataset.gameId !== game.id) {
@@ -97,9 +109,20 @@
     render();
   }
 
-  document.getElementById("play-done").addEventListener("click", function () {
-    done[GAMES[current].id] = true;
-    render();
+  // 게임(iframe)이 끝까지 진행되면 자동으로 "했어요" 체크. (games/common/adapters.js 가 postMessage 로 알려 준다)
+  // 그만하기·오류로 끝난 경우(finished=false)는 체크하지 않는다.
+  window.addEventListener("message", function (event) {
+    var data = event.data;
+    if (!data || data.source !== "edu-game") return;
+    var frame = screenEl.querySelector("iframe");
+    if (!frame || event.source !== frame.contentWindow) return;
+    // 게임 결과 화면의 "다음 놀이" 버튼
+    if (data.type === "next") { go(current + 1); return; }
+    if (data.type !== "game_end") return;
+    if (data.status !== "completed" || !data.finished) return;
+    done[screenEl.dataset.gameId] = true;
+    renderList();
+    renderProgress();
     statusEl.textContent = doneCount() === GAMES.length ? "오늘 놀이를 다 했어요. 잘했어요!" : "잘했어요!";
   });
 
