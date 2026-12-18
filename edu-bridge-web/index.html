@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#4f7cff">
-  <title>Edu Bridge · 시작하기</title>
+  <title>쏙쏙!다리 · 시작하기</title>
   <link rel="manifest" href="./manifest.json">
   <link rel="stylesheet" href="./shared/common.css">
   <style>
@@ -53,6 +53,9 @@
     }
     .st-pill a { display: block; padding: var(--e-s2) var(--e-s4); border-radius: 999px; color: var(--e-text2); font-weight: 500; text-decoration: none; }
     .st-pill a:hover { background: rgba(255, 255, 255, 0.9); color: var(--e-accent-strong); }
+    .st-pill__logo { display: flex; align-items: center; }
+    .st-pill__logo a { display: flex; align-items: center; padding: 0 var(--e-s3); }
+    .st-pill__logo img { display: block; height: 40px; width: auto; }
     .st-main { position: relative; z-index: 2; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: var(--e-s12) var(--e-s4) var(--e-s8); text-align: center; }
     .st-eyebrow { margin: 0 0 var(--e-s3); color: var(--e-text2); font-weight: 500; }
     .st-title { margin: 0 0 var(--e-s4); font-size: 3.5rem; line-height: 1.25; color: var(--e-ink); }
@@ -85,7 +88,8 @@
 
   <nav class="st-top" aria-label="주요 메뉴">
     <ul class="st-pill">
-      <li><a href="./index.html">서비스 소개</a></li>
+      <li class="st-pill__logo"><a href="./index.html" aria-label="쏙쏙!다리 첫 화면"><img src="./shared/img/logo.png" alt="쏙쏙!다리"></a></li>
+      <li><a href="./about.html">서비스 소개</a></li>
       <li><a href="./parent/map/index.html">우리 동네 교육기관</a></li>
       <li><a href="./parent/support/index.html">지원 제도 안내</a></li>
       <li><a href="./parent/faq/index.html">자주 묻는 질문</a></li>
@@ -133,7 +137,6 @@
   </svg>
 
   <main class="st-main">
-    <p class="st-eyebrow">[서비스명]</p>
     <h1 class="st-title">우리 아이에게 꼭 맞는<span>놀이로 시작하는 배움 지원</span></h1>
     <p class="st-lead">몰라서, 혹은 망설여져서 건너지 못한 지원까지. 놀이로 시작하고, 우리 동네 교육·돌봄 정보를 함께 찾아 드려요.</p>
 

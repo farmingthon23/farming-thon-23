@@ -3,6 +3,8 @@
 .play-wrap { max-width: 1060px; margin: 0 auto; }
 .play-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-s3); }
 .play-head .e-speak { margin: 0 0 0 auto; }
+.play-logo { display: inline-flex; align-items: center; }
+.play-logo img { display: block; height: 40px; width: auto; }
 .play-back { color: var(--e-accent); font-weight: 500; text-decoration: underline; }
 .play-hello { margin: 0; font-weight: 700; color: var(--e-text2); }
 .play-title { margin: var(--e-s4) 0 var(--e-s2); font-size: 2rem; }

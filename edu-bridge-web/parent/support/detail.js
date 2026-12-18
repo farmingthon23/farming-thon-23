@@ -38,7 +38,7 @@
   }
 
   function render(item, data) {
-    document.title = "Edu Bridge · " + soften(item.name);
+    document.title = "쏙쏙!다리 · " + soften(item.name);
     document.getElementById("sup-detail-name").textContent = soften(item.name);
 
     var tags = document.getElementById("sup-detail-tags");

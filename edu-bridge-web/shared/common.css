@@ -503,6 +503,10 @@ button {
 /* 로그인·가입 화면 공통 (page-soft 바탕, 가운데 제목, 유형카드, 흰 패널 r24) */
 .e-auth { min-height: 100vh; padding: var(--e-s8) var(--e-s4) var(--e-s16); background: var(--e-page-soft); }
 .e-auth__in { max-width: 520px; margin: 0 auto; }
+/* 서비스 로고 (보호자 로그인 36px, 아이 화면 40px) */
+.e-auth__logo { display: flex; justify-content: center; margin: 0 0 var(--e-s4); }
+.e-auth__logo img { display: block; height: 36px; width: auto; }
+.e-auth--kid .e-auth__logo img { height: 40px; }
 .e-auth__back { display: inline-block; padding: var(--e-s2) 0; color: var(--e-accent); font-weight: 500; text-decoration: underline; }
 .e-auth__title { margin: var(--e-s4) 0 var(--e-s2); text-align: center; font-size: 2rem; }
 .e-auth__sub { margin: 0 0 var(--e-s6); text-align: center; color: var(--e-text2); }
