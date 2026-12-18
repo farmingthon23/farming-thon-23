@@ -2,3 +2,10 @@ fastapi>=0.110
 uvicorn[standard]>=0.29
 supabase>=2.4
 python-dotenv>=1.0
+
+# STEP 07 추론 환경
+numpy==2.3.5
+scikit-learn==1.8.0
+joblib==1.5.3
+
+cryptography>=42

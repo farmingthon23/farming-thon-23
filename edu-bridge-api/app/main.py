@@ -28,3 +28,7 @@ app.add_middleware(
 @app.get("/health")
 def health():
     return {"status": "ok"}
+
+# STEP 07 방식 B 연결
+from .api.feed import router as feed_router
+app.include_router(feed_router)
