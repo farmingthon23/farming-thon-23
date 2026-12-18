@@ -1,0 +1,65 @@
+{
+  "sessions": [
+    {
+      "session_id": "1097354a-8180-498f-84af-dac4fa581fe9",
+      "quality": {
+        "session_id": "1097354a-8180-498f-84af-dac4fa581fe9",
+        "child_id": "anon-test-001",
+        "game_id": "seq_tap",
+        "level": 3,
+        "session_no_game": 1,
+        "date": "2026-12-19",
+        "status": "completed",
+        "stopped_early": false,
+        "quality": "excluded",
+        "reasons": [
+          "fast"
+        ],
+        "pending": [],
+        "input_errors": [],
+        "expected_bank": 10,
+        "played": {
+          "numerator": 10,
+          "denominator": 10,
+          "fraction": 1.0
+        },
+        "fast": {
+          "numerator": 9,
+          "denominator": 10,
+          "fraction": 0.9
+        },
+        "timeout": {
+          "numerator": 0,
+          "denominator": 10,
+          "fraction": 0.0
+        },
+        "same_choice": {
+          "numerator": 0,
+          "denominator": 0,
+          "fraction": null
+        },
+        "analysis_accuracy": {
+          "numerator": 7,
+          "denominator": 10,
+          "fraction": 0.7
+        },
+        "game_accuracy": {
+          "numerator": 7,
+          "denominator": 10,
+          "fraction": 0.7
+        },
+        "hint_used": true,
+        "recorded_passed": false,
+        "recomputed_passed": false,
+        "pass_mismatch": false,
+        "next_level_draft": 3,
+        "coordinate_status": "available",
+        "corrected_time_status": "available"
+      },
+      "metrics": null
+    }
+  ],
+  "review_daily_means": [],
+  "conflicts": [],
+  "legacy_analysis": null
+}

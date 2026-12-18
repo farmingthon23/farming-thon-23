@@ -1,0 +1,352 @@
+{
+ "schema_version": "0.2.0",
+ "session_id": "d5f339c1-a078-41d7-b39f-7ecd089947bd",
+ "child_id": "haneul01",
+ "grade": 2,
+ "game_id": "pattern_pick",
+ "domain": "reasoning",
+ "level": 3,
+ "form_id": "A",
+ "session_no_overall": 1,
+ "session_no_game": 1,
+ "started_at": "2026-12-18T17:08:59.704Z",
+ "duration_ms": 958,
+ "status": "completed",
+ "device": {
+  "os": "Linux",
+  "screen_w_px": null,
+  "screen_h_px": null
+ },
+ "app_version": "0.1.0",
+ "motor_baseline_ms": 520,
+ "level_result": {
+  "passed": true,
+  "finished": true,
+  "hint_used": false,
+  "first_try_acc": 1,
+  "expected_trials": 10,
+  "played_trials": 10,
+  "pass_rule": "끝까지 + 힌트 0회 + 첫 시도 정답률 ≥ 0.8",
+  "level": 3,
+  "next_level": 4,
+  "max_level_cleared": false
+ },
+ "summary": {
+  "n_trials": 10,
+  "accuracy_rate": 1,
+  "rt_median_ms": 20,
+  "hint_rate": 0,
+  "max_load": 1,
+  "top_error_type": null
+ },
+ "trials": [
+  {
+   "trial_no": 1,
+   "item_id": "pp_A_P1",
+   "is_practice": true,
+   "level": 3,
+   "load": 1,
+   "load_unit": "rules",
+   "presented_at_ms": 39,
+   "input_enabled_at_ms": 39,
+   "rt_ms": 19,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "rule_count": 1,
+    "rules": {
+     "shape": "col",
+     "color": "const",
+     "count": "const"
+    },
+    "first_choice_idx": 3
+   }
+  },
+  {
+   "trial_no": 2,
+   "item_id": "pp_A_L03_01",
+   "is_practice": false,
+   "level": 3,
+   "load": 1,
+   "load_unit": "rules",
+   "presented_at_ms": 158,
+   "input_enabled_at_ms": 158,
+   "rt_ms": 20,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "rule_count": 1,
+    "rules": {
+     "shape": "const",
+     "color": "latin2",
+     "count": "const"
+    },
+    "first_choice_idx": 3
+   }
+  },
+  {
+   "trial_no": 3,
+   "item_id": "pp_A_L03_02",
+   "is_practice": false,
+   "level": 3,
+   "load": 1,
+   "load_unit": "rules",
+   "presented_at_ms": 238,
+   "input_enabled_at_ms": 238,
+   "rt_ms": 20,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "rule_count": 1,
+    "rules": {
+     "shape": "const",
+     "color": "latin1",
+     "count": "const"
+    },
+    "first_choice_idx": 0
+   }
+  },
+  {
+   "trial_no": 4,
+   "item_id": "pp_A_L03_03",
+   "is_practice": false,
+   "level": 3,
+   "load": 1,
+   "load_unit": "rules",
+   "presented_at_ms": 318,
+   "input_enabled_at_ms": 318,
+   "rt_ms": 20,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "rule_count": 1,
+    "rules": {
+     "shape": "const",
+     "color": "latin1",
+     "count": "const"
+    },
+    "first_choice_idx": 0
+   }
+  },
+  {
+   "trial_no": 5,
+   "item_id": "pp_A_L03_04",
+   "is_practice": false,
+   "level": 3,
+   "load": 1,
+   "load_unit": "rules",
+   "presented_at_ms": 398,
+   "input_enabled_at_ms": 398,
+   "rt_ms": 20,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "rule_count": 1,
+    "rules": {
+     "shape": "latin2",
+     "color": "const",
+     "count": "const"
+    },
+    "first_choice_idx": 1
+   }
+  },
+  {
+   "trial_no": 6,
+   "item_id": "pp_A_L03_05",
+   "is_practice": false,
+   "level": 3,
+   "load": 1,
+   "load_unit": "rules",
+   "presented_at_ms": 478,
+   "input_enabled_at_ms": 478,
+   "rt_ms": 20,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "rule_count": 1,
+    "rules": {
+     "shape": "latin1",
+     "color": "const",
+     "count": "const"
+    },
+    "first_choice_idx": 0
+   }
+  },
+  {
+   "trial_no": 7,
+   "item_id": "pp_A_L03_06",
+   "is_practice": false,
+   "level": 3,
+   "load": 1,
+   "load_unit": "rules",
+   "presented_at_ms": 558,
+   "input_enabled_at_ms": 558,
+   "rt_ms": 20,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "rule_count": 1,
+    "rules": {
+     "shape": "latin1",
+     "color": "const",
+     "count": "const"
+    },
+    "first_choice_idx": 1
+   }
+  },
+  {
+   "trial_no": 8,
+   "item_id": "pp_A_L03_07",
+   "is_practice": false,
+   "level": 3,
+   "load": 1,
+   "load_unit": "rules",
+   "presented_at_ms": 638,
+   "input_enabled_at_ms": 638,
+   "rt_ms": 20,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "rule_count": 1,
+    "rules": {
+     "shape": "const",
+     "color": "const",
+     "count": "latin2"
+    },
+    "first_choice_idx": 0
+   }
+  },
+  {
+   "trial_no": 9,
+   "item_id": "pp_A_L03_08",
+   "is_practice": false,
+   "level": 3,
+   "load": 1,
+   "load_unit": "rules",
+   "presented_at_ms": 718,
+   "input_enabled_at_ms": 718,
+   "rt_ms": 20,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "rule_count": 1,
+    "rules": {
+     "shape": "latin2",
+     "color": "const",
+     "count": "const"
+    },
+    "first_choice_idx": 3
+   }
+  },
+  {
+   "trial_no": 10,
+   "item_id": "pp_A_L03_09",
+   "is_practice": false,
+   "level": 3,
+   "load": 1,
+   "load_unit": "rules",
+   "presented_at_ms": 798,
+   "input_enabled_at_ms": 798,
+   "rt_ms": 20,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "rule_count": 1,
+    "rules": {
+     "shape": "const",
+     "color": "latin2",
+     "count": "const"
+    },
+    "first_choice_idx": 3
+   }
+  },
+  {
+   "trial_no": 11,
+   "item_id": "pp_A_L03_10",
+   "is_practice": false,
+   "level": 3,
+   "load": 1,
+   "load_unit": "rules",
+   "presented_at_ms": 878,
+   "input_enabled_at_ms": 878,
+   "rt_ms": 20,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "rule_count": 1,
+    "rules": {
+     "shape": "const",
+     "color": "const",
+     "count": "latin1"
+    },
+    "first_choice_idx": 3
+   }
+  }
+ ]
+}

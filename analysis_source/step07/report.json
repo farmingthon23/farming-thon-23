@@ -1,0 +1,57 @@
+{
+  "question": "첫 한 판의 사전 정의된 합성 사례 구분 가능성",
+  "condition": [
+    3,
+    "seq_tap",
+    1,
+    "synthetic09",
+    10,
+    1
+  ],
+  "columns": [
+    "first_error_rate",
+    "hint_rate",
+    "rt_median_ms",
+    "rt_std_ms"
+  ],
+  "model_sha256": "699e803edb13cd1b8dd9a45ffa13166162ce599e519a3f5f348e106f4ba2a4cd",
+  "threshold": 0.5,
+  "score_direction": "higher_is_more_unusual",
+  "train_children": 60,
+  "calibration_children": 6,
+  "train_calibration_overlap": 0,
+  "unit_auc_separated": 1.0,
+  "unit_auc_tied": 0.5,
+  "unit_auc_one_class": null,
+  "unit_confusion": {
+    "tn": 1,
+    "fp": 1,
+    "fn": 1,
+    "tp": 1
+  },
+  "fast_accurate_probe": {
+    "raw_score": -0.5937467790982043,
+    "anomaly_score": 0.5937467790982043,
+    "unusual_pattern": true,
+    "valid": true,
+    "reason": null,
+    "model_version": "step06-demo-v1",
+    "classification_status": "hold",
+    "used_sessions": 1,
+    "observed_values": {
+      "first_error_rate": 0.0,
+      "hint_rate": 0.0,
+      "rt_median_ms": 150.0,
+      "rt_std_ms": 0.0
+    }
+  },
+  "final_auc": null,
+  "target_auc": 0.8,
+  "test_opened": false,
+  "test_positive": null,
+  "test_negative": null,
+  "test_held": null,
+  "reason": "no independently predefined evaluation label table matching fixed first-session model",
+  "coverage": "only grade 3 seq_tap level 1",
+  "real_data": "not evaluated"
+}

@@ -203,7 +203,11 @@
     // 기본값: 세션의 학년(데모 3)이 있으면 학년 칸을 미리 고른다. 값은 저장하지 않고 화면에만 쓴다.
     fillSelect(regionEl, "전체 지역 (서울·전국 제도 포함)", data.regions);
     fillSelect(gradeEl, "전체 학년", data.grades);
-    var childGrade = EduSession.get().childGrade;
+    var session = EduSession.get();
+    var region = (session.parent && session.parent.region) || "";
+    var matched = data.regions.find(function(r){return region.includes(r);});
+    if(matched){regionEl.value=matched;picked.region=matched;}
+    var childGrade = session.childGrade;
     if (childGrade && data.grades.indexOf("초" + childGrade) !== -1) {
       gradeEl.value = "초" + childGrade;
       picked.grade = gradeEl.value;

@@ -189,9 +189,9 @@
 
   if (!EDU_CONFIG.USE_MOCK) {
     // TODO: EDU_CONFIG.API_BASE_URL 로 실제 API 연동 (숏폼 카드 배열은 위 "USE_MOCK=false" TODO 참고)
-    titleEl.textContent = "API 모드는 아직 연결되지 않았습니다.";
-    renderChildren(null);
-    return;
+    async function refresh(){try{const data=await (await fetch('./mock.json')).json();const result=await BridgeApi('feed/shortform');const cards=result.cards.map(c=>({...c,category:c.type,image:'./assets/cards/'+c.id.slice(-2)+'-'+c.type+'.png',alt:c.title}));items=cards.map(c=>({...c,description:c.summary}));renderBanner();renderList(items);renderChildren(null);setupViewer(EduFeedQueue.assignBgm(cards,data.shortform.bgm));introEl.textContent='서버 추천 콘텐츠 '+cards.length+'장';}catch(e){titleEl.textContent='추천 정보를 불러오지 못했어요.';}}
+    const controls=document.createElement('section');const opt=document.createElement('input');opt.type='checkbox';opt.checked=!!window.BridgeUser?.opt;const label=document.createElement('label');label.append(opt,' 학습 지원 숏폼 수신 동의');controls.append(label);opt.onchange=async()=>{try{await BridgeApi('preference',{enabled:opt.checked});await refresh()}catch(e){opt.checked=!opt.checked;alert('동의 변경 실패')}};
+    BridgeApi('config').then(c=>{if(c.USE_MOCK){const b=document.createElement('button');b.textContent='별도 합성 이력 시연 (초3)';b.onclick=async()=>{try{await BridgeApi('example',{});await refresh()}catch(e){alert('초3 및 기록 동의가 필요합니다.')}};controls.append(b)}});introEl.after(controls);refresh();return;
   }
 
   fetch("./mock.json")

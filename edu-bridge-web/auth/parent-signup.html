@@ -181,7 +181,7 @@
       <div id="signup-summary" class="su-error-summary" role="alert" tabindex="-1" hidden></div>
 
       <section class="su-section" aria-labelledby="sec-parent">
-        <h2 id="sec-parent">보호자 정보</h2>
+        <h2 id="sec-parent">보호자 정보</h2><label class="su-label">로그인 이메일<input class="su-input" id="account-email" type="email" autocomplete="email"></label><label class="su-label">비밀번호 (10자 이상)<input class="su-input" id="account-password" type="password" autocomplete="new-password"></label>
         <div class="su-field">
           <label class="su-label" for="parent-nickname">
             보호자 닉네임 <span class="su-badge su-badge-required">필수</span>
@@ -200,7 +200,7 @@
       </section>
 
       <section class="su-section" aria-labelledby="sec-child">
-        <h2 id="sec-child">아이 정보</h2>
+        <h2 id="sec-child">아이 정보</h2><label class="su-label">아동 입장 PIN (숫자 6~12자리)<input class="su-input" id="child-pin" type="password" inputmode="numeric" autocomplete="new-password"></label>
         <div class="su-field">
           <label class="su-label" for="child-name">
             아이 이름(별명) <span class="su-badge su-badge-optional">선택</span>
@@ -227,9 +227,9 @@
             <option value="1">초등 1학년</option>
             <option value="2">초등 2학년</option>
             <option value="3">초등 3학년</option>
-            <option value="4">초등 4학년</option>
-            <option value="5">초등 5학년</option>
-            <option value="6">초등 6학년</option>
+            
+            
+            
           </select>
           <p class="su-hint" id="hint-grade">주민등록번호와 생년월일은 받지 않아요. 학년으로만 알맞은 정보를 찾아요.</p>
           <p class="su-field-error" id="err-grade"></p>
@@ -384,7 +384,7 @@
         if (attempted) validate();
       });
 
-      form.addEventListener("submit", function (event) {
+      form.addEventListener("submit", async function (event) {
         event.preventDefault();
         serverError.textContent = "";
         attempted = true;
@@ -418,7 +418,7 @@
           //     "consentSigned": true,
           //     "consentSignedAt": "2026-01-01T09:00:00.000Z"
           //   }
-          serverError.textContent = "실제 API 가입은 아직 연결되지 않았습니다. (USE_MOCK=true 에서 사용하세요)";
+          try { await BridgeApi('auth/parent-signup',{nickname:document.getElementById('parent-nickname').value,region:document.getElementById('parent-region').value,childId:idInput.value,childName:document.getElementById('child-name').value,childGrade:Number(document.getElementById('child-grade').value),supportTags,consentSigned:true,email:document.getElementById('account-email').value,password:document.getElementById('account-password').value,childPin:document.getElementById('child-pin').value});location.href='../parent/feed/index.html'; } catch(e){serverError.textContent='가입 정보를 확인하세요. 로컬은 테스트 계정 전용이며 실제 계정은 사전 등록이 필요합니다.';}
           return;
         }
 

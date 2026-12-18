@@ -8,7 +8,7 @@
   "use strict";
 
   global.EDU_CONFIG = {
-    API_BASE_URL: "http://localhost:8000",
-    USE_MOCK: true
+    API_BASE_URL: location.origin,
+    USE_MOCK: false
   };
 })(window);
