@@ -10,13 +10,19 @@
 
   // 놀이 이름은 [ ] 자리 표시. 실제 놀이가 정해지면 이 배열만 바꾼다.
   var GAMES = [
-    { id: "play-1", name: "[놀이 1]" },
-    { id: "play-2", name: "[놀이 2]" },
-    { id: "play-3", name: "[놀이 3]" },
-    { id: "play-4", name: "[놀이 4]" },
-    { id: "play-5", name: "[놀이 5]" }
+    { id: "g01", name: "놀이 1", href: "../games/g01/index.html" },
+    { id: "g02", name: "놀이 2", href: "../games/g02/index.html" },
+    { id: "g03", name: "놀이 3", href: "../games/g03/index.html" },
+    { id: "g04", name: "놀이 4", href: "../games/g04/index.html" },
+    { id: "g05", name: "놀이 5", href: "../games/g05/index.html" },
+    { id: "g06", name: "놀이 6", href: "../games/g06/index.html" },
+    { id: "g07", name: "놀이 7", href: "../games/g07/index.html" },
+    { id: "g08", name: "놀이 8", href: "../games/g08/index.html" },
+    { id: "g09", name: "놀이 9", href: "../games/g09/index.html" },
+    { id: "g10", name: "놀이 10", href: "../games/g10/index.html" }
   ];
 
+  var screenEl = document.getElementById("play-stage-screen");
   var listEl = document.getElementById("play-list");
   var dotsEl = document.getElementById("play-progress-dots");
   var textEl = document.getElementById("play-progress-text");
@@ -67,7 +73,20 @@
   }
 
   function render() {
-    titleEl.textContent = "놀이 " + (current + 1) + " · " + GAMES[current].name;
+    var game = GAMES[current];
+    titleEl.textContent = "놀이 " + (current + 1) + " · " + game.name;
+
+    // 이미 같은 게임이 열려 있지 않을 때만 iframe 교체 (다 했어요 클릭 시 게임 리셋 방지)
+    if (screenEl.dataset.gameId !== game.id) {
+      screenEl.dataset.gameId = game.id;
+      screenEl.textContent = "";
+      var frame = document.createElement("iframe");
+      frame.className = "play-stage__frame";
+      frame.src = game.href;
+      frame.title = game.name;
+      screenEl.appendChild(frame);
+    }
+
     renderList();
     renderProgress();
   }
