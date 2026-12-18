@@ -1,0 +1,6749 @@
+{
+ "schema_version": "0.2.0",
+ "game_id": "num_sense",
+ "domain": "learning",
+ "seed": 20261218,
+ "forms": {
+  "A": {
+   "params": {
+    "levels": 10,
+    "items_per_level": 10,
+    "mix_per_level": "많은 쪽 3 + 적은 쪽 3 + 식 맞추기 4 (순서 섞음)",
+    "max_count_by_level": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "ratio_range_by_level": [
+     [
+      2.0,
+      99
+     ],
+     [
+      1.8,
+      99
+     ],
+     [
+      1.6,
+      3.0
+     ],
+     [
+      1.5,
+      2.5
+     ],
+     [
+      1.4,
+      2.0
+     ],
+     [
+      1.3,
+      1.8
+     ],
+     [
+      1.25,
+      1.6
+     ],
+     [
+      1.2,
+      1.5
+     ],
+     [
+      1.15,
+      1.4
+     ],
+     [
+      1.1,
+      1.3
+     ]
+    ],
+    "equation_sum_by_level": [
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      12
+     ],
+     [
+      9,
+      13
+     ],
+     [
+      10,
+      15
+     ],
+     [
+      11,
+      17
+     ]
+    ],
+    "note": "점 개수 외 단서(전체 면적 등)를 통제하지 않았다. 필요하면 렌더링 단계에서 보정"
+   },
+   "practice": [
+    {
+     "item_id": "ns_A_P1",
+     "is_practice": true,
+     "level": 0,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 3,
+     "value_b": 1,
+     "ratio": 3.0,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_P2",
+     "is_practice": true,
+     "level": 0,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 3,
+     "value_b": 1,
+     "ratio": 3.0,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_P3",
+     "is_practice": true,
+     "level": 0,
+     "item_type": "equation",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 2,
+     "value_b": 3,
+     "answer_expr": "2+3",
+     "options": [
+      {
+       "expr": "5+8",
+       "error_type": "other"
+      },
+      {
+       "expr": "2+4",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "2+3",
+       "error_type": null
+      },
+      {
+       "expr": "3-2",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 2
+    }
+   ],
+   "items": [
+    {
+     "item_id": "ns_A_L01_01",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 1,
+     "value_b": 4,
+     "ratio": 4.0,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L01_02",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 4,
+     "value_b": 1,
+     "ratio": 4.0,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L01_03",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "equation",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 1,
+     "value_b": 3,
+     "answer_expr": "1+3",
+     "options": [
+      {
+       "expr": "3-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "3+3",
+       "error_type": "other"
+      },
+      {
+       "expr": "1+3",
+       "error_type": null
+      },
+      {
+       "expr": "1+2",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_A_L01_04",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "equation",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 4,
+     "value_b": 1,
+     "answer_expr": "4+1",
+     "options": [
+      {
+       "expr": "4-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "3+5",
+       "error_type": "other"
+      },
+      {
+       "expr": "4+1",
+       "error_type": null
+      },
+      {
+       "expr": "3+1",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_A_L01_05",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 5,
+     "value_b": 2,
+     "ratio": 2.5,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L01_06",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 1,
+     "value_b": 6,
+     "ratio": 6.0,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L01_07",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 6,
+     "value_b": 2,
+     "ratio": 3.0,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L01_08",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "equation",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 2,
+     "value_b": 2,
+     "answer_expr": "2+2",
+     "options": [
+      {
+       "expr": "2+2",
+       "error_type": null
+      },
+      {
+       "expr": "2+1",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "8+2",
+       "error_type": "other"
+      },
+      {
+       "expr": "2-2",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_A_L01_09",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 1,
+     "value_b": 6,
+     "ratio": 6.0,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L01_10",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "equation",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 3,
+     "value_b": 2,
+     "answer_expr": "3+2",
+     "options": [
+      {
+       "expr": "3+2",
+       "error_type": null
+      },
+      {
+       "expr": "4+2",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "8+5",
+       "error_type": "other"
+      },
+      {
+       "expr": "3-2",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_A_L02_01",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 3,
+     "value_b": 6,
+     "ratio": 2.0,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L02_02",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "equation",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 2,
+     "value_b": 2,
+     "answer_expr": "2+2",
+     "options": [
+      {
+       "expr": "2+2",
+       "error_type": null
+      },
+      {
+       "expr": "2+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "2-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "4+2",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_A_L02_03",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 3,
+     "value_b": 6,
+     "ratio": 2.0,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L02_04",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 4,
+     "value_b": 2,
+     "ratio": 2.0,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L02_05",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "equation",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 2,
+     "value_b": 3,
+     "answer_expr": "2+3",
+     "options": [
+      {
+       "expr": "3-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "2+3",
+       "error_type": null
+      },
+      {
+       "expr": "3+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "1+3",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_A_L02_06",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 2,
+     "value_b": 7,
+     "ratio": 3.5,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L02_07",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 2,
+     "value_b": 5,
+     "ratio": 2.5,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L02_08",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 1,
+     "value_b": 2,
+     "ratio": 2.0,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L02_09",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "equation",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 1,
+     "value_b": 3,
+     "answer_expr": "1+3",
+     "options": [
+      {
+       "expr": "3-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "8+6",
+       "error_type": "other"
+      },
+      {
+       "expr": "2+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "1+3",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_A_L02_10",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "equation",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 1,
+     "value_b": 2,
+     "answer_expr": "1+2",
+     "options": [
+      {
+       "expr": "2-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "2+2",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "3+6",
+       "error_type": "other"
+      },
+      {
+       "expr": "1+2",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_A_L03_01",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 4,
+     "value_b": 7,
+     "ratio": 1.75,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L03_02",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 5,
+     "value_b": 2,
+     "ratio": 2.5,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L03_03",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "equation",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 3,
+     "value_b": 3,
+     "answer_expr": "3+3",
+     "options": [
+      {
+       "expr": "3-3",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "3+3",
+       "error_type": null
+      },
+      {
+       "expr": "2+8",
+       "error_type": "other"
+      },
+      {
+       "expr": "3+2",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_A_L03_04",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 3,
+     "value_b": 5,
+     "ratio": 1.667,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L03_05",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 7,
+     "value_b": 3,
+     "ratio": 2.333,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L03_06",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "equation",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 2,
+     "value_b": 3,
+     "answer_expr": "2+3",
+     "options": [
+      {
+       "expr": "4+1",
+       "error_type": "other"
+      },
+      {
+       "expr": "2+3",
+       "error_type": null
+      },
+      {
+       "expr": "3-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "2+2",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_A_L03_07",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "equation",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 3,
+     "value_b": 1,
+     "answer_expr": "3+1",
+     "options": [
+      {
+       "expr": "6+6",
+       "error_type": "other"
+      },
+      {
+       "expr": "3+2",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "3+1",
+       "error_type": null
+      },
+      {
+       "expr": "3-1",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_A_L03_08",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 4,
+     "value_b": 2,
+     "ratio": 2.0,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L03_09",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 4,
+     "value_b": 2,
+     "ratio": 2.0,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L03_10",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "equation",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 1,
+     "value_b": 5,
+     "answer_expr": "1+5",
+     "options": [
+      {
+       "expr": "5-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "1+5",
+       "error_type": null
+      },
+      {
+       "expr": "1+6",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "7+7",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_A_L04_01",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "equation",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 2,
+     "value_b": 6,
+     "answer_expr": "2+6",
+     "options": [
+      {
+       "expr": "9+3",
+       "error_type": "other"
+      },
+      {
+       "expr": "2+6",
+       "error_type": null
+      },
+      {
+       "expr": "1+6",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "6-2",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_A_L04_02",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "equation",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 3,
+     "value_b": 5,
+     "answer_expr": "3+5",
+     "options": [
+      {
+       "expr": "3+5",
+       "error_type": null
+      },
+      {
+       "expr": "2+5",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "3+2",
+       "error_type": "other"
+      },
+      {
+       "expr": "5-3",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_A_L04_03",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 3,
+     "value_b": 7,
+     "ratio": 2.333,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L04_04",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "equation",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 4,
+     "value_b": 1,
+     "answer_expr": "4+1",
+     "options": [
+      {
+       "expr": "4+1",
+       "error_type": null
+      },
+      {
+       "expr": "4+7",
+       "error_type": "other"
+      },
+      {
+       "expr": "4-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "4+2",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_A_L04_05",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 7,
+     "value_b": 3,
+     "ratio": 2.333,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L04_06",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 7,
+     "value_b": 3,
+     "ratio": 2.333,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L04_07",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 5,
+     "value_b": 9,
+     "ratio": 1.8,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L04_08",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "equation",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 1,
+     "value_b": 7,
+     "answer_expr": "1+7",
+     "options": [
+      {
+       "expr": "9+9",
+       "error_type": "other"
+      },
+      {
+       "expr": "1+7",
+       "error_type": null
+      },
+      {
+       "expr": "7-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "1+6",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_A_L04_09",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 2,
+     "value_b": 3,
+     "ratio": 1.5,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L04_10",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 4,
+     "value_b": 7,
+     "ratio": 1.75,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L05_01",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "equation",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 1,
+     "value_b": 8,
+     "answer_expr": "1+8",
+     "options": [
+      {
+       "expr": "1+8",
+       "error_type": null
+      },
+      {
+       "expr": "4+8",
+       "error_type": "other"
+      },
+      {
+       "expr": "8-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "2+8",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_A_L05_02",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 6,
+     "value_b": 4,
+     "ratio": 1.5,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L05_03",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "equation",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 3,
+     "value_b": 5,
+     "answer_expr": "3+5",
+     "options": [
+      {
+       "expr": "6+8",
+       "error_type": "other"
+      },
+      {
+       "expr": "2+5",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "5-3",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "3+5",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_A_L05_04",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 5,
+     "value_b": 8,
+     "ratio": 1.6,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L05_05",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "equation",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 7,
+     "value_b": 1,
+     "answer_expr": "7+1",
+     "options": [
+      {
+       "expr": "7+1",
+       "error_type": null
+      },
+      {
+       "expr": "7-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "2+1",
+       "error_type": "other"
+      },
+      {
+       "expr": "8+1",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_A_L05_06",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 8,
+     "value_b": 5,
+     "ratio": 1.6,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L05_07",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 5,
+     "value_b": 3,
+     "ratio": 1.667,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L05_08",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 6,
+     "value_b": 3,
+     "ratio": 2.0,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L05_09",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "equation",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 6,
+     "value_b": 3,
+     "answer_expr": "6+3",
+     "options": [
+      {
+       "expr": "6+3",
+       "error_type": null
+      },
+      {
+       "expr": "7+7",
+       "error_type": "other"
+      },
+      {
+       "expr": "6-3",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "6+2",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_A_L05_10",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 9,
+     "value_b": 5,
+     "ratio": 1.8,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L06_01",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "equation",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 1,
+     "value_b": 9,
+     "answer_expr": "1+9",
+     "options": [
+      {
+       "expr": "1+10",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "9-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "1+9",
+       "error_type": null
+      },
+      {
+       "expr": "6+4",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_A_L06_02",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 7,
+     "value_b": 11,
+     "ratio": 1.571,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L06_03",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 7,
+     "value_b": 4,
+     "ratio": 1.75,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L06_04",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "equation",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 7,
+     "value_b": 1,
+     "answer_expr": "7+1",
+     "options": [
+      {
+       "expr": "8+1",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "3+2",
+       "error_type": "other"
+      },
+      {
+       "expr": "7+1",
+       "error_type": null
+      },
+      {
+       "expr": "7-1",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_A_L06_05",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 9,
+     "value_b": 5,
+     "ratio": 1.8,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L06_06",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "equation",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 6,
+     "value_b": 1,
+     "answer_expr": "6+1",
+     "options": [
+      {
+       "expr": "1+3",
+       "error_type": "other"
+      },
+      {
+       "expr": "6+1",
+       "error_type": null
+      },
+      {
+       "expr": "6-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "7+1",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_A_L06_07",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 6,
+     "value_b": 4,
+     "ratio": 1.5,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L06_08",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 9,
+     "value_b": 5,
+     "ratio": 1.8,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L06_09",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "equation",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 4,
+     "value_b": 5,
+     "answer_expr": "4+5",
+     "options": [
+      {
+       "expr": "3+5",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "4+5",
+       "error_type": null
+      },
+      {
+       "expr": "3+9",
+       "error_type": "other"
+      },
+      {
+       "expr": "5-4",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_A_L06_10",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 5,
+     "value_b": 3,
+     "ratio": 1.667,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L07_01",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "equation",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 4,
+     "value_b": 4,
+     "answer_expr": "4+4",
+     "options": [
+      {
+       "expr": "3+4",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "8+8",
+       "error_type": "other"
+      },
+      {
+       "expr": "4-4",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "4+4",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_A_L07_02",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 7,
+     "value_b": 5,
+     "ratio": 1.4,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L07_03",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 5,
+     "value_b": 8,
+     "ratio": 1.6,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L07_04",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 10,
+     "value_b": 8,
+     "ratio": 1.25,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L07_05",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "equation",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 4,
+     "value_b": 6,
+     "answer_expr": "4+6",
+     "options": [
+      {
+       "expr": "4+6",
+       "error_type": null
+      },
+      {
+       "expr": "5+6",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "6+3",
+       "error_type": "other"
+      },
+      {
+       "expr": "6-4",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_A_L07_06",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 7,
+     "value_b": 10,
+     "ratio": 1.429,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L07_07",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 5,
+     "value_b": 4,
+     "ratio": 1.25,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L07_08",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "equation",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 9,
+     "value_b": 2,
+     "answer_expr": "9+2",
+     "options": [
+      {
+       "expr": "9+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "3+4",
+       "error_type": "other"
+      },
+      {
+       "expr": "9-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "9+2",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_A_L07_09",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 8,
+     "value_b": 5,
+     "ratio": 1.6,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L07_10",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "equation",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 2,
+     "value_b": 6,
+     "answer_expr": "2+6",
+     "options": [
+      {
+       "expr": "7+3",
+       "error_type": "other"
+      },
+      {
+       "expr": "2+5",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "6-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "2+6",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_A_L08_01",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 8,
+     "value_b": 10,
+     "ratio": 1.25,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L08_02",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "equation",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 6,
+     "value_b": 5,
+     "answer_expr": "6+5",
+     "options": [
+      {
+       "expr": "8+1",
+       "error_type": "other"
+      },
+      {
+       "expr": "6-5",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "6+5",
+       "error_type": null
+      },
+      {
+       "expr": "5+5",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_A_L08_03",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 2,
+     "value_b": 3,
+     "ratio": 1.5,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L08_04",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 11,
+     "value_b": 9,
+     "ratio": 1.222,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L08_05",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 10,
+     "value_b": 12,
+     "ratio": 1.2,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L08_06",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "equation",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 8,
+     "value_b": 4,
+     "answer_expr": "8+4",
+     "options": [
+      {
+       "expr": "8+5",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "5+2",
+       "error_type": "other"
+      },
+      {
+       "expr": "8+4",
+       "error_type": null
+      },
+      {
+       "expr": "8-4",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_A_L08_07",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 9,
+     "value_b": 7,
+     "ratio": 1.286,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L08_08",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "equation",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 5,
+     "value_b": 4,
+     "answer_expr": "5+4",
+     "options": [
+      {
+       "expr": "5+4",
+       "error_type": null
+      },
+      {
+       "expr": "6+4",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "8+5",
+       "error_type": "other"
+      },
+      {
+       "expr": "5-4",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_A_L08_09",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 10,
+     "value_b": 13,
+     "ratio": 1.3,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L08_10",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "equation",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 6,
+     "value_b": 4,
+     "answer_expr": "6+4",
+     "options": [
+      {
+       "expr": "5+4",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "6-4",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "6+2",
+       "error_type": "other"
+      },
+      {
+       "expr": "6+4",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_A_L09_01",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 4,
+     "value_b": 5,
+     "ratio": 1.25,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L09_02",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "equation",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 8,
+     "value_b": 3,
+     "answer_expr": "8+3",
+     "options": [
+      {
+       "expr": "9+4",
+       "error_type": "other"
+      },
+      {
+       "expr": "8+3",
+       "error_type": null
+      },
+      {
+       "expr": "8+2",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "8-3",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_A_L09_03",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 9,
+     "value_b": 7,
+     "ratio": 1.286,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L09_04",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 9,
+     "value_b": 11,
+     "ratio": 1.222,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L09_05",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 6,
+     "value_b": 8,
+     "ratio": 1.333,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L09_06",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "equation",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 9,
+     "value_b": 6,
+     "answer_expr": "9+6",
+     "options": [
+      {
+       "expr": "9-6",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "9+7",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "7+3",
+       "error_type": "other"
+      },
+      {
+       "expr": "9+6",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_A_L09_07",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "equation",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 4,
+     "value_b": 6,
+     "answer_expr": "4+6",
+     "options": [
+      {
+       "expr": "6-4",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "4+6",
+       "error_type": null
+      },
+      {
+       "expr": "7+7",
+       "error_type": "other"
+      },
+      {
+       "expr": "4+7",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_A_L09_08",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 5,
+     "value_b": 6,
+     "ratio": 1.2,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L09_09",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 5,
+     "value_b": 7,
+     "ratio": 1.4,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L09_10",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "equation",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 9,
+     "value_b": 1,
+     "answer_expr": "9+1",
+     "options": [
+      {
+       "expr": "9-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "7+4",
+       "error_type": "other"
+      },
+      {
+       "expr": "8+1",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "9+1",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_A_L10_01",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 10,
+     "value_b": 12,
+     "ratio": 1.2,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L10_02",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 10,
+     "value_b": 13,
+     "ratio": 1.3,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L10_03",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "equation",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 7,
+     "value_b": 9,
+     "answer_expr": "7+9",
+     "options": [
+      {
+       "expr": "8+9",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "8+6",
+       "error_type": "other"
+      },
+      {
+       "expr": "9-7",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "7+9",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_A_L10_04",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "equation",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 6,
+     "value_b": 8,
+     "answer_expr": "6+8",
+     "options": [
+      {
+       "expr": "8-6",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "6+7",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "6+8",
+       "error_type": null
+      },
+      {
+       "expr": "4+2",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_A_L10_05",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 10,
+     "value_b": 8,
+     "ratio": 1.25,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_A_L10_06",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 4,
+     "value_b": 5,
+     "ratio": 1.25,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L10_07",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "equation",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 9,
+     "value_b": 2,
+     "answer_expr": "9+2",
+     "options": [
+      {
+       "expr": "9+1",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "9-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "4+8",
+       "error_type": "other"
+      },
+      {
+       "expr": "9+2",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_A_L10_08",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "equation",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 7,
+     "value_b": 5,
+     "answer_expr": "7+5",
+     "options": [
+      {
+       "expr": "7-5",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "5+8",
+       "error_type": "other"
+      },
+      {
+       "expr": "7+5",
+       "error_type": null
+      },
+      {
+       "expr": "7+6",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_A_L10_09",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 10,
+     "value_b": 13,
+     "ratio": 1.3,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_A_L10_10",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 13,
+     "value_b": 10,
+     "ratio": 1.3,
+     "answer_side": "left",
+     "question": "more"
+    }
+   ]
+  },
+  "B": {
+   "params": {
+    "levels": 10,
+    "items_per_level": 10,
+    "mix_per_level": "많은 쪽 3 + 적은 쪽 3 + 식 맞추기 4 (순서 섞음)",
+    "max_count_by_level": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "ratio_range_by_level": [
+     [
+      2.0,
+      99
+     ],
+     [
+      1.8,
+      99
+     ],
+     [
+      1.6,
+      3.0
+     ],
+     [
+      1.5,
+      2.5
+     ],
+     [
+      1.4,
+      2.0
+     ],
+     [
+      1.3,
+      1.8
+     ],
+     [
+      1.25,
+      1.6
+     ],
+     [
+      1.2,
+      1.5
+     ],
+     [
+      1.15,
+      1.4
+     ],
+     [
+      1.1,
+      1.3
+     ]
+    ],
+    "equation_sum_by_level": [
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      12
+     ],
+     [
+      9,
+      13
+     ],
+     [
+      10,
+      15
+     ],
+     [
+      11,
+      17
+     ]
+    ],
+    "note": "점 개수 외 단서(전체 면적 등)를 통제하지 않았다. 필요하면 렌더링 단계에서 보정"
+   },
+   "practice": [
+    {
+     "item_id": "ns_B_P1",
+     "is_practice": true,
+     "level": 0,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 4,
+     "value_b": 2,
+     "ratio": 2.0,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_P2",
+     "is_practice": true,
+     "level": 0,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 3,
+     "value_b": 6,
+     "ratio": 2.0,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_P3",
+     "is_practice": true,
+     "level": 0,
+     "item_type": "equation",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 1,
+     "value_b": 1,
+     "answer_expr": "1+1",
+     "options": [
+      {
+       "expr": "1-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "6+1",
+       "error_type": "other"
+      },
+      {
+       "expr": "1+2",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "1+1",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    }
+   ],
+   "items": [
+    {
+     "item_id": "ns_B_L01_01",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 4,
+     "value_b": 1,
+     "ratio": 4.0,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L01_02",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "equation",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 4,
+     "value_b": 1,
+     "answer_expr": "4+1",
+     "options": [
+      {
+       "expr": "4+1",
+       "error_type": null
+      },
+      {
+       "expr": "3+1",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "5+6",
+       "error_type": "other"
+      },
+      {
+       "expr": "4-1",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_B_L01_03",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 1,
+     "value_b": 3,
+     "ratio": 3.0,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L01_04",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 1,
+     "value_b": 2,
+     "ratio": 2.0,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L01_05",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 2,
+     "value_b": 5,
+     "ratio": 2.5,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L01_06",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "equation",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 1,
+     "value_b": 2,
+     "answer_expr": "1+2",
+     "options": [
+      {
+       "expr": "1+2",
+       "error_type": null
+      },
+      {
+       "expr": "1+1",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "2-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "9+6",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_B_L01_07",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 3,
+     "value_b": 6,
+     "ratio": 2.0,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L01_08",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "equation",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 2,
+     "value_b": 2,
+     "answer_expr": "2+2",
+     "options": [
+      {
+       "expr": "2+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "7+8",
+       "error_type": "other"
+      },
+      {
+       "expr": "2-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "2+2",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_B_L01_09",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 4,
+     "value_b": 1,
+     "ratio": 4.0,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L01_10",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "equation",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 3,
+     "value_b": 1,
+     "answer_expr": "3+1",
+     "options": [
+      {
+       "expr": "3+1",
+       "error_type": null
+      },
+      {
+       "expr": "3-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "3+2",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "4+9",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_B_L02_01",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 5,
+     "value_b": 2,
+     "ratio": 2.5,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L02_02",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "equation",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 4,
+     "value_b": 1,
+     "answer_expr": "4+1",
+     "options": [
+      {
+       "expr": "4-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "5+7",
+       "error_type": "other"
+      },
+      {
+       "expr": "5+1",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "4+1",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_B_L02_03",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 1,
+     "value_b": 6,
+     "ratio": 6.0,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L02_04",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 1,
+     "value_b": 3,
+     "ratio": 3.0,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L02_05",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "equation",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 1,
+     "value_b": 3,
+     "answer_expr": "1+3",
+     "options": [
+      {
+       "expr": "3-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "1+4",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "3+4",
+       "error_type": "other"
+      },
+      {
+       "expr": "1+3",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_B_L02_06",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 2,
+     "value_b": 5,
+     "ratio": 2.5,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L02_07",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 6,
+     "value_b": 3,
+     "ratio": 2.0,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L02_08",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "equation",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 3,
+     "value_b": 2,
+     "answer_expr": "3+2",
+     "options": [
+      {
+       "expr": "6+4",
+       "error_type": "other"
+      },
+      {
+       "expr": "3-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "3+2",
+       "error_type": null
+      },
+      {
+       "expr": "3+1",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_B_L02_09",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 4,
+     "value_b": 1,
+     "ratio": 4.0,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L02_10",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "equation",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 2,
+     "value_b": 2,
+     "answer_expr": "2+2",
+     "options": [
+      {
+       "expr": "2-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "2+2",
+       "error_type": null
+      },
+      {
+       "expr": "2+8",
+       "error_type": "other"
+      },
+      {
+       "expr": "3+2",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_B_L03_01",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "equation",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 6,
+     "value_b": 1,
+     "answer_expr": "6+1",
+     "options": [
+      {
+       "expr": "5+1",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "6+1",
+       "error_type": null
+      },
+      {
+       "expr": "5+9",
+       "error_type": "other"
+      },
+      {
+       "expr": "6-1",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_B_L03_02",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 5,
+     "value_b": 3,
+     "ratio": 1.667,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L03_03",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 2,
+     "value_b": 4,
+     "ratio": 2.0,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L03_04",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 4,
+     "value_b": 7,
+     "ratio": 1.75,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L03_05",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "equation",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 3,
+     "value_b": 1,
+     "answer_expr": "3+1",
+     "options": [
+      {
+       "expr": "3-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "3+1",
+       "error_type": null
+      },
+      {
+       "expr": "6+3",
+       "error_type": "other"
+      },
+      {
+       "expr": "4+1",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_B_L03_06",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 5,
+     "value_b": 3,
+     "ratio": 1.667,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L03_07",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 5,
+     "value_b": 8,
+     "ratio": 1.6,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L03_08",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "equation",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 4,
+     "value_b": 1,
+     "answer_expr": "4+1",
+     "options": [
+      {
+       "expr": "4-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "4+4",
+       "error_type": "other"
+      },
+      {
+       "expr": "3+1",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "4+1",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_B_L03_09",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "equation",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 2,
+     "value_b": 3,
+     "answer_expr": "2+3",
+     "options": [
+      {
+       "expr": "3+4",
+       "error_type": "other"
+      },
+      {
+       "expr": "1+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "3-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "2+3",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_B_L03_10",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 7,
+     "value_b": 4,
+     "ratio": 1.75,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L04_01",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 4,
+     "value_b": 6,
+     "ratio": 1.5,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L04_02",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "equation",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 3,
+     "value_b": 5,
+     "answer_expr": "3+5",
+     "options": [
+      {
+       "expr": "7+1",
+       "error_type": "other"
+      },
+      {
+       "expr": "4+5",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "3+5",
+       "error_type": null
+      },
+      {
+       "expr": "5-3",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_B_L04_03",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 1,
+     "value_b": 2,
+     "ratio": 2.0,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L04_04",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 7,
+     "value_b": 4,
+     "ratio": 1.75,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L04_05",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "equation",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 7,
+     "value_b": 1,
+     "answer_expr": "7+1",
+     "options": [
+      {
+       "expr": "7+1",
+       "error_type": null
+      },
+      {
+       "expr": "2+8",
+       "error_type": "other"
+      },
+      {
+       "expr": "7-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "6+1",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_B_L04_06",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 9,
+     "value_b": 4,
+     "ratio": 2.25,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L04_07",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 2,
+     "value_b": 1,
+     "ratio": 2.0,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L04_08",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 7,
+     "value_b": 4,
+     "ratio": 1.75,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L04_09",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "equation",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 5,
+     "value_b": 2,
+     "answer_expr": "5+2",
+     "options": [
+      {
+       "expr": "5+2",
+       "error_type": null
+      },
+      {
+       "expr": "5+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "5-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "8+5",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_B_L04_10",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "equation",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 1,
+     "value_b": 4,
+     "answer_expr": "1+4",
+     "options": [
+      {
+       "expr": "1+4",
+       "error_type": null
+      },
+      {
+       "expr": "3+6",
+       "error_type": "other"
+      },
+      {
+       "expr": "4-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "1+3",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_B_L05_01",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "equation",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 4,
+     "value_b": 4,
+     "answer_expr": "4+4",
+     "options": [
+      {
+       "expr": "4-4",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "6+5",
+       "error_type": "other"
+      },
+      {
+       "expr": "4+4",
+       "error_type": null
+      },
+      {
+       "expr": "3+4",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_B_L05_02",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "equation",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 3,
+     "value_b": 6,
+     "answer_expr": "3+6",
+     "options": [
+      {
+       "expr": "8+9",
+       "error_type": "other"
+      },
+      {
+       "expr": "3+5",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "3+6",
+       "error_type": null
+      },
+      {
+       "expr": "6-3",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_B_L05_03",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 10,
+     "value_b": 7,
+     "ratio": 1.429,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L05_04",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 6,
+     "value_b": 4,
+     "ratio": 1.5,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L05_05",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 2,
+     "value_b": 3,
+     "ratio": 1.5,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L05_06",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 3,
+     "value_b": 5,
+     "ratio": 1.667,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L05_07",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "equation",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 5,
+     "value_b": 3,
+     "answer_expr": "5+3",
+     "options": [
+      {
+       "expr": "6+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "5-3",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "5+3",
+       "error_type": null
+      },
+      {
+       "expr": "5+5",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_B_L05_08",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 8,
+     "value_b": 5,
+     "ratio": 1.6,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L05_09",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "equation",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 4,
+     "value_b": 3,
+     "answer_expr": "4+3",
+     "options": [
+      {
+       "expr": "4+3",
+       "error_type": null
+      },
+      {
+       "expr": "5+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "4-3",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "7+9",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_B_L05_10",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 4,
+     "value_b": 7,
+     "ratio": 1.75,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L06_01",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 5,
+     "value_b": 8,
+     "ratio": 1.6,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L06_02",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "equation",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 5,
+     "value_b": 2,
+     "answer_expr": "5+2",
+     "options": [
+      {
+       "expr": "5+2",
+       "error_type": null
+      },
+      {
+       "expr": "5+1",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "5-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "2+4",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_B_L06_03",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "equation",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 2,
+     "value_b": 6,
+     "answer_expr": "2+6",
+     "options": [
+      {
+       "expr": "6-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "3+6",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "2+6",
+       "error_type": null
+      },
+      {
+       "expr": "4+1",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_B_L06_04",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 5,
+     "value_b": 7,
+     "ratio": 1.4,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L06_05",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "equation",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 1,
+     "value_b": 9,
+     "answer_expr": "1+9",
+     "options": [
+      {
+       "expr": "3+4",
+       "error_type": "other"
+      },
+      {
+       "expr": "9-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "1+10",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "1+9",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_B_L06_06",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 10,
+     "value_b": 6,
+     "ratio": 1.667,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L06_07",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "equation",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 4,
+     "value_b": 3,
+     "answer_expr": "4+3",
+     "options": [
+      {
+       "expr": "4+3",
+       "error_type": null
+      },
+      {
+       "expr": "4-3",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "4+2",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "8+9",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_B_L06_08",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 7,
+     "value_b": 5,
+     "ratio": 1.4,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L06_09",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 6,
+     "value_b": 9,
+     "ratio": 1.5,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L06_10",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 7,
+     "value_b": 5,
+     "ratio": 1.4,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L07_01",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 7,
+     "value_b": 9,
+     "ratio": 1.286,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L07_02",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 9,
+     "value_b": 6,
+     "ratio": 1.5,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L07_03",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "equation",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 5,
+     "value_b": 4,
+     "answer_expr": "5+4",
+     "options": [
+      {
+       "expr": "5-4",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "5+4",
+       "error_type": null
+      },
+      {
+       "expr": "4+4",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "5+6",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_B_L07_04",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "equation",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 2,
+     "value_b": 6,
+     "answer_expr": "2+6",
+     "options": [
+      {
+       "expr": "6-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "8+9",
+       "error_type": "other"
+      },
+      {
+       "expr": "2+6",
+       "error_type": null
+      },
+      {
+       "expr": "2+7",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_B_L07_05",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 12,
+     "value_b": 9,
+     "ratio": 1.333,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L07_06",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "equation",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 7,
+     "value_b": 3,
+     "answer_expr": "7+3",
+     "options": [
+      {
+       "expr": "6+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "7+3",
+       "error_type": null
+      },
+      {
+       "expr": "7-3",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "3+1",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_B_L07_07",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 6,
+     "value_b": 4,
+     "ratio": 1.5,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L07_08",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 3,
+     "value_b": 2,
+     "ratio": 1.5,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L07_09",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 2,
+     "value_b": 3,
+     "ratio": 1.5,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L07_10",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "equation",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 9,
+     "value_b": 1,
+     "answer_expr": "9+1",
+     "options": [
+      {
+       "expr": "9-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "9+1",
+       "error_type": null
+      },
+      {
+       "expr": "1+8",
+       "error_type": "other"
+      },
+      {
+       "expr": "9+2",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_B_L08_01",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "equation",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 6,
+     "value_b": 6,
+     "answer_expr": "6+6",
+     "options": [
+      {
+       "expr": "6+6",
+       "error_type": null
+      },
+      {
+       "expr": "6+4",
+       "error_type": "other"
+      },
+      {
+       "expr": "6-6",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "5+6",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_B_L08_02",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "equation",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 9,
+     "value_b": 2,
+     "answer_expr": "9+2",
+     "options": [
+      {
+       "expr": "9-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "2+2",
+       "error_type": "other"
+      },
+      {
+       "expr": "10+2",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "9+2",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_B_L08_03",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 3,
+     "value_b": 2,
+     "ratio": 1.5,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L08_04",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "equation",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 2,
+     "value_b": 7,
+     "answer_expr": "2+7",
+     "options": [
+      {
+       "expr": "7-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "2+7",
+       "error_type": null
+      },
+      {
+       "expr": "7+6",
+       "error_type": "other"
+      },
+      {
+       "expr": "2+8",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_B_L08_05",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 8,
+     "value_b": 10,
+     "ratio": 1.25,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L08_06",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "equation",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 3,
+     "value_b": 6,
+     "answer_expr": "3+6",
+     "options": [
+      {
+       "expr": "2+6",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "6-3",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "8+7",
+       "error_type": "other"
+      },
+      {
+       "expr": "3+6",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_B_L08_07",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 6,
+     "value_b": 5,
+     "ratio": 1.2,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L08_08",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 7,
+     "value_b": 9,
+     "ratio": 1.286,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L08_09",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 6,
+     "value_b": 4,
+     "ratio": 1.5,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L08_10",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 9,
+     "value_b": 12,
+     "ratio": 1.333,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L09_01",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "equation",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 5,
+     "value_b": 6,
+     "answer_expr": "5+6",
+     "options": [
+      {
+       "expr": "6-5",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "4+6",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "4+1",
+       "error_type": "other"
+      },
+      {
+       "expr": "5+6",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_B_L09_02",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 7,
+     "value_b": 6,
+     "ratio": 1.167,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L09_03",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "equation",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 8,
+     "value_b": 2,
+     "answer_expr": "8+2",
+     "options": [
+      {
+       "expr": "8-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "8+2",
+       "error_type": null
+      },
+      {
+       "expr": "8+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "4+7",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_B_L09_04",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 11,
+     "value_b": 8,
+     "ratio": 1.375,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L09_05",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 8,
+     "value_b": 6,
+     "ratio": 1.333,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L09_06",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "equation",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 9,
+     "value_b": 4,
+     "answer_expr": "9+4",
+     "options": [
+      {
+       "expr": "5+7",
+       "error_type": "other"
+      },
+      {
+       "expr": "10+4",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "9+4",
+       "error_type": null
+      },
+      {
+       "expr": "9-4",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_B_L09_07",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 5,
+     "value_b": 6,
+     "ratio": 1.2,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L09_08",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 11,
+     "value_b": 8,
+     "ratio": 1.375,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L09_09",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 7,
+     "value_b": 5,
+     "ratio": 1.4,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L09_10",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "equation",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 7,
+     "value_b": 8,
+     "answer_expr": "7+8",
+     "options": [
+      {
+       "expr": "6+7",
+       "error_type": "other"
+      },
+      {
+       "expr": "8-7",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "7+8",
+       "error_type": null
+      },
+      {
+       "expr": "8+8",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_B_L10_01",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "equation",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 9,
+     "value_b": 2,
+     "answer_expr": "9+2",
+     "options": [
+      {
+       "expr": "5+7",
+       "error_type": "other"
+      },
+      {
+       "expr": "10+2",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "9+2",
+       "error_type": null
+      },
+      {
+       "expr": "9-2",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_B_L10_02",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 14,
+     "value_b": 11,
+     "ratio": 1.273,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L10_03",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "equation",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 7,
+     "value_b": 8,
+     "answer_expr": "7+8",
+     "options": [
+      {
+       "expr": "8+2",
+       "error_type": "other"
+      },
+      {
+       "expr": "6+8",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "7+8",
+       "error_type": null
+      },
+      {
+       "expr": "8-7",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_B_L10_04",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 15,
+     "value_b": 12,
+     "ratio": 1.25,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L10_05",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "equation",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 5,
+     "value_b": 6,
+     "answer_expr": "5+6",
+     "options": [
+      {
+       "expr": "5+6",
+       "error_type": null
+      },
+      {
+       "expr": "6-5",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "9+7",
+       "error_type": "other"
+      },
+      {
+       "expr": "5+7",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_B_L10_06",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 7,
+     "value_b": 9,
+     "ratio": 1.286,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L10_07",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 9,
+     "value_b": 8,
+     "ratio": 1.125,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_B_L10_08",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 13,
+     "value_b": 11,
+     "ratio": 1.182,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_B_L10_09",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "equation",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 4,
+     "value_b": 7,
+     "answer_expr": "4+7",
+     "options": [
+      {
+       "expr": "4+6",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "7-4",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "1+2",
+       "error_type": "other"
+      },
+      {
+       "expr": "4+7",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_B_L10_10",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 9,
+     "value_b": 7,
+     "ratio": 1.286,
+     "answer_side": "right",
+     "question": "less"
+    }
+   ]
+  },
+  "C": {
+   "params": {
+    "levels": 10,
+    "items_per_level": 10,
+    "mix_per_level": "많은 쪽 3 + 적은 쪽 3 + 식 맞추기 4 (순서 섞음)",
+    "max_count_by_level": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "ratio_range_by_level": [
+     [
+      2.0,
+      99
+     ],
+     [
+      1.8,
+      99
+     ],
+     [
+      1.6,
+      3.0
+     ],
+     [
+      1.5,
+      2.5
+     ],
+     [
+      1.4,
+      2.0
+     ],
+     [
+      1.3,
+      1.8
+     ],
+     [
+      1.25,
+      1.6
+     ],
+     [
+      1.2,
+      1.5
+     ],
+     [
+      1.15,
+      1.4
+     ],
+     [
+      1.1,
+      1.3
+     ]
+    ],
+    "equation_sum_by_level": [
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ],
+     [
+      4,
+      7
+     ],
+     [
+      5,
+      8
+     ],
+     [
+      6,
+      9
+     ],
+     [
+      7,
+      10
+     ],
+     [
+      8,
+      12
+     ],
+     [
+      9,
+      13
+     ],
+     [
+      10,
+      15
+     ],
+     [
+      11,
+      17
+     ]
+    ],
+    "note": "점 개수 외 단서(전체 면적 등)를 통제하지 않았다. 필요하면 렌더링 단계에서 보정"
+   },
+   "practice": [
+    {
+     "item_id": "ns_C_P1",
+     "is_practice": true,
+     "level": 0,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 3,
+     "value_b": 6,
+     "ratio": 2.0,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_P2",
+     "is_practice": true,
+     "level": 0,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 6,
+     "value_b": 1,
+     "ratio": 6.0,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_P3",
+     "is_practice": true,
+     "level": 0,
+     "item_type": "equation",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 2,
+     "value_b": 2,
+     "answer_expr": "2+2",
+     "options": [
+      {
+       "expr": "3+2",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "2-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "5+1",
+       "error_type": "other"
+      },
+      {
+       "expr": "2+2",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    }
+   ],
+   "items": [
+    {
+     "item_id": "ns_C_L01_01",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "equation",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 2,
+     "value_b": 2,
+     "answer_expr": "2+2",
+     "options": [
+      {
+       "expr": "4+9",
+       "error_type": "other"
+      },
+      {
+       "expr": "3+2",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "2+2",
+       "error_type": null
+      },
+      {
+       "expr": "2-2",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_C_L01_02",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 6,
+     "value_b": 2,
+     "ratio": 3.0,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L01_03",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "equation",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 1,
+     "value_b": 2,
+     "answer_expr": "1+2",
+     "options": [
+      {
+       "expr": "1+2",
+       "error_type": null
+      },
+      {
+       "expr": "2+2",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "2-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "8+7",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_C_L01_04",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "equation",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 3,
+     "value_b": 1,
+     "answer_expr": "3+1",
+     "options": [
+      {
+       "expr": "7+7",
+       "error_type": "other"
+      },
+      {
+       "expr": "3-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "4+1",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "3+1",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_C_L01_05",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 5,
+     "value_b": 2,
+     "ratio": 2.5,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L01_06",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 3,
+     "value_b": 1,
+     "ratio": 3.0,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L01_07",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "equation",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 1,
+     "value_b": 1,
+     "answer_expr": "1+1",
+     "options": [
+      {
+       "expr": "8+1",
+       "error_type": "other"
+      },
+      {
+       "expr": "2+1",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "1+1",
+       "error_type": null
+      },
+      {
+       "expr": "1-1",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_C_L01_08",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 1,
+     "value_b": 5,
+     "ratio": 5.0,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L01_09",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 1,
+     "value_b": 4,
+     "ratio": 4.0,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L01_10",
+     "is_practice": false,
+     "level": 1,
+     "item_type": "compare",
+     "load": 1,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 1,
+     "value_b": 6,
+     "ratio": 6.0,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L02_01",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "equation",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 2,
+     "value_b": 2,
+     "answer_expr": "2+2",
+     "options": [
+      {
+       "expr": "2+7",
+       "error_type": "other"
+      },
+      {
+       "expr": "2-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "2+2",
+       "error_type": null
+      },
+      {
+       "expr": "1+2",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_C_L02_02",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 7,
+     "value_b": 3,
+     "ratio": 2.333,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L02_03",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 2,
+     "value_b": 6,
+     "ratio": 3.0,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L02_04",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 6,
+     "value_b": 3,
+     "ratio": 2.0,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L02_05",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 1,
+     "value_b": 5,
+     "ratio": 5.0,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L02_06",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 1,
+     "value_b": 3,
+     "ratio": 3.0,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L02_07",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "equation",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 1,
+     "value_b": 3,
+     "answer_expr": "1+3",
+     "options": [
+      {
+       "expr": "1+4",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "1+3",
+       "error_type": null
+      },
+      {
+       "expr": "1+2",
+       "error_type": "other"
+      },
+      {
+       "expr": "3-1",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_C_L02_08",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "equation",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 1,
+     "value_b": 2,
+     "answer_expr": "1+2",
+     "options": [
+      {
+       "expr": "1+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "1+2",
+       "error_type": null
+      },
+      {
+       "expr": "8+2",
+       "error_type": "other"
+      },
+      {
+       "expr": "2-1",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_C_L02_09",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "compare",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 3,
+     "value_b": 6,
+     "ratio": 2.0,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L02_10",
+     "is_practice": false,
+     "level": 2,
+     "item_type": "equation",
+     "load": 2,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 1,
+     "value_b": 5,
+     "answer_expr": "1+5",
+     "options": [
+      {
+       "expr": "7+3",
+       "error_type": "other"
+      },
+      {
+       "expr": "1+4",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "5-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "1+5",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_C_L03_01",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 8,
+     "value_b": 4,
+     "ratio": 2.0,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L03_02",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 2,
+     "value_b": 6,
+     "ratio": 3.0,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L03_03",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "equation",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 3,
+     "value_b": 1,
+     "answer_expr": "3+1",
+     "options": [
+      {
+       "expr": "3-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "3+1",
+       "error_type": null
+      },
+      {
+       "expr": "2+1",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "2+8",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_C_L03_04",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "equation",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 3,
+     "value_b": 2,
+     "answer_expr": "3+2",
+     "options": [
+      {
+       "expr": "3+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "3+8",
+       "error_type": "other"
+      },
+      {
+       "expr": "3-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "3+2",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_C_L03_05",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 1,
+     "value_b": 2,
+     "ratio": 2.0,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L03_06",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 6,
+     "value_b": 2,
+     "ratio": 3.0,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L03_07",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 5,
+     "value_b": 8,
+     "ratio": 1.6,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L03_08",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "equation",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 2,
+     "value_b": 2,
+     "answer_expr": "2+2",
+     "options": [
+      {
+       "expr": "2+2",
+       "error_type": null
+      },
+      {
+       "expr": "3+2",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "2-2",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "1+4",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_C_L03_09",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "compare",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 3,
+     "value_b": 6,
+     "ratio": 2.0,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L03_10",
+     "is_practice": false,
+     "level": 3,
+     "item_type": "equation",
+     "load": 3,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 3,
+     "value_b": 3,
+     "answer_expr": "3+3",
+     "options": [
+      {
+       "expr": "3-3",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "3+7",
+       "error_type": "other"
+      },
+      {
+       "expr": "2+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "3+3",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_C_L04_01",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "equation",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 7,
+     "value_b": 1,
+     "answer_expr": "7+1",
+     "options": [
+      {
+       "expr": "7-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "7+1",
+       "error_type": null
+      },
+      {
+       "expr": "1+4",
+       "error_type": "other"
+      },
+      {
+       "expr": "7+2",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_C_L04_02",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 9,
+     "value_b": 4,
+     "ratio": 2.25,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L04_03",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "equation",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 4,
+     "value_b": 3,
+     "answer_expr": "4+3",
+     "options": [
+      {
+       "expr": "3+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "4-3",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "1+2",
+       "error_type": "other"
+      },
+      {
+       "expr": "4+3",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_C_L04_04",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 7,
+     "value_b": 4,
+     "ratio": 1.75,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L04_05",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 5,
+     "value_b": 9,
+     "ratio": 1.8,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L04_06",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 5,
+     "value_b": 8,
+     "ratio": 1.6,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L04_07",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 4,
+     "value_b": 2,
+     "ratio": 2.0,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L04_08",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "equation",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 4,
+     "value_b": 4,
+     "answer_expr": "4+4",
+     "options": [
+      {
+       "expr": "4-4",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "4+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "4+4",
+       "error_type": null
+      },
+      {
+       "expr": "7+9",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_C_L04_09",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "equation",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 2,
+     "value_b": 4,
+     "answer_expr": "2+4",
+     "options": [
+      {
+       "expr": "2+4",
+       "error_type": null
+      },
+      {
+       "expr": "1+4",
+       "error_type": "other"
+      },
+      {
+       "expr": "2+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "4-2",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_C_L04_10",
+     "is_practice": false,
+     "level": 4,
+     "item_type": "compare",
+     "load": 4,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 6,
+     "value_b": 9,
+     "ratio": 1.5,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L05_01",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 7,
+     "value_b": 5,
+     "ratio": 1.4,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L05_02",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "equation",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 5,
+     "value_b": 1,
+     "answer_expr": "5+1",
+     "options": [
+      {
+       "expr": "5-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "7+5",
+       "error_type": "other"
+      },
+      {
+       "expr": "5+1",
+       "error_type": null
+      },
+      {
+       "expr": "6+1",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_C_L05_03",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 9,
+     "value_b": 5,
+     "ratio": 1.8,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L05_04",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 3,
+     "value_b": 6,
+     "ratio": 2.0,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L05_05",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 3,
+     "value_b": 2,
+     "ratio": 1.5,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L05_06",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "equation",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 3,
+     "value_b": 3,
+     "answer_expr": "3+3",
+     "options": [
+      {
+       "expr": "3-3",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "3+3",
+       "error_type": null
+      },
+      {
+       "expr": "1+5",
+       "error_type": "other"
+      },
+      {
+       "expr": "3+2",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_C_L05_07",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 3,
+     "value_b": 5,
+     "ratio": 1.667,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L05_08",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "equation",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 3,
+     "value_b": 5,
+     "answer_expr": "3+5",
+     "options": [
+      {
+       "expr": "3+5",
+       "error_type": null
+      },
+      {
+       "expr": "7+3",
+       "error_type": "other"
+      },
+      {
+       "expr": "5-3",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "2+5",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_C_L05_09",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "compare",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 10,
+     "value_b": 7,
+     "ratio": 1.429,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L05_10",
+     "is_practice": false,
+     "level": 5,
+     "item_type": "equation",
+     "load": 5,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 5,
+     "value_b": 4,
+     "answer_expr": "5+4",
+     "options": [
+      {
+       "expr": "5+4",
+       "error_type": null
+      },
+      {
+       "expr": "4+4",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "5-4",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "2+4",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_C_L06_01",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "equation",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 4,
+     "value_b": 5,
+     "answer_expr": "4+5",
+     "options": [
+      {
+       "expr": "4+5",
+       "error_type": null
+      },
+      {
+       "expr": "4+7",
+       "error_type": "other"
+      },
+      {
+       "expr": "4+4",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "5-4",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_C_L06_02",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 10,
+     "value_b": 6,
+     "ratio": 1.667,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L06_03",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "equation",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 6,
+     "value_b": 2,
+     "answer_expr": "6+2",
+     "options": [
+      {
+       "expr": "6+1",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "9+3",
+       "error_type": "other"
+      },
+      {
+       "expr": "6+2",
+       "error_type": null
+      },
+      {
+       "expr": "6-2",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_C_L06_04",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 7,
+     "value_b": 5,
+     "ratio": 1.4,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L06_05",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 4,
+     "value_b": 6,
+     "ratio": 1.5,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L06_06",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 10,
+     "value_b": 7,
+     "ratio": 1.429,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L06_07",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "equation",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 1,
+     "value_b": 6,
+     "answer_expr": "1+6",
+     "options": [
+      {
+       "expr": "6-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "1+6",
+       "error_type": null
+      },
+      {
+       "expr": "8+3",
+       "error_type": "other"
+      },
+      {
+       "expr": "1+7",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_C_L06_08",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 11,
+     "value_b": 7,
+     "ratio": 1.571,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L06_09",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "compare",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 6,
+     "value_b": 9,
+     "ratio": 1.5,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L06_10",
+     "is_practice": false,
+     "level": 6,
+     "item_type": "equation",
+     "load": 6,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 4,
+     "value_b": 4,
+     "answer_expr": "4+4",
+     "options": [
+      {
+       "expr": "4+3",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "1+3",
+       "error_type": "other"
+      },
+      {
+       "expr": "4+4",
+       "error_type": null
+      },
+      {
+       "expr": "4-4",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_C_L07_01",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 7,
+     "value_b": 9,
+     "ratio": 1.286,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L07_02",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 5,
+     "value_b": 8,
+     "ratio": 1.6,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L07_03",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 6,
+     "value_b": 9,
+     "ratio": 1.5,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L07_04",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 8,
+     "value_b": 6,
+     "ratio": 1.333,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L07_05",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 9,
+     "value_b": 12,
+     "ratio": 1.333,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L07_06",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "equation",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 7,
+     "value_b": 1,
+     "answer_expr": "7+1",
+     "options": [
+      {
+       "expr": "9+2",
+       "error_type": "other"
+      },
+      {
+       "expr": "7+2",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "7-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "7+1",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_C_L07_07",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "equation",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 5,
+     "value_b": 6,
+     "answer_expr": "5+6",
+     "options": [
+      {
+       "expr": "6-5",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "5+6",
+       "error_type": null
+      },
+      {
+       "expr": "5+5",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "3+9",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_C_L07_08",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "compare",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 3,
+     "value_b": 2,
+     "ratio": 1.5,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L07_09",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "equation",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 3,
+     "value_b": 7,
+     "answer_expr": "3+7",
+     "options": [
+      {
+       "expr": "7-3",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "3+8",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "5+6",
+       "error_type": "other"
+      },
+      {
+       "expr": "3+7",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_C_L07_10",
+     "is_practice": false,
+     "level": 7,
+     "item_type": "equation",
+     "load": 7,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 3,
+     "value_b": 6,
+     "answer_expr": "3+6",
+     "options": [
+      {
+       "expr": "2+1",
+       "error_type": "other"
+      },
+      {
+       "expr": "3+6",
+       "error_type": null
+      },
+      {
+       "expr": "3+5",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "6-3",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_C_L08_01",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "equation",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 4,
+     "value_b": 8,
+     "answer_expr": "4+8",
+     "options": [
+      {
+       "expr": "4+7",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "4+8",
+       "error_type": null
+      },
+      {
+       "expr": "2+2",
+       "error_type": "other"
+      },
+      {
+       "expr": "8-4",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 1
+    },
+    {
+     "item_id": "ns_C_L08_02",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 9,
+     "value_b": 7,
+     "ratio": 1.286,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L08_03",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 13,
+     "value_b": 9,
+     "ratio": 1.444,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L08_04",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "equation",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 5,
+     "value_b": 5,
+     "answer_expr": "5+5",
+     "options": [
+      {
+       "expr": "5+5",
+       "error_type": null
+      },
+      {
+       "expr": "5+6",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "8+4",
+       "error_type": "other"
+      },
+      {
+       "expr": "5-5",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_C_L08_05",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 13,
+     "value_b": 9,
+     "ratio": 1.444,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L08_06",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 8,
+     "value_b": 11,
+     "ratio": 1.375,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L08_07",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "equation",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 9,
+     "value_b": 1,
+     "answer_expr": "9+1",
+     "options": [
+      {
+       "expr": "9-1",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "8+1",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "3+5",
+       "error_type": "other"
+      },
+      {
+       "expr": "9+1",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_C_L08_08",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 5,
+     "value_b": 4,
+     "ratio": 1.25,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L08_09",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "compare",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 10,
+     "value_b": 13,
+     "ratio": 1.3,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L08_10",
+     "is_practice": false,
+     "level": 8,
+     "item_type": "equation",
+     "load": 8,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 3,
+     "value_b": 8,
+     "answer_expr": "3+8",
+     "options": [
+      {
+       "expr": "2+3",
+       "error_type": "other"
+      },
+      {
+       "expr": "4+8",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "8-3",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "3+8",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_C_L09_01",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 8,
+     "value_b": 10,
+     "ratio": 1.25,
+     "answer_side": "right",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L09_02",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "equation",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "⭐",
+     "value_a": 3,
+     "value_b": 9,
+     "answer_expr": "3+9",
+     "options": [
+      {
+       "expr": "3+8",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "9-3",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "3+9",
+       "error_type": null
+      },
+      {
+       "expr": "5+2",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_C_L09_03",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "equation",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 4,
+     "value_b": 6,
+     "answer_expr": "4+6",
+     "options": [
+      {
+       "expr": "4+6",
+       "error_type": null
+      },
+      {
+       "expr": "5+7",
+       "error_type": "other"
+      },
+      {
+       "expr": "6-4",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "5+6",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_C_L09_04",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 11,
+     "value_b": 14,
+     "ratio": 1.273,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L09_05",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 14,
+     "value_b": 12,
+     "ratio": 1.167,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L09_06",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "equation",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 5,
+     "value_b": 9,
+     "answer_expr": "5+9",
+     "options": [
+      {
+       "expr": "5+5",
+       "error_type": "other"
+      },
+      {
+       "expr": "5+8",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "5+9",
+       "error_type": null
+      },
+      {
+       "expr": "9-5",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_C_L09_07",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "equation",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 7,
+     "value_b": 8,
+     "answer_expr": "7+8",
+     "options": [
+      {
+       "expr": "6+3",
+       "error_type": "other"
+      },
+      {
+       "expr": "7+7",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "8-7",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "7+8",
+       "error_type": null
+      }
+     ],
+     "answer_index": 3
+    },
+    {
+     "item_id": "ns_C_L09_08",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 10,
+     "value_b": 12,
+     "ratio": 1.2,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L09_09",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 10,
+     "value_b": 13,
+     "ratio": 1.3,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L09_10",
+     "is_practice": false,
+     "level": 9,
+     "item_type": "compare",
+     "load": 9,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 9,
+     "value_b": 7,
+     "ratio": 1.286,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L10_01",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 8,
+     "value_b": 10,
+     "ratio": 1.25,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L10_02",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 6,
+     "value_b": 5,
+     "ratio": 1.2,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L10_03",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "equation",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 4,
+     "value_b": 9,
+     "answer_expr": "4+9",
+     "options": [
+      {
+       "expr": "9-4",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "2+6",
+       "error_type": "other"
+      },
+      {
+       "expr": "4+9",
+       "error_type": null
+      },
+      {
+       "expr": "5+9",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_C_L10_04",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 11,
+     "value_b": 9,
+     "ratio": 1.222,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L10_05",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "equation",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🐟",
+     "value_a": 8,
+     "value_b": 3,
+     "answer_expr": "8+3",
+     "options": [
+      {
+       "expr": "8+4",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "8-3",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "8+3",
+       "error_type": null
+      },
+      {
+       "expr": "7+4",
+       "error_type": "other"
+      }
+     ],
+     "answer_index": 2
+    },
+    {
+     "item_id": "ns_C_L10_06",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 11,
+     "value_b": 10,
+     "ratio": 1.1,
+     "answer_side": "right",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L10_07",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🍪",
+     "value_a": 10,
+     "value_b": 9,
+     "ratio": 1.111,
+     "answer_side": "left",
+     "question": "more"
+    },
+    {
+     "item_id": "ns_C_L10_08",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "compare",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🍎",
+     "value_a": 13,
+     "value_b": 15,
+     "ratio": 1.154,
+     "answer_side": "left",
+     "question": "less"
+    },
+    {
+     "item_id": "ns_C_L10_09",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "equation",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 9,
+     "value_b": 7,
+     "answer_expr": "9+7",
+     "options": [
+      {
+       "expr": "9+7",
+       "error_type": null
+      },
+      {
+       "expr": "4+7",
+       "error_type": "other"
+      },
+      {
+       "expr": "9-7",
+       "error_type": "wrong_operator"
+      },
+      {
+       "expr": "10+7",
+       "error_type": "off_by_one"
+      }
+     ],
+     "answer_index": 0
+    },
+    {
+     "item_id": "ns_C_L10_10",
+     "is_practice": false,
+     "level": 10,
+     "item_type": "equation",
+     "load": 10,
+     "load_unit": "difficulty_level",
+     "icon": "🎈",
+     "value_a": 3,
+     "value_b": 9,
+     "answer_expr": "3+9",
+     "options": [
+      {
+       "expr": "4+7",
+       "error_type": "other"
+      },
+      {
+       "expr": "3+9",
+       "error_type": null
+      },
+      {
+       "expr": "3+8",
+       "error_type": "off_by_one"
+      },
+      {
+       "expr": "9-3",
+       "error_type": "wrong_operator"
+      }
+     ],
+     "answer_index": 1
+    }
+   ]
+  }
+ }
+}

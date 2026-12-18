@@ -1,0 +1,6218 @@
+{
+ "schema_version": "0.2.0",
+ "game_id": "rule_shift",
+ "domain": "reasoning",
+ "seed": 20261218,
+ "forms": {
+  "A": {
+   "params": {
+    "levels": 10,
+    "rule_sequence_by_level": {
+     "1": [
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color"
+     ],
+     "2": [
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape"
+     ],
+     "3": [
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count"
+     ],
+     "4": [
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape"
+     ],
+     "5": [
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count"
+     ],
+     "6": [
+      "count",
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape",
+      "shape"
+     ],
+     "7": [
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color",
+      "color"
+     ],
+     "8": [
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color"
+     ],
+     "9": [
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "shape",
+      "shape",
+      "color",
+      "color",
+      "count",
+      "count"
+     ],
+     "10": [
+      "color",
+      "shape",
+      "shape",
+      "count",
+      "color",
+      "count",
+      "count",
+      "shape",
+      "color",
+      "color",
+      "shape",
+      "count"
+     ]
+    },
+    "form_rotation": {
+     "color": "color",
+     "shape": "shape",
+     "count": "count"
+    },
+    "note": "매 문제마다 '색깔/모양/개수가 같은 카드'를 문장으로 알려 준다 (규칙 추측 없음). 단계가 오를수록 규칙이 바뀌는 횟수가 늘어난다. 카드의 slot_by_rule로 직전 규칙 응답(보속 오류)을 판정한다."
+   },
+   "practice": [
+    {
+     "item_id": "rs_A_P",
+     "is_practice": true,
+     "level": 0,
+     "load": 0,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "color",
+      "color",
+      "color",
+      "color"
+     ],
+     "n_switches": 0,
+     "n_trials": 4,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 1
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 2
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 3
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 4
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "item_id": "rs_A_L01",
+     "is_practice": false,
+     "level": 1,
+     "load": 0,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color"
+     ],
+     "n_switches": 0,
+     "n_trials": 10,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 1
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 2
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 3
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 4
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 5
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 6
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 7
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 8
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 9
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 10
+      }
+     ]
+    },
+    {
+     "item_id": "rs_A_L02",
+     "is_practice": false,
+     "level": 2,
+     "load": 0,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape"
+     ],
+     "n_switches": 0,
+     "n_trials": 10,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 1
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 2
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 3
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 4
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 5
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 6
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 7
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 8
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 9
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 10
+      }
+     ]
+    },
+    {
+     "item_id": "rs_A_L03",
+     "is_practice": false,
+     "level": 3,
+     "load": 0,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count"
+     ],
+     "n_switches": 0,
+     "n_trials": 10,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 1
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 2
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 3
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 4
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 5
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 6
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 7
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 8
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 9
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 10
+      }
+     ]
+    },
+    {
+     "item_id": "rs_A_L04",
+     "is_practice": false,
+     "level": 4,
+     "load": 1,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape"
+     ],
+     "n_switches": 1,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 1
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 2
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 3
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 4
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 5
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 6
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 7
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 8
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 9
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 10
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 11
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_A_L05",
+     "is_practice": false,
+     "level": 5,
+     "load": 1,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count"
+     ],
+     "n_switches": 1,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 1
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 2
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 3
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 4
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 5
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 6
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 7
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 8
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 9
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 10
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 11
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_A_L06",
+     "is_practice": false,
+     "level": 6,
+     "load": 2,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "count",
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape",
+      "shape"
+     ],
+     "n_switches": 2,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 1
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 2
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 3
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 4
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 5
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 6
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 7
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 8
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 9
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 10
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 11
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_A_L07",
+     "is_practice": false,
+     "level": 7,
+     "load": 2,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color",
+      "color"
+     ],
+     "n_switches": 2,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 1
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 2
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 3
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 4
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 5
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 6
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 7
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 8
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 9
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 10
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 11
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_A_L08",
+     "is_practice": false,
+     "level": 8,
+     "load": 3,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color"
+     ],
+     "n_switches": 3,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 1
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 2
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 3
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 4
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 5
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 6
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 7
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 8
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 9
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 10
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 11
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_A_L09",
+     "is_practice": false,
+     "level": 9,
+     "load": 5,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "shape",
+      "shape",
+      "color",
+      "color",
+      "count",
+      "count"
+     ],
+     "n_switches": 5,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 1
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 2
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 3
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 4
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 5
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 6
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 7
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 8
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 9
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 10
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 11
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_A_L10",
+     "is_practice": false,
+     "level": 10,
+     "load": 8,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "color",
+      "shape",
+      "shape",
+      "count",
+      "color",
+      "count",
+      "count",
+      "shape",
+      "color",
+      "color",
+      "shape",
+      "count"
+     ],
+     "n_switches": 8,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 1
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 2
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 3
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 4
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 5
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 6
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 7
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 8
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 9
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 10
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 11
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 12
+      }
+     ]
+    }
+   ]
+  },
+  "B": {
+   "params": {
+    "levels": 10,
+    "rule_sequence_by_level": {
+     "1": [
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color"
+     ],
+     "2": [
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape"
+     ],
+     "3": [
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count"
+     ],
+     "4": [
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape"
+     ],
+     "5": [
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count"
+     ],
+     "6": [
+      "count",
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape",
+      "shape"
+     ],
+     "7": [
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color",
+      "color"
+     ],
+     "8": [
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color"
+     ],
+     "9": [
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "shape",
+      "shape",
+      "color",
+      "color",
+      "count",
+      "count"
+     ],
+     "10": [
+      "color",
+      "shape",
+      "shape",
+      "count",
+      "color",
+      "count",
+      "count",
+      "shape",
+      "color",
+      "color",
+      "shape",
+      "count"
+     ]
+    },
+    "form_rotation": {
+     "color": "shape",
+     "shape": "count",
+     "count": "color"
+    },
+    "note": "매 문제마다 '색깔/모양/개수가 같은 카드'를 문장으로 알려 준다 (규칙 추측 없음). 단계가 오를수록 규칙이 바뀌는 횟수가 늘어난다. 카드의 slot_by_rule로 직전 규칙 응답(보속 오류)을 판정한다."
+   },
+   "practice": [
+    {
+     "item_id": "rs_B_P",
+     "is_practice": true,
+     "level": 0,
+     "load": 0,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "color",
+      "color",
+      "color",
+      "color"
+     ],
+     "n_switches": 0,
+     "n_trials": 4,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 1
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 2
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 3
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 4
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "item_id": "rs_B_L01",
+     "is_practice": false,
+     "level": 1,
+     "load": 0,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape"
+     ],
+     "n_switches": 0,
+     "n_trials": 10,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 1
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 2
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 3
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 4
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 5
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 6
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 7
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 8
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 9
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 10
+      }
+     ]
+    },
+    {
+     "item_id": "rs_B_L02",
+     "is_practice": false,
+     "level": 2,
+     "load": 0,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count"
+     ],
+     "n_switches": 0,
+     "n_trials": 10,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 1
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 2
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 3
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 4
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 5
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 6
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 7
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 8
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 9
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 10
+      }
+     ]
+    },
+    {
+     "item_id": "rs_B_L03",
+     "is_practice": false,
+     "level": 3,
+     "load": 0,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color"
+     ],
+     "n_switches": 0,
+     "n_trials": 10,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 1
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 2
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 3
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 4
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 5
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 6
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 7
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 8
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 9
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 10
+      }
+     ]
+    },
+    {
+     "item_id": "rs_B_L04",
+     "is_practice": false,
+     "level": 4,
+     "load": 1,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count"
+     ],
+     "n_switches": 1,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 1
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 2
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 3
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 4
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 5
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 6
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 7
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 8
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 9
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 10
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 11
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_B_L05",
+     "is_practice": false,
+     "level": 5,
+     "load": 1,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color"
+     ],
+     "n_switches": 1,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 1
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 2
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 3
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 4
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 5
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 6
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 7
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 8
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 9
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 10
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 11
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_B_L06",
+     "is_practice": false,
+     "level": 6,
+     "load": 2,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "color",
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count",
+      "count"
+     ],
+     "n_switches": 2,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 1
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 2
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 3
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 4
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 5
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 6
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 7
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 8
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 9
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 10
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 11
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_B_L07",
+     "is_practice": false,
+     "level": 7,
+     "load": 2,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "count",
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape",
+      "shape"
+     ],
+     "n_switches": 2,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 1
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 2
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 3
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 4
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 5
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 6
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 7
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 8
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 9
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 10
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 11
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_B_L08",
+     "is_practice": false,
+     "level": 8,
+     "load": 3,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape"
+     ],
+     "n_switches": 3,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 1
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 2
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 3
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 4
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 5
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 6
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 7
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 8
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 9
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 10
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 11
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_B_L09",
+     "is_practice": false,
+     "level": 9,
+     "load": 5,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "color",
+      "color",
+      "count",
+      "count",
+      "shape",
+      "shape",
+      "color",
+      "color"
+     ],
+     "n_switches": 5,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 1
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 2
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 3
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 4
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 5
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 6
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 7
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 8
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 9
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 10
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 11
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_B_L10",
+     "is_practice": false,
+     "level": 10,
+     "load": 8,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "shape",
+      "count",
+      "count",
+      "color",
+      "shape",
+      "color",
+      "color",
+      "count",
+      "shape",
+      "shape",
+      "count",
+      "color"
+     ],
+     "n_switches": 8,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 1
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 2
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 3
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 4
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 5
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 6
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 7
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 8
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 9
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 10
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 11
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 12
+      }
+     ]
+    }
+   ]
+  },
+  "C": {
+   "params": {
+    "levels": 10,
+    "rule_sequence_by_level": {
+     "1": [
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color"
+     ],
+     "2": [
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape"
+     ],
+     "3": [
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count"
+     ],
+     "4": [
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape"
+     ],
+     "5": [
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count"
+     ],
+     "6": [
+      "count",
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape",
+      "shape"
+     ],
+     "7": [
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color",
+      "color"
+     ],
+     "8": [
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color"
+     ],
+     "9": [
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "shape",
+      "shape",
+      "color",
+      "color",
+      "count",
+      "count"
+     ],
+     "10": [
+      "color",
+      "shape",
+      "shape",
+      "count",
+      "color",
+      "count",
+      "count",
+      "shape",
+      "color",
+      "color",
+      "shape",
+      "count"
+     ]
+    },
+    "form_rotation": {
+     "color": "count",
+     "shape": "color",
+     "count": "shape"
+    },
+    "note": "매 문제마다 '색깔/모양/개수가 같은 카드'를 문장으로 알려 준다 (규칙 추측 없음). 단계가 오를수록 규칙이 바뀌는 횟수가 늘어난다. 카드의 slot_by_rule로 직전 규칙 응답(보속 오류)을 판정한다."
+   },
+   "practice": [
+    {
+     "item_id": "rs_C_P",
+     "is_practice": true,
+     "level": 0,
+     "load": 0,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "color",
+      "color",
+      "color",
+      "color"
+     ],
+     "n_switches": 0,
+     "n_trials": 4,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 1
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 2
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 3
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 4
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "item_id": "rs_C_L01",
+     "is_practice": false,
+     "level": 1,
+     "load": 0,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count"
+     ],
+     "n_switches": 0,
+     "n_trials": 10,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 1
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 2
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 3
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 4
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 5
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 6
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 7
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 8
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 9
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 10
+      }
+     ]
+    },
+    {
+     "item_id": "rs_C_L02",
+     "is_practice": false,
+     "level": 2,
+     "load": 0,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color"
+     ],
+     "n_switches": 0,
+     "n_trials": 10,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 1
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 2
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 3
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 4
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 5
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 6
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 7
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 8
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 9
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 10
+      }
+     ]
+    },
+    {
+     "item_id": "rs_C_L03",
+     "is_practice": false,
+     "level": 3,
+     "load": 0,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape"
+     ],
+     "n_switches": 0,
+     "n_trials": 10,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 1
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 2
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 3
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 4
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 5
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 6
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 7
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 8
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 9
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 10
+      }
+     ]
+    },
+    {
+     "item_id": "rs_C_L04",
+     "is_practice": false,
+     "level": 4,
+     "load": 1,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color"
+     ],
+     "n_switches": 1,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 1
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 2
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 3
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 4
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 5
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 6
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 7
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 8
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 9
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 10
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 11
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_C_L05",
+     "is_practice": false,
+     "level": 5,
+     "load": 1,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "shape"
+     ],
+     "n_switches": 1,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 1
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 2
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 3
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 4
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 5
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 6
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 7
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 8
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 9
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 10
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 11
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_C_L06",
+     "is_practice": false,
+     "level": 6,
+     "load": 2,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color",
+      "color"
+     ],
+     "n_switches": 2,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 1
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 2
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 3
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 4
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 5
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 6
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 7
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 8
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 9
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 10
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 11
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_C_L07",
+     "is_practice": false,
+     "level": 7,
+     "load": 2,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "color",
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count",
+      "count"
+     ],
+     "n_switches": 2,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 1
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 2
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 3
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 4
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 5
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 6
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 7
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 8
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 9
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 10
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 11
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_C_L08",
+     "is_practice": false,
+     "level": 8,
+     "load": 3,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "count",
+      "count",
+      "count",
+      "color",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "shape",
+      "count",
+      "count",
+      "count"
+     ],
+     "n_switches": 3,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 1
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 2
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 3
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 4
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 5
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 6
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 7
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 8
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 9
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 10
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 11
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_C_L09",
+     "is_practice": false,
+     "level": 9,
+     "load": 5,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "count",
+      "count",
+      "color",
+      "color",
+      "shape",
+      "shape",
+      "color",
+      "color",
+      "count",
+      "count",
+      "shape",
+      "shape"
+     ],
+     "n_switches": 5,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 1
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "count",
+       "trial_idx": 2
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 3
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 4
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 5
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 6
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 7
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 8
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 9
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 10
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "shape",
+       "trial_idx": 11
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 12
+      }
+     ]
+    },
+    {
+     "item_id": "rs_C_L10",
+     "is_practice": false,
+     "level": 10,
+     "load": 8,
+     "load_unit": "rule_switches",
+     "key_cards": [
+      {
+       "slot": 0,
+       "color": "red",
+       "shape": "circle",
+       "count": 1
+      },
+      {
+       "slot": 1,
+       "color": "blue",
+       "shape": "square",
+       "count": 2
+      },
+      {
+       "slot": 2,
+       "color": "yellow",
+       "shape": "triangle",
+       "count": 3
+      }
+     ],
+     "rule_sequence": [
+      "count",
+      "color",
+      "color",
+      "shape",
+      "count",
+      "shape",
+      "shape",
+      "color",
+      "count",
+      "count",
+      "color",
+      "shape"
+     ],
+     "n_switches": 8,
+     "n_trials": 12,
+     "feedback": "correct_or_wrong",
+     "cue": "rule_named_every_trial",
+     "cards": [
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 1
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "color",
+       "trial_idx": 2
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 3
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "shape",
+       "trial_idx": 4
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 5
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 6
+      },
+      {
+       "color": "blue",
+       "shape": "triangle",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 2,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 7
+      },
+      {
+       "color": "red",
+       "shape": "square",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 1,
+        "count": 2
+       },
+       "rule": "color",
+       "trial_idx": 8
+      },
+      {
+       "color": "blue",
+       "shape": "circle",
+       "count": 3,
+       "slot_by_rule": {
+        "color": 1,
+        "shape": 0,
+        "count": 2
+       },
+       "rule": "count",
+       "trial_idx": 9
+      },
+      {
+       "color": "red",
+       "shape": "triangle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 0,
+        "shape": 2,
+        "count": 1
+       },
+       "rule": "count",
+       "trial_idx": 10
+      },
+      {
+       "color": "yellow",
+       "shape": "circle",
+       "count": 2,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 0,
+        "count": 1
+       },
+       "rule": "color",
+       "trial_idx": 11
+      },
+      {
+       "color": "yellow",
+       "shape": "square",
+       "count": 1,
+       "slot_by_rule": {
+        "color": 2,
+        "shape": 1,
+        "count": 0
+       },
+       "rule": "shape",
+       "trial_idx": 12
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

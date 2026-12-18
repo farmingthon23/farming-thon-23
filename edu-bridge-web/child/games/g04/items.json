@@ -1,0 +1,3992 @@
+{
+ "schema_version": "0.2.0",
+ "game_id": "go_nogo",
+ "domain": "attention",
+ "seed": 20261218,
+ "forms": {
+  "A": {
+   "params": {
+    "levels": 10,
+    "trials_per_run": 15,
+    "go_prob_by_level": [
+     0.8,
+     0.8,
+     0.8,
+     0.73,
+     0.73,
+     0.73,
+     0.67,
+     0.67,
+     0.6,
+     0.6
+    ],
+    "response_window_by_level": [
+     1300,
+     1250,
+     1200,
+     1150,
+     1100,
+     1050,
+     1000,
+     950,
+     900,
+     850
+    ],
+    "isi_range_by_level": [
+     [
+      900,
+      1500
+     ],
+     [
+      900,
+      1500
+     ],
+     [
+      900,
+      1500
+     ],
+     [
+      900,
+      1500
+     ],
+     [
+      750,
+      1400
+     ],
+     [
+      750,
+      1400
+     ],
+     [
+      750,
+      1400
+     ],
+     [
+      600,
+      1300
+     ],
+     [
+      600,
+      1300
+     ],
+     [
+      600,
+      1300
+     ]
+    ],
+    "max_go_run": 5,
+    "max_nogo_run": 2,
+    "note": "한 번 실행 = 한 단계 = 15회 신호"
+   },
+   "practice": [
+    {
+     "item_id": "gn_A_P",
+     "is_practice": true,
+     "level": 0,
+     "block_no": 1,
+     "load": 75,
+     "load_unit": "go_percent",
+     "n_trials": 8,
+     "go_prob": 0.75,
+     "response_window_ms": 1400,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1080,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1033,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 3,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1277,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1331,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 5,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1257,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1155,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1148,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 8,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1496,
+       "response_window_ms": 1400
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "item_id": "gn_A_L01",
+     "is_practice": false,
+     "level": 1,
+     "block_no": 1,
+     "load": 80,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.8,
+     "response_window_ms": 1300,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1170,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1208,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 3,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1309,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1239,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 5,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1159,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1473,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 7,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1188,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1253,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1235,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 10,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1005,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 11,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 918,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1281,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 900,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1151,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1426,
+       "response_window_ms": 1300
+      }
+     ]
+    },
+    {
+     "item_id": "gn_A_L02",
+     "is_practice": false,
+     "level": 2,
+     "block_no": 1,
+     "load": 80,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.8,
+     "response_window_ms": 1250,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1062,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1043,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1416,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1322,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 5,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1451,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 6,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1477,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 7,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1030,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 903,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1156,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1223,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 11,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1045,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1133,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 13,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1059,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1262,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1289,
+       "response_window_ms": 1250
+      }
+     ]
+    },
+    {
+     "item_id": "gn_A_L03",
+     "is_practice": false,
+     "level": 3,
+     "block_no": 1,
+     "load": 80,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.8,
+     "response_window_ms": 1200,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1299,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 911,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 906,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1388,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 5,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1248,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1407,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1198,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1427,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1072,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 10,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1265,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 11,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1373,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 12,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1404,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 933,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1224,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 920,
+       "response_window_ms": 1200
+      }
+     ]
+    },
+    {
+     "item_id": "gn_A_L04",
+     "is_practice": false,
+     "level": 4,
+     "block_no": 1,
+     "load": 73,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.73,
+     "response_window_ms": 1150,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1426,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1487,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1211,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 4,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1405,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 5,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1384,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1046,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 7,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1209,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1449,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1365,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1219,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 11,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1124,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1440,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1283,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1441,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 15,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1134,
+       "response_window_ms": 1150
+      }
+     ]
+    },
+    {
+     "item_id": "gn_A_L05",
+     "is_practice": false,
+     "level": 5,
+     "block_no": 1,
+     "load": 73,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.73,
+     "response_window_ms": 1100,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1205,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1229,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1046,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1066,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 5,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 954,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 6,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 940,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1027,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1300,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1384,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1001,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 11,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1211,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1280,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1229,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 14,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 954,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 929,
+       "response_window_ms": 1100
+      }
+     ]
+    },
+    {
+     "item_id": "gn_A_L06",
+     "is_practice": false,
+     "level": 6,
+     "block_no": 1,
+     "load": 73,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.73,
+     "response_window_ms": 1050,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1322,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1384,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 3,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1348,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 937,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 5,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1289,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 6,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1295,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 7,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 962,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1356,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 827,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 934,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 11,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 862,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 970,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 13,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 756,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 758,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1202,
+       "response_window_ms": 1050
+      }
+     ]
+    },
+    {
+     "item_id": "gn_A_L07",
+     "is_practice": false,
+     "level": 7,
+     "block_no": 1,
+     "load": 67,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.67,
+     "response_window_ms": 1000,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1063,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1324,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 795,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1265,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 5,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 981,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 6,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1353,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 866,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1077,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 906,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1046,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 11,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1235,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1085,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 13,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1378,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 14,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1151,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1387,
+       "response_window_ms": 1000
+      }
+     ]
+    },
+    {
+     "item_id": "gn_A_L08",
+     "is_practice": false,
+     "level": 8,
+     "block_no": 1,
+     "load": 67,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.67,
+     "response_window_ms": 950,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1249,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 687,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1094,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 678,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 5,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1242,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 6,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 665,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 659,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 8,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 623,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1154,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 942,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 11,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1286,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 762,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 13,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1026,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 14,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 911,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1115,
+       "response_window_ms": 950
+      }
+     ]
+    },
+    {
+     "item_id": "gn_A_L09",
+     "is_practice": false,
+     "level": 9,
+     "block_no": 1,
+     "load": 60,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.6,
+     "response_window_ms": 900,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1184,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1128,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 862,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 4,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 615,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 5,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 742,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1159,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 7,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 930,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 8,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1074,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 992,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 623,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 11,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1173,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1170,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 816,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 14,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 609,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1030,
+       "response_window_ms": 900
+      }
+     ]
+    },
+    {
+     "item_id": "gn_A_L10",
+     "is_practice": false,
+     "level": 10,
+     "block_no": 1,
+     "load": 60,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.6,
+     "response_window_ms": 850,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 685,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1285,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 953,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1248,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 5,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1035,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 6,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 797,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 753,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 8,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 634,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 9,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 799,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 752,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 11,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1180,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 885,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 821,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1151,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 15,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1133,
+       "response_window_ms": 850
+      }
+     ]
+    }
+   ]
+  },
+  "B": {
+   "params": {
+    "levels": 10,
+    "trials_per_run": 15,
+    "go_prob_by_level": [
+     0.8,
+     0.8,
+     0.8,
+     0.73,
+     0.73,
+     0.73,
+     0.67,
+     0.67,
+     0.6,
+     0.6
+    ],
+    "response_window_by_level": [
+     1300,
+     1250,
+     1200,
+     1150,
+     1100,
+     1050,
+     1000,
+     950,
+     900,
+     850
+    ],
+    "isi_range_by_level": [
+     [
+      900,
+      1500
+     ],
+     [
+      900,
+      1500
+     ],
+     [
+      900,
+      1500
+     ],
+     [
+      900,
+      1500
+     ],
+     [
+      750,
+      1400
+     ],
+     [
+      750,
+      1400
+     ],
+     [
+      750,
+      1400
+     ],
+     [
+      600,
+      1300
+     ],
+     [
+      600,
+      1300
+     ],
+     [
+      600,
+      1300
+     ]
+    ],
+    "max_go_run": 5,
+    "max_nogo_run": 2,
+    "note": "한 번 실행 = 한 단계 = 15회 신호"
+   },
+   "practice": [
+    {
+     "item_id": "gn_B_P",
+     "is_practice": true,
+     "level": 0,
+     "block_no": 1,
+     "load": 75,
+     "load_unit": "go_percent",
+     "n_trials": 8,
+     "go_prob": 0.75,
+     "response_window_ms": 1400,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1227,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1474,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 991,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1476,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 5,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1206,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1170,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 7,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1207,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1178,
+       "response_window_ms": 1400
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "item_id": "gn_B_L01",
+     "is_practice": false,
+     "level": 1,
+     "block_no": 1,
+     "load": 80,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.8,
+     "response_window_ms": 1300,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1413,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1437,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 3,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1364,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1442,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 5,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1241,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1067,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 908,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1187,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 9,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1458,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1168,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 11,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1277,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1263,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1279,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1266,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 15,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1465,
+       "response_window_ms": 1300
+      }
+     ]
+    },
+    {
+     "item_id": "gn_B_L02",
+     "is_practice": false,
+     "level": 2,
+     "block_no": 1,
+     "load": 80,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.8,
+     "response_window_ms": 1250,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1447,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1197,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1273,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1061,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 5,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1425,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1269,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1317,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 902,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1084,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 930,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 11,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 929,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1433,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 13,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1332,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1368,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1112,
+       "response_window_ms": 1250
+      }
+     ]
+    },
+    {
+     "item_id": "gn_B_L03",
+     "is_practice": false,
+     "level": 3,
+     "block_no": 1,
+     "load": 80,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.8,
+     "response_window_ms": 1200,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1403,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1361,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1301,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 4,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1401,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 5,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1289,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 6,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1207,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1359,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 919,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1217,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1489,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 11,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1273,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 12,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1037,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 970,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1205,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1113,
+       "response_window_ms": 1200
+      }
+     ]
+    },
+    {
+     "item_id": "gn_B_L04",
+     "is_practice": false,
+     "level": 4,
+     "block_no": 1,
+     "load": 73,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.73,
+     "response_window_ms": 1150,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 991,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1006,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1039,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 4,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 966,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 5,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1111,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1341,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 7,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1396,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1011,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1005,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 10,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1403,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 11,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 962,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 12,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1046,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 963,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 936,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1163,
+       "response_window_ms": 1150
+      }
+     ]
+    },
+    {
+     "item_id": "gn_B_L05",
+     "is_practice": false,
+     "level": 5,
+     "block_no": 1,
+     "load": 73,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.73,
+     "response_window_ms": 1100,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 849,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 809,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1197,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 982,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 5,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 871,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1198,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1366,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 940,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 792,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 10,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 939,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 11,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 771,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1002,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 13,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 833,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1137,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 15,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1392,
+       "response_window_ms": 1100
+      }
+     ]
+    },
+    {
+     "item_id": "gn_B_L06",
+     "is_practice": false,
+     "level": 6,
+     "block_no": 1,
+     "load": 73,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.73,
+     "response_window_ms": 1050,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1092,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 930,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 3,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 993,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 937,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 5,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1289,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 6,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 750,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1062,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 827,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 882,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1217,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 11,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1101,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 12,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 761,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 758,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1125,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1293,
+       "response_window_ms": 1050
+      }
+     ]
+    },
+    {
+     "item_id": "gn_B_L07",
+     "is_practice": false,
+     "level": 7,
+     "block_no": 1,
+     "load": 67,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.67,
+     "response_window_ms": 1000,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 829,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1271,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 3,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1377,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 4,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 846,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 5,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 975,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 960,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 776,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 8,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 776,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 9,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1048,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 973,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 11,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1346,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 831,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1321,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 955,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 15,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 918,
+       "response_window_ms": 1000
+      }
+     ]
+    },
+    {
+     "item_id": "gn_B_L08",
+     "is_practice": false,
+     "level": 8,
+     "block_no": 1,
+     "load": 67,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.67,
+     "response_window_ms": 950,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 660,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1138,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 697,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 649,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 5,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 652,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 6,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 937,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 7,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1237,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1288,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 964,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 10,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 701,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 11,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1068,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 12,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 918,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 13,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 979,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1263,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1121,
+       "response_window_ms": 950
+      }
+     ]
+    },
+    {
+     "item_id": "gn_B_L09",
+     "is_practice": false,
+     "level": 9,
+     "block_no": 1,
+     "load": 60,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.6,
+     "response_window_ms": 900,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1115,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1150,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 3,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 878,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1031,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 5,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1146,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 799,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 7,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 664,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 8,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1222,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 670,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1172,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 11,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1123,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1076,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 13,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 845,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 14,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 799,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 720,
+       "response_window_ms": 900
+      }
+     ]
+    },
+    {
+     "item_id": "gn_B_L10",
+     "is_practice": false,
+     "level": 10,
+     "block_no": 1,
+     "load": 60,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.6,
+     "response_window_ms": 850,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1214,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 965,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 760,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 4,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1100,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 5,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 776,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 908,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 7,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 630,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 8,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 767,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 839,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 10,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1262,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 11,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1201,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 783,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 13,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1268,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1075,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1070,
+       "response_window_ms": 850
+      }
+     ]
+    }
+   ]
+  },
+  "C": {
+   "params": {
+    "levels": 10,
+    "trials_per_run": 15,
+    "go_prob_by_level": [
+     0.8,
+     0.8,
+     0.8,
+     0.73,
+     0.73,
+     0.73,
+     0.67,
+     0.67,
+     0.6,
+     0.6
+    ],
+    "response_window_by_level": [
+     1300,
+     1250,
+     1200,
+     1150,
+     1100,
+     1050,
+     1000,
+     950,
+     900,
+     850
+    ],
+    "isi_range_by_level": [
+     [
+      900,
+      1500
+     ],
+     [
+      900,
+      1500
+     ],
+     [
+      900,
+      1500
+     ],
+     [
+      900,
+      1500
+     ],
+     [
+      750,
+      1400
+     ],
+     [
+      750,
+      1400
+     ],
+     [
+      750,
+      1400
+     ],
+     [
+      600,
+      1300
+     ],
+     [
+      600,
+      1300
+     ],
+     [
+      600,
+      1300
+     ]
+    ],
+    "max_go_run": 5,
+    "max_nogo_run": 2,
+    "note": "한 번 실행 = 한 단계 = 15회 신호"
+   },
+   "practice": [
+    {
+     "item_id": "gn_C_P",
+     "is_practice": true,
+     "level": 0,
+     "block_no": 1,
+     "load": 75,
+     "load_unit": "go_percent",
+     "n_trials": 8,
+     "go_prob": 0.75,
+     "response_window_ms": 1400,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1373,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1061,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 3,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1310,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1437,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 5,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1362,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1325,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1304,
+       "response_window_ms": 1400
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1445,
+       "response_window_ms": 1400
+      }
+     ]
+    }
+   ],
+   "items": [
+    {
+     "item_id": "gn_C_L01",
+     "is_practice": false,
+     "level": 1,
+     "block_no": 1,
+     "load": 80,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.8,
+     "response_window_ms": 1300,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1228,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1140,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1324,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 4,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1239,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 5,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1152,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1240,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 7,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 956,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 938,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1273,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1282,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 11,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1388,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1093,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1286,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1155,
+       "response_window_ms": 1300
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1022,
+       "response_window_ms": 1300
+      }
+     ]
+    },
+    {
+     "item_id": "gn_C_L02",
+     "is_practice": false,
+     "level": 2,
+     "block_no": 1,
+     "load": 80,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.8,
+     "response_window_ms": 1250,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1130,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1449,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1441,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1325,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 5,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1495,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1458,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1370,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 920,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 9,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1396,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 917,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 11,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1474,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 933,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 924,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 923,
+       "response_window_ms": 1250
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1197,
+       "response_window_ms": 1250
+      }
+     ]
+    },
+    {
+     "item_id": "gn_C_L03",
+     "is_practice": false,
+     "level": 3,
+     "block_no": 1,
+     "load": 80,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.8,
+     "response_window_ms": 1200,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1454,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1077,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 3,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1170,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1157,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 5,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1061,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1436,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 7,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1282,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1128,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1178,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 967,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 11,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1306,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1042,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1251,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1319,
+       "response_window_ms": 1200
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1019,
+       "response_window_ms": 1200
+      }
+     ]
+    },
+    {
+     "item_id": "gn_C_L04",
+     "is_practice": false,
+     "level": 4,
+     "block_no": 1,
+     "load": 73,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.73,
+     "response_window_ms": 1150,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1409,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1297,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 972,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1453,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 5,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1461,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 6,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1191,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1018,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 8,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1085,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1462,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1196,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 11,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1294,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 902,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1239,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 14,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1475,
+       "response_window_ms": 1150
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1439,
+       "response_window_ms": 1150
+      }
+     ]
+    },
+    {
+     "item_id": "gn_C_L05",
+     "is_practice": false,
+     "level": 5,
+     "block_no": 1,
+     "load": 73,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.73,
+     "response_window_ms": 1100,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 786,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 800,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1314,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1221,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 5,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 847,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 6,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1057,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1251,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 8,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1044,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 866,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1343,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 11,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1298,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 12,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 896,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 13,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1390,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 759,
+       "response_window_ms": 1100
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1126,
+       "response_window_ms": 1100
+      }
+     ]
+    },
+    {
+     "item_id": "gn_C_L06",
+     "is_practice": false,
+     "level": 6,
+     "block_no": 1,
+     "load": 73,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.73,
+     "response_window_ms": 1050,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 871,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 991,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1103,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1392,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 5,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 981,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 860,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1327,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 887,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 889,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 10,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1267,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 11,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1119,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1030,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 895,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1250,
+       "response_window_ms": 1050
+      },
+      {
+       "trial_idx": 15,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1395,
+       "response_window_ms": 1050
+      }
+     ]
+    },
+    {
+     "item_id": "gn_C_L07",
+     "is_practice": false,
+     "level": 7,
+     "block_no": 1,
+     "load": 67,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.67,
+     "response_window_ms": 1000,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1001,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1327,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1017,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1359,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 5,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1158,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 6,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 902,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 894,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1270,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1387,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 10,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1061,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 11,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1168,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 12,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1105,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 966,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 964,
+       "response_window_ms": 1000
+      },
+      {
+       "trial_idx": 15,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 889,
+       "response_window_ms": 1000
+      }
+     ]
+    },
+    {
+     "item_id": "gn_C_L08",
+     "is_practice": false,
+     "level": 8,
+     "block_no": 1,
+     "load": 67,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.67,
+     "response_window_ms": 950,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1210,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 601,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 963,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1124,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 5,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 837,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 696,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 706,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 8,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1236,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 699,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 10,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1037,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 11,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 765,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1237,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1063,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 14,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 681,
+       "response_window_ms": 950
+      },
+      {
+       "trial_idx": 15,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1131,
+       "response_window_ms": 950
+      }
+     ]
+    },
+    {
+     "item_id": "gn_C_L09",
+     "is_practice": false,
+     "level": 9,
+     "block_no": 1,
+     "load": 60,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.6,
+     "response_window_ms": 900,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1167,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1266,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 3,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 889,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1047,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 5,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 744,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 6,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 863,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 7,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 756,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 8,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 872,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 9,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 666,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 880,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 11,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 674,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 12,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 846,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 13,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 777,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 14,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 613,
+       "response_window_ms": 900
+      },
+      {
+       "trial_idx": 15,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 902,
+       "response_window_ms": 900
+      }
+     ]
+    },
+    {
+     "item_id": "gn_C_L10",
+     "is_practice": false,
+     "level": 10,
+     "block_no": 1,
+     "load": 60,
+     "load_unit": "go_percent",
+     "n_trials": 15,
+     "go_prob": 0.6,
+     "response_window_ms": 850,
+     "trials": [
+      {
+       "trial_idx": 1,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 874,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 2,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 927,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 3,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1165,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 4,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1120,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 5,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1235,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 6,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 750,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 7,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1178,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 8,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1188,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 9,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1068,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 10,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 858,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 11,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 826,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 12,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 875,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 13,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 674,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 14,
+       "signal": "go",
+       "color": "green",
+       "isi_ms": 1077,
+       "response_window_ms": 850
+      },
+      {
+       "trial_idx": 15,
+       "signal": "nogo",
+       "color": "red",
+       "isi_ms": 1076,
+       "response_window_ms": 850
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

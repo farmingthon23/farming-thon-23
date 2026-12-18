@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>분류 기준 바꾸기</title>
+<link rel="stylesheet" href="../common/game.css">
+</head>
+<body>
+<div id="app">
+  <div id="top" style="visibility:hidden">
+    <button id="homeBtn" title="게임 목록">🏠</button>
+    <span id="prog"></span>
+    <button id="hintBtn" disabled style="visibility:hidden">💡 힌트</button>
+    <button id="quitBtn">그만하기</button>
+  </div>
+  <div id="stage"></div>
+</div>
+<!-- 공용 모듈 (경로: edu-bridge-web/shared/). 미로그인이어도 demo-child 세션으로 열린다. -->
+<script src="../../../shared/config.js"></script>
+<script src="../../../shared/session.js"></script>
+<script src="../../../shared/event-bus.js"></script>
+<!-- 게임 공통 -->
+<script src="../common/adapters.js"></script>
+<script src="../common/games-meta.js"></script>
+<script src="../common/engine.js"></script>
+<!-- 이 게임 -->
+<script src="./game.js"></script>
+<script src="../common/dev-robot.js"></script>
+<script>window.__GID = 'rule_shift'; EduEngine.boot('rule_shift');</script>
+</body>
+</html>

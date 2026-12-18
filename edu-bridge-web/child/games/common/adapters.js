@@ -1,0 +1,61 @@
+/* =====================================================================
+   adapters.js - 이 파일만 팀 공용 코드(shared/)와 맞닿는다.
+   게임 코드는 아래 EduAdapters 의 함수만 부른다.
+   shared/event-bus.js, shared/session.js 의 실제 이름을 확인해서 TODO 표시 부분만 고치면 된다.
+   (게임 코드 안에는 저장·전송 코드를 넣지 않는다 - 이벤트만 발행한다)
+   ===================================================================== */
+(function(){
+  'use strict';
+
+  // ---- 1) 이벤트 발행 -------------------------------------------------
+  // 발행하는 이벤트 이름과 내용은 child/README.md 의 "이벤트" 표를 참고.
+  function publish(type, payload){
+    const detail = {type: type, payload: payload, at: new Date().toISOString()};
+    try{
+      // TODO(이진우와 확인): shared/event-bus.js 가 내보내는 객체 이름과 함수 이름
+      const bus = window.EduEventBus || window.EventBus || window.eventBus;
+      if(bus){
+        if(typeof bus.emit === 'function') bus.emit(type, payload);
+        else if(typeof bus.publish === 'function') bus.publish(type, payload);
+        else if(typeof bus.dispatch === 'function') bus.dispatch(type, payload);
+      }
+    }catch(e){ console.warn('[edu] event bus error', e); }
+    // 이벤트 버스와 상관없이 화면 안에서도 들을 수 있게 같은 이벤트를 문서에 한 번 더 보낸다 (확인용)
+    try{ document.dispatchEvent(new CustomEvent('edu-game-event', {detail: detail})); }catch(e){}
+    (window.__EDU_EVENTS = window.__EDU_EVENTS || []).push(detail);
+  }
+
+  // ---- 2) 지금 게임하는 아이 -----------------------------------------
+  // 로그인 정보 입력은 다른 담당(auth/, shared/session.js)이다. 여기서는 아이 코드와 학년만 읽는다.
+  function getChild(){
+    try{
+      // TODO(이진우와 확인): shared/session.js 가 내보내는 객체 이름과 필드 이름
+      const s = window.EduSession || window.session;
+      if(s){
+        const info = typeof s.get === 'function' ? s.get() : (typeof s.current === 'function' ? s.current() : s);
+        if(info && (info.child_id || info.childId)) return {child_id: info.child_id || info.childId, grade: info.grade != null ? +info.grade : null};
+      }
+    }catch(e){}
+    return {child_id: 'demo-child', grade: null};   // 로그인 없이 열면 데모 세션
+  }
+
+  // ---- 3) 진행 상태(단계·실행 횟수) -----------------------------------
+  // 지금은 브라우저(localStorage)에만 저장한다. 서버 저장은 이진우 모듈로 교체할 것.
+  const key = id => 'edu-child-progress-' + id;
+  function emptyProgress(child){
+    return {child_id: child.child_id, grade: child.grade, levels: {}, runs_total: 0, runs_game: {}, last_form: {}, baseline_ms: null};
+  }
+  function loadProgress(){
+    const child = getChild();
+    let p = null;
+    try{ p = JSON.parse(localStorage.getItem(key(child.child_id)) || 'null'); }catch(e){}
+    if(!p) p = emptyProgress(child);
+    p.child_id = child.child_id; p.grade = child.grade;
+    return p;
+  }
+  function saveProgress(p){
+    try{ localStorage.setItem(key(p.child_id), JSON.stringify(p)); }catch(e){}
+  }
+
+  window.EduAdapters = {publish: publish, getChild: getChild, loadProgress: loadProgress, saveProgress: saveProgress};
+})();
