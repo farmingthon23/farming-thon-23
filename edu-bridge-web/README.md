@@ -75,12 +75,13 @@ python -m http.server 5500
 # http://localhost:5500/
 ```
 
-**지도 화면(`parent/map/`)은 3000번 포트로 여세요.** 카카오 JavaScript SDK 도메인에 `http://127.0.0.1:3000`, `http://localhost:3000`을 등록해 두었기 때문입니다. 아래 둘 중 하나로 **저장소 루트**(`edu-bridge-web/`의 한 단계 위)를 서빙합니다.
+**지도 화면(`parent/map/`)은 3000 또는 5500 포트(카카오 등록 도메인)로 여세요.** 카카오 JavaScript SDK 도메인에 `http://127.0.0.1:3000`, `http://localhost:3000`, `http://127.0.0.1:5500`, `http://localhost:5500`이 등록되어 있어야 지도가 뜹니다. 다른 포트로 열면 SDK 로딩이 실패해 목록 전용 모드가 됩니다.
 
-- 저장소 루트에서 `python -m http.server 3000`
-- 또는 VS Code Live Server 포트를 3000으로 설정해 열기
+- 저장소 루트(`edu-bridge-web/`의 한 단계 위)에서 `python -m http.server 3000` → `http://127.0.0.1:3000/edu-bridge-web/parent/map/index.html`
+- 또는 `edu-bridge-web/`에서 `python -m http.server 5500` → `http://127.0.0.1:5500/parent/map/index.html`
+- 또는 VS Code Live Server 포트를 3000 또는 5500으로 설정해 열기 (서빙 루트에 따라 주소의 `/edu-bridge-web` 앞부분이 달라집니다.)
 
-그러면 지도 화면 주소는 `http://127.0.0.1:3000/edu-bridge-web/parent/map/index.html` 입니다. 지도 핀이 안 뜨면 주소 끝에 `?debug=1`을 붙여 진단 패널로 원인을 확인하세요. (키 값과 좌표는 표시하지 않습니다.)
+지도 핀이 안 뜨면 주소 끝에 `?debug=1`을 붙여 진단 패널로 원인을 확인하세요. (키 값과 좌표는 표시하지 않습니다.)
 
 ## 우리 동네 교육기관 지도 (`parent/map/`)
 
@@ -92,10 +93,12 @@ REST 키는 쓰지 않습니다. 좌표·주소 검색은 브라우저에서 카
 2. **JavaScript SDK 도메인**에 아래 주소를 등록합니다. (플랫폼 > Web)
    - `http://127.0.0.1:3000`
    - `http://localhost:3000`
+   - `http://127.0.0.1:5500`
+   - `http://localhost:5500`
 3. `parent/map/kakao-config.example.js`를 같은 폴더에 `kakao-config.js`로 복사하고 `JS_KEY`에 **JavaScript 키**를 넣습니다. `kakao-config.js`는 `.gitignore` 대상이라 커밋되지 않습니다.
 4. 키 파일이 없거나 SDK 로딩에 실패하면 지도 없이 **목록 전용 모드**로 동작합니다. (목록·필터·상세 안내는 그대로 사용 가능)
 
-Live Server를 저장소 루트에서 3000번 포트로 열었다면 주소는 `http://127.0.0.1:3000/edu-bridge-web/parent/map/index.html` 입니다. 내 위치(geolocation)는 `localhost`/`127.0.0.1`에서는 동작하지만, **배포할 때는 HTTPS가 필요**합니다. 키 파일은 커밋하지 않으므로 GitHub Pages 배포본에서는 지도가 뜨지 않고 목록 전용 모드가 됩니다. (배포 방식은 추후 결정)
+실행 방법과 지도 화면 주소는 위의 "로컬 실행"을 따르세요. 내 위치(geolocation)는 `localhost`/`127.0.0.1`에서는 동작하지만, **배포할 때는 HTTPS가 필요**합니다. 키 파일은 커밋하지 않으므로 GitHub Pages 배포본에서는 지도가 뜨지 않고 목록 전용 모드가 됩니다. (배포 방식은 추후 결정)
 
 ### 2) 기관 데이터 만들기 (한 번만 실행)
 
