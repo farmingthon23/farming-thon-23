@@ -15,19 +15,60 @@
   background: var(--e-accent);
   color: #fff;
 }
+/* 배너 미리보기: 9:16 어두운 프레임 + 가운데 정사각 카드. 누르면 숏폼 뷰어가 열린다. */
 .feed-banner__thumb {
+  position: relative;
   align-self: center;
   aspect-ratio: 9 / 16;
   width: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 2px dashed rgba(255, 255, 255, 0.55);
+  margin: 0;
+  padding: var(--e-s2);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.28);
   border-radius: var(--e-r-btn);
-  background: var(--e-accent-strong);
-  color: #DCE4F4;
-  font-weight: 500;
-  text-align: center;
+  background: #0F2537;
+  box-shadow: 0 8px 24px rgba(15, 37, 55, 0.35);
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.feed-banner__thumb:hover:not([disabled]) { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(15, 37, 55, 0.45); }
+.feed-banner__thumb[disabled] { cursor: default; }
+.feed-banner__thumb-img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #0F2537;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.feed-banner__thumb-img[hidden] { display: none; }
+.feed-banner__thumb-cue {
+  position: absolute;
+  left: 50%;
+  bottom: var(--e-s4);
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #0F766E;
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.85);
+  transform: translateX(-50%);
+}
+.feed-banner__thumb-cue::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  margin: -7px 0 0 -4px;
+  border-style: solid;
+  border-width: 7px 0 7px 12px;
+  border-color: transparent transparent transparent #fff;
 }
 .feed-banner__body { display: flex; flex-direction: column; justify-content: center; gap: var(--e-s3); min-width: 0; }
 .feed-banner__title { margin: 0; font-size: 1.75rem; color: #fff; }
@@ -87,6 +128,115 @@
 .feed-item-title { margin: 0 0 var(--e-s2); font-weight: 700; }
 
 .feed-cards__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--e-s6); }
+
+/* ── 숏폼 세로 스와이프 뷰어 (전체 화면 오버레이) ─────────────────── */
+html.feed-reels-lock { overflow: hidden; }
+.feed-reels-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(7, 18, 28, 0.9);
+  color: #fff;
+  font-family: var(--e-font);
+}
+.feed-reels-modal[hidden] { display: none; }
+.feed-reels-modal :focus-visible { outline: 3px solid var(--e-yellow); outline-offset: 2px; }
+
+.feed-reels__stage {
+  position: relative;
+  overflow: hidden;
+  background: #0F2537;
+}
+.feed-reels__track {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+  scroll-snap-type: y mandatory;
+  scrollbar-width: none;
+  cursor: grab;
+}
+.feed-reels__track::-webkit-scrollbar { display: none; }
+.feed-reels__track.is-dragging { scroll-snap-type: none; cursor: grabbing; }
+.feed-reels__slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+}
+.feed-reels__img {
+  display: block;
+  width: 100%;
+  max-height: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+}
+
+/* 상·하단 여백에만 놓는 최소 컨트롤 (카드 이미지 위를 가리지 않는다) */
+.feed-reels__bar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--e-s4);
+  pointer-events: none;
+}
+.feed-reels__bar--top { top: 0; }
+.feed-reels__bar--bottom { bottom: 0; justify-content: center; }
+.feed-reels__count { font-size: 0.9375rem; font-weight: 700; letter-spacing: 0.02em; }
+.feed-reels__tools { display: flex; align-items: center; gap: var(--e-s2); }
+.feed-reels__btn {
+  min-width: 44px;
+  height: 44px;
+  padding: 0 var(--e-s4);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 999px;
+  background: rgba(15, 118, 110, 0.9);
+  color: #fff;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  pointer-events: auto;
+}
+.feed-reels__btn:hover { background: #0F766E; border-color: #fff; }
+.feed-reels__btn--close { padding: 0; font-size: 1.75rem; line-height: 1; background: rgba(255, 255, 255, 0.14); }
+.feed-reels__btn--close:hover { background: rgba(255, 255, 255, 0.28); }
+.feed-reels__hint { margin: 0; font-size: 0.875rem; color: #DCE4F4; }
+
+/* 모바일 세로: 화면을 꽉 채우고 정사각 카드는 정중앙 */
+@media (max-width: 767px) {
+  .feed-reels-modal { background: #0F2537; }
+  .feed-reels__stage { width: 100vw; height: 100vh; height: 100dvh; }
+}
+
+/* PC: 딤드 백드롭 위 가운데에 9:16 세로 스테이지, 그 안 가운데에 정사각 카드 */
+@media (min-width: 768px) {
+  .feed-reels__stage {
+    height: min(92vh, 840px);
+    aspect-ratio: 9 / 16;
+    border-radius: var(--e-r-card);
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .feed-banner__thumb { transition: none; }
+  .feed-banner__thumb:hover:not([disabled]) { transform: none; }
+}
 
 @media (max-width: 767px) {
   .feed-main { padding-top: var(--e-s6); }
