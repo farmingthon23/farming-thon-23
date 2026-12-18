@@ -66,7 +66,7 @@
 
         // 빈칸 오류: 비어 있는 칸마다 안내하고 로그인하지 않는다.
         var filled = EduAuthUi.validateRequired([
-          { id: "login-nickname", errId: "err-nickname", message: "보호자 이메일을 입력해 주세요." },
+          { id: "login-nickname", errId: "err-nickname", message: EDU_CONFIG.USE_MOCK ? "보호자 닉네임을 입력해 주세요." : "보호자 이메일을 입력해 주세요." },
           { id: "login-password", errId: "err-password", message: "비밀번호를 입력해 주세요." }
         ]);
         if (!filled) return;
@@ -87,7 +87,13 @@
       });
 
       // Show Preview 용 데모: 입력 없이 데모 세션(demo-child)으로 메인을 연다.
+      // 데모 모드: 예전 문구와 동작(데모로 둘러보기 → 메인)
+      if (EDU_CONFIG.USE_MOCK) {
+        document.querySelector('label[for="login-nickname"]').textContent = "보호자 닉네임";
+        document.getElementById("login-demo").textContent = "데모로 둘러보기";
+      }
       document.getElementById("login-demo").addEventListener("click", function () {
+        if (EDU_CONFIG.USE_MOCK) { location.href = FEED; return; }
         location.href = "./parent-signup.html";
       });
     })();

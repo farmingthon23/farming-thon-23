@@ -89,6 +89,13 @@
       });
 
 
+      // 데모 모드: 예전처럼 데모 아이디로 바로 입장
+      if (EDU_CONFIG.USE_MOCK) {
+        document.getElementById("login-demo").addEventListener("click", function (e) {
+          e.preventDefault();
+          enter(EduSession.DEMO_CHILD_ID);
+        });
+      }
     })();
   </script>
 </body>

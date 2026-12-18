@@ -764,7 +764,7 @@
       if (data.source === "mock") setNotice("[예시] 데이터로 보여 드려요. 실제 기관 정보는 data/institutions.json 을 만든 뒤 나타나요.");
       if (window.MapDebug) window.MapDebug.setData(data.source, data.error, state.places);
       fillDistricts();
-      var region=EduSession.get().parent.region||"";
+      var region=EDU_CONFIG.USE_MOCK?"":(EduSession.get().parent.region||"");
       var match=Array.from(els.district.options).find(o=>o.value&&region.includes(o.value));
       if(match){els.district.value=match.value;state.district=match.value;}
       renderLegend();

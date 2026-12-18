@@ -24,7 +24,7 @@
     return global.MapLabels ? global.MapLabels.soften(text) : text;
   }
 
-  function safeUrl(value) { try { var u = new URL(value); return u.protocol === "https:" && !u.username && !u.password ? u.href : ""; } catch (_) { return ""; } }
+  function safeUrl(value) { if (global.EDU_CONFIG && global.EDU_CONFIG.USE_MOCK) return value || ""; try { var u = new URL(value); return u.protocol === "https:" && !u.username && !u.password ? u.href : ""; } catch (_) { return ""; } }
 
   function savedKey(id) { return "sup:" + id; }
 

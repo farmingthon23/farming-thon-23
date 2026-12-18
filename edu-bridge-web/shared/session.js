@@ -190,6 +190,7 @@
    * child : { id, name?, childGrade }  최대 5명. 백엔드 연동 시 POST 로 교체한다.
    */
   global.EduSession.addChild = function (child) {
+    if (!EDU_CONFIG.USE_MOCK) return fail("서버 모드에서는 보호자 가입 화면에서 아이를 연결하세요.");
     var childId = normalizeId(child && child.id);
     var childName = String((child && child.name) || "").trim();
     var childGrade = Number(child && child.childGrade);

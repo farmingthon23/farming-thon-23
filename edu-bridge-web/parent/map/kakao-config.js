@@ -1,1 +1,1 @@
-window.KAKAO_CONFIG={JS_KEY:""};
+window.KAKAO_CONFIG = { JS_KEY: 'cb08d13a39d50e569a499e1ed6dc40d6' };

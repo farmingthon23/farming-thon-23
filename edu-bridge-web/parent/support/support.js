@@ -204,7 +204,7 @@
     fillSelect(regionEl, "전체 지역 (서울·전국 제도 포함)", data.regions);
     fillSelect(gradeEl, "전체 학년", data.grades);
     var session = EduSession.get();
-    var region = (session.parent && session.parent.region) || "";
+    var region = EDU_CONFIG.USE_MOCK ? "" : ((session.parent && session.parent.region) || "");
     var matched = data.regions.find(function(r){return region.includes(r);});
     if(matched){regionEl.value=matched;picked.region=matched;}
     var childGrade = session.childGrade;
