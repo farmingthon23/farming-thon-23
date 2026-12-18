@@ -211,6 +211,12 @@ function waitButton(id){ return new Promise(res => { const b = $(id || '#go'); b
 async function screen(html){ stage().innerHTML = html; }
 const DEV = PARAMS.get('dev') !== null;
 const HUB_URL = '../../';                  // child/index.html (게임 목록)
+// 통합 화면(child/play)의 iframe 안에서 열렸는지. 그렇다면 목록으로 가지 않고 바깥 화면에 "다음 놀이"를 부탁한다.
+const IN_PLAY = (() => { try{ return window.parent && window.parent !== window; }catch(e){ return false; } })();
+function leaveGame(){
+  if(IN_PLAY){ try{ window.parent.postMessage({source: 'edu-game', type: 'next'}, '*'); return; }catch(e){} }
+  location.href = HUB_URL;
+}
 const emit = (type, payload) => EduAdapters.publish(type, payload);
 function emitAnswer(ctx, log, correct, extra){
   emit('answer', Object.assign({game_id: ctx.gid, session_id: ctx.sess.session_id, trial_no: log.trial_no, item_id: log.item_id,
@@ -255,9 +261,9 @@ async function runGame(gid, forceLevel){
   emit('game_start', {game_id: gid, session_id: sess.session_id, child_id: ME.child_id, grade: ME.grade, level, form_id: form,
     session_no_overall: sess.session_no_overall, session_no_game: sess.session_no_game, started_at: sess.started_at,
     expected_trials: ctx.expected, motor_baseline_ms: ME.baseline_ms});
-  $('#top').style.visibility = 'visible'; $('#prog').textContent = `레벨 ${level}`; unbindHint();
+  $('#top').style.display = ''; $('#top').style.visibility = 'visible'; $('#prog').textContent = `레벨 ${level}`; unbindHint();
   $('#quitBtn').onclick = () => { if(ctx.dead) return; sess.status = 'abandoned'; finish(ctx); };
-  $('#homeBtn').onclick = () => { if(ctx.dead) return; sess.status = 'abandoned'; finish(ctx, true); };
+  if($('#homeBtn')) $('#homeBtn').onclick = () => { if(ctx.dead) return; sess.status = 'abandoned'; finish(ctx, true); };   // 집 버튼은 화면에서 뺐다 (없어도 오류 나지 않게)
   try{
     // 안내 (처음 하는 게임이면 연습부터, 아니면 바로 시작 / 원하면 연습)
     await screen(`<h1>${meta.no} ${meta.name}</h1><div class="card"><div class="lvchip">레벨 ${level} / ${LEVELS}</div><ol class="steps">${G.intro.map(s => `<li>${s}</li>`).join('')}</ol><div class="row"><button class="btn" id="go">${first ? '연습 시작!' : '시작!'}</button>${first ? '' : '<button class="btn sub" id="prac">연습 먼저 해볼래요</button>'}${G.speak ? '<button class="btn sub" id="say">🔊 설명 듣기</button>' : ''}</div></div>`);
@@ -356,7 +362,7 @@ function finish(ctx, goHub){
   SESSIONS.push(sess);
   emit('game_end', {game_id: ctx.gid, session_id: sess.session_id, status: sess.status, session: sess});   // 저장·전송은 이벤트를 받는 쪽이 한다
   unbindHint(); window.__LAST = sess;
-  if(goHub) location.href = HUB_URL; else showResult(sess);
+  if(goHub) leaveGame(); else showResult(sess);
 }
 
 function download(name, obj){
@@ -368,7 +374,7 @@ const ctxErr = () => CTX && CTX.error;
 
 /* ---------- 결과 (아이에게는 격려만 보여 준다) ---------- */
 function showResult(sess){
-  $('#top').style.visibility = 'hidden'; $('#prog').textContent = '';
+  $('#top').style.visibility = 'hidden'; $('#top').style.display = 'none'; $('#prog').textContent = '';   // 결과 화면은 윗줄 자리까지 접어서 스크롤을 줄인다
   const lr = sess.level_result, meta = GBY[sess.game_id], s = sess.summary || {};
   let head, sub;
   if(sess.status === 'abandoned'){ head = '여기까지 했어요 👍'; sub = '다음에 또 해봐요!'; }
@@ -388,11 +394,18 @@ function showResult(sess){
     const nested = Object.entries(s).filter(([k, v]) => v && typeof v === 'object').map(([k, v]) => `<tr><td>${k}</td><td>${esc(JSON.stringify(v))}</td></tr>`).join('');
     dev = `<details open><summary class="note">개발자용 (?dev=1)</summary><table class="sm"><tr><td>level_result</td><td>${esc(JSON.stringify(lr))}</td></tr><tr><td>form / 실행번호</td><td>${sess.form_id} / 전체 ${sess.session_no_overall}번째, 이 게임 ${sess.session_no_game}번째</td></tr>${rows}${nested}</table><div class="row" style="margin-top:8px"><button class="btn sub small" id="dl">로그 내려받기(JSON)</button></div><pre>${esc(JSON.stringify(Object.assign({}, sess, {trials: sess.trials.slice(0, 3)}), null, 1))}</pre></details>`;
   }
-  stage().innerHTML = `<h1>${head}</h1><div class="card" style="text-align:center"><p class="msg" style="margin-top:0">${meta.no} ${meta.name}</p><p>${sub}</p>${reward}
+  // 레벨 길: n단계까지 깼으면 ⭐ n개만 보여 준다 (못 깬 단계 숫자는 표시하지 않음)
+  const cleared = Math.min(ME.cleared[sess.game_id] || 0, LEVELS);
+  const track = cleared > 0 ? `<div class="lvtrack" aria-label="레벨 ${cleared} / ${LEVELS} 클리어">${Array.from({length: cleared}, () => '<span class="done">⭐</span>').join('')}</div>` : '';
+  // 레벨을 못 올렸을 때: 어떻게 하면 올라가는지 알려 준다 (점수·정답률은 보여 주지 않는다)
+  const tip = (sess.status !== 'abandoned' && !lr.passed) ? `<p class="lvtip">💡 힌트 없이, 처음에 바로 맞히면 ${lr.level >= LEVELS ? '<b>마지막 레벨</b>을 클리어해요!' : `<b>레벨 ${lr.level + 1}</b>로 올라가요!`}</p>` : '';
+  const goNext = lr.passed && !lr.max_level_cleared;
+  const againLabel = goNext ? `레벨 ${lr.next_level} 도전 ➜` : (sess.status === 'abandoned' ? '다시 하기' : `레벨 ${lr.level} 다시 도전`);
+  stage().innerHTML = `<h1 class="res-h">${head}</h1><div class="card res" style="text-align:center"><p class="msg" style="margin-top:0">${meta.no} ${meta.name}</p>${track}<p>${sub}</p>${reward}${tip}
     ${ctxErr() ? `<p class="note" style="color:#c00">오류가 있었어요: ${esc(ctxErr())}</p>` : ''}
-    <div class="row" style="margin-top:14px"><button class="btn" id="again">${lr.passed && !lr.max_level_cleared ? `레벨 ${lr.next_level} 하기` : '다시 하기'}</button><button class="btn sub" id="home">다른 게임</button></div>${dev}</div>`;
+    <div class="row" style="margin-top:14px"><button class="btn${goNext ? ' btn-next' : ''}" id="again">${againLabel}</button><button class="btn sub" id="home">${IN_PLAY ? '다음 놀이' : '다른 게임'}</button></div>${dev}</div>`;
   $('#again').onclick = () => runGame(sess.game_id);
-  $('#home').onclick = () => { location.href = HUB_URL; };
+  $('#home').onclick = leaveGame;
   if($('#dl')) $('#dl').onclick = () => download(`session_${sess.game_id}_${sess.session_id.slice(0, 8)}.json`, sess);
   window.__CUR = {id: uniq(), kind: 'result'};
   if(lr.passed) confetti();

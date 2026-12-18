@@ -114,6 +114,34 @@
   .banner.flash{background:#ffd0a0}
   .keys button.reveal{border-color:var(--ok);box-shadow:0 0 0 4px rgba(47,168,102,.3)}
   .stars{font-size:44px;margin:6px 0}
+  /* 결과 화면: 레벨 길 + 다음 단계 버튼 */
+  .lvtrack{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:4px 0 10px}
+  .lvtrack span{width:30px;height:30px;border-radius:50%;border:2px solid var(--line);background:#fff;color:var(--mute);font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .lvtrack span.done{border-color:#ffd66b;background:#fff3c4;font-size:15px}
+  .lvtrack span.cur{border-color:var(--main);background:var(--main);color:#fff;transform:scale(1.15)}
+  .lvtip{background:#fff3c4;border-radius:14px;padding:10px 14px;margin:10px auto 0;max-width:440px;font-size:16px}
+  .btn-next{font-size:22px;padding:16px 30px;animation:nudge 1.6s ease-in-out .8s infinite}
+  @keyframes nudge{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+  @media (prefers-reduced-motion:reduce){.btn-next{animation:none}}
+  /* 결과 화면만 크게, 단 스크롤 없이 한 화면에 들어오도록 화면 높이(vh)에 맞춰 줄어든다
+     (.res / .res-h 는 showResult 에서만 사용) */
+  .res-h{font-size:clamp(22px,3.8vh,36px);line-height:1.2;margin:.8vh 0}
+  .res{padding:clamp(10px,2vh,24px) 20px;border-radius:24px;font-size:clamp(15px,2.4vh,22px)}
+  .res p{margin:.3em 0}
+  .res .msg{font-size:clamp(18px,3vh,28px);min-height:0;margin:0 0 1vh}
+  .res .lvtrack{gap:1vh;margin:.6vh 0 1.2vh}
+  .res .lvtrack span{width:clamp(26px,min(4.4vh,8vw),44px);height:clamp(26px,min(4.4vh,8vw),44px)}
+  .res .lvtrack span.done{font-size:clamp(14px,2.6vh,24px)}
+  .res .lvup{font-size:clamp(18px,2.8vh,26px);gap:14px;margin:.6vh 0 1vh}
+  .res .lvup .new{padding:.4vh 18px;border-radius:18px}
+  .res .stars{font-size:clamp(36px,6vh,64px);line-height:1.1;margin:.6vh 0}
+  .res .note{font-size:clamp(13px,1.9vh,17px)}
+  .res .newsticker span{font-size:clamp(52px,9vh,96px);line-height:1.1}
+  .res .lvtip{font-size:clamp(15px,2.3vh,20px);max-width:560px;padding:1.2vh 16px;margin-top:1vh}
+  .res .btn{font-size:clamp(17px,2.7vh,24px);padding:clamp(10px,1.9vh,18px) clamp(20px,3vh,34px)}
+  .res .btn-next{font-size:clamp(19px,3.1vh,28px)}
+  .res .btn.small{font-size:15px;padding:8px 14px}
+  .res .row{gap:12px}
   table.hist{border-collapse:collapse;font-size:13px;width:100%}
   table.hist th,table.hist td{border-bottom:1px solid var(--line);padding:4px 6px;text-align:left}
   table.hist th{color:var(--mute);font-weight:600}

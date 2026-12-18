@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>tmp</title></head>
+<body>
+<pre id="out">running</pre>
+<iframe id="f" style="width:600px;height:600px"></iframe>
+<script>
+var log = [];
+var gid = location.hash.slice(1) || 'g01';
+localStorage.setItem('edu-child-progress-demo-child', JSON.stringify({child_id:'demo-child',grade:null,levels:{},runs_total:0,runs_game:{},last_form:{},baseline_ms:500,stars:0,cleared:{},played_day:{},last_game:null}));
+var f = document.getElementById('f');
+f.onload = function () {
+  var w = f.contentWindow;
+  w.addEventListener('error', function (e) { log.push('ERR ' + e.message + ' @' + e.filename + ':' + e.lineno); });
+  w.addEventListener('unhandledrejection', function (e) { log.push('REJ ' + (e.reason && e.reason.stack || e.reason)); });
+};
+f.src = './child/games/' + gid + '/index.html';
+setTimeout(function () {
+  var d = f.contentDocument;
+  var stage = d.getElementById('stage');
+  log.push('STAGE_TEXT: ' + (stage ? stage.innerText.replace(/\s+/g, ' ').slice(0, 200) : 'none'));
+  var go = d.getElementById('go');
+  if (go) { go.click(); log.push('clicked go'); }
+  setTimeout(function () {
+    log.push('STAGE2: ' + d.getElementById('stage').innerText.replace(/\s+/g, ' ').slice(0, 200));
+    var q = d.getElementById('quitBtn'); if (q) { q.click(); }
+    setTimeout(function () {
+      log.push('AFTER_QUIT: ' + d.getElementById('stage').innerText.replace(/\s+/g, ' ').slice(0, 200));
+      document.getElementById('out').textContent = 'DONE\n' + log.join('\n');
+    }, 800);
+  }, 1500);
+}, 2500);
+window.addEventListener('message', function (e) { log.push('MSG ' + JSON.stringify(e.data)); });
+</script>
+</body></html>

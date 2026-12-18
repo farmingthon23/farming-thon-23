@@ -1,6 +1,6 @@
 /* 아이 놀이 화면 전용 스타일 (접두어: .play-*). 공통 토큰·부품은 shared/common.css 의 --e-* / .e-* 를 재사용한다. 입력·버튼은 아이용 h64. */
 .play-page { min-height: 100vh; padding: var(--e-s6) var(--e-s4) var(--e-s16); background: var(--e-page-soft); font-size: 1.125rem; }
-.play-wrap { max-width: 1040px; margin: 0 auto; }
+.play-wrap { max-width: 1060px; margin: 0 auto; }
 .play-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-s3); }
 .play-head .e-speak { margin: 0 0 0 auto; }
 .play-back { color: var(--e-accent); font-weight: 500; text-decoration: underline; }
@@ -16,7 +16,10 @@
 .play-dot.is-done::after { content: ""; width: 8px; height: 16px; margin-top: -3px; border: solid var(--e-accent-strong); border-width: 0 4px 4px 0; transform: rotate(45deg); }
 
 .play-layout { display: grid; grid-template-columns: 320px 1fr; gap: var(--e-s6); align-items: start; }
-.play-list { display: flex; flex-direction: column; gap: var(--e-s3); margin: 0; padding: 0; list-style: none; }
+.play-list { display: flex; flex-direction: column; gap: var(--e-s5, 20px); margin: 0; padding: 0; list-style: none; }
+.play-group__title { margin: 0 0 var(--e-s2); padding-left: var(--e-s1, 4px); font-size: 1rem; font-weight: 700; color: var(--e-accent-strong); }
+.play-group__items { display: flex; flex-direction: column; gap: var(--e-s3); margin: 0; padding: 0; list-style: none; }
+.play-item__name { line-height: 1.35; }
 .play-item {
   display: flex;
   align-items: center;
@@ -45,7 +48,7 @@
   display: flex;
   align-items: stretch;
   justify-content: center;
-  min-height: 480px;
+  height: clamp(510px, 66vh, 680px);
   overflow: hidden;
   border: 2px solid var(--e-border-strong);
   border-radius: var(--e-r-btn);
@@ -53,13 +56,13 @@
 }
 .play-stage__frame {
   width: 100%;
-  min-height: 480px;
+  height: 100%;
   border: 0;
   display: block;
   background: #fff;
 }
 .play-stage__status { min-height: 1.7em; margin: var(--e-s3) 0; font-weight: 700; color: var(--e-accent-strong); }
-.play-stage__actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--e-s3); }
+.play-stage__actions { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--e-s3); }
 .play-stage__actions .e-btn { padding: 0 var(--e-s2); }
 
 .play-rest { position: fixed; inset: 0; z-index: 200; display: flex; align-items: center; justify-content: center; padding: var(--e-s4); background: rgba(27, 33, 48, 0.55); }
@@ -73,6 +76,6 @@
   .play-title { font-size: 1.625rem; }
   .play-layout { grid-template-columns: 1fr; }
   .play-stage { padding: var(--e-s4); }
-  .play-stage__screen { min-height: 220px; }
+  .play-stage__screen { height: clamp(320px, 60vh, 520px); }
   .play-stage__actions { grid-template-columns: 1fr; }
 }
