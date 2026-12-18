@@ -1,0 +1,62 @@
+/* 아이 놀이 화면 전용 스타일 (접두어: .play-*). 공통 토큰·부품은 shared/common.css 의 --e-* / .e-* 를 재사용한다. 입력·버튼은 아이용 h64. */
+.play-page { min-height: 100vh; padding: var(--e-s6) var(--e-s4) var(--e-s16); background: var(--e-page-soft); font-size: 1.125rem; }
+.play-wrap { max-width: 1040px; margin: 0 auto; }
+.play-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-s3); }
+.play-head .e-speak { margin: 0 0 0 auto; }
+.play-back { color: var(--e-accent); font-weight: 500; text-decoration: underline; }
+.play-hello { margin: 0; font-weight: 700; color: var(--e-text2); }
+.play-title { margin: var(--e-s4) 0 var(--e-s2); font-size: 2rem; }
+.play-guide { margin: 0 0 var(--e-s6); color: var(--e-text2); }
+
+.play-progress { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-s4); margin: 0 0 var(--e-s6); padding: var(--e-s4) var(--e-s6); border-radius: var(--e-r-card); background: var(--e-butter); }
+.play-progress__label { margin: 0; font-size: 1.25rem; }
+.play-progress__dots { display: flex; gap: var(--e-s2); }
+.play-dot { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border: 2px solid var(--e-border-strong); border-radius: 50%; background: #fff; }
+.play-dot.is-done { border-color: var(--e-yellow); background: var(--e-yellow); }
+.play-dot.is-done::after { content: ""; width: 8px; height: 16px; margin-top: -3px; border: solid var(--e-accent-strong); border-width: 0 4px 4px 0; transform: rotate(45deg); }
+
+.play-layout { display: grid; grid-template-columns: 320px 1fr; gap: var(--e-s6); align-items: start; }
+.play-list { display: flex; flex-direction: column; gap: var(--e-s3); margin: 0; padding: 0; list-style: none; }
+.play-item {
+  display: flex;
+  align-items: center;
+  gap: var(--e-s3);
+  width: 100%;
+  min-height: 64px;
+  padding: var(--e-s2) var(--e-s4);
+  border: 2px solid var(--e-border);
+  border-radius: var(--e-r-btn);
+  background: #fff;
+  color: var(--e-text);
+  font: inherit;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+.play-item:hover { background: var(--e-accent-subtle); }
+.play-item[aria-current="true"] { border-color: var(--e-ink); background: var(--e-yellow-subtle); }
+.play-item__no { flex: none; display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 50%; background: var(--e-accent); color: #fff; }
+.play-item.is-done .play-item__no { background: var(--e-yellow); color: var(--e-ink); }
+.play-item__state { margin-left: auto; font-size: 0.875rem; font-weight: 500; color: var(--e-muted); }
+
+.play-stage { padding: var(--e-s6); border-radius: var(--e-r-card); background: #fff; border: 1px solid var(--e-border); }
+.play-stage__title { margin: 0 0 var(--e-s4); font-size: 1.5rem; }
+.play-stage__screen { display: flex; align-items: center; justify-content: center; min-height: 320px; border: 3px dashed var(--e-border-strong); border-radius: var(--e-r-btn); background: var(--e-sky); color: var(--e-text2); font-weight: 700; text-align: center; }
+.play-stage__status { min-height: 1.7em; margin: var(--e-s3) 0; font-weight: 700; color: var(--e-accent-strong); }
+.play-stage__actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--e-s3); }
+.play-stage__actions .e-btn { padding: 0 var(--e-s2); }
+
+.play-rest { position: fixed; inset: 0; z-index: 200; display: flex; align-items: center; justify-content: center; padding: var(--e-s4); background: rgba(27, 33, 48, 0.55); }
+.play-rest[hidden] { display: none; }
+.play-rest__box { width: 100%; max-width: 420px; padding: var(--e-s8); border-radius: var(--e-r-card); background: #fff; text-align: center; }
+.play-rest__title { margin: 0 0 var(--e-s3); font-size: 1.75rem; }
+.play-rest__text { margin: 0 0 var(--e-s6); color: var(--e-text2); }
+
+@media (max-width: 767px) {
+  .play-page { padding-top: var(--e-s4); }
+  .play-title { font-size: 1.625rem; }
+  .play-layout { grid-template-columns: 1fr; }
+  .play-stage { padding: var(--e-s4); }
+  .play-stage__screen { min-height: 220px; }
+  .play-stage__actions { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edu Bridge · 놀이</title>
+  <link rel="stylesheet" href="../../shared/common.css">
+  <link rel="stylesheet" href="./play.css">
+</head>
+<body class="e-body">
+  <main class="play-page">
+    <div class="play-wrap">
+      <header class="play-head">
+        <a class="play-back" href="../../index.html">← 처음으로</a>
+        <p class="play-hello" id="play-hello">안녕! 같이 놀자.</p>
+        <button class="e-speak" type="button" data-speak="play-guide">🔊 소리로 듣기</button>
+      </header>
+
+      <h1 class="play-title">오늘의 놀이</h1>
+      <p class="play-guide" id="play-guide">놀이를 하나 골라서 눌러 봐요. 힘들면 잠깐 쉬어도 돼요.</p>
+
+      <section class="play-progress" aria-labelledby="play-progress-title">
+        <h2 id="play-progress-title" class="play-progress__label">오늘 한 놀이 <strong id="play-progress-text">0/5</strong></h2>
+        <div class="play-progress__dots" id="play-progress-dots" role="img" aria-label="오늘 한 놀이 0/5"></div>
+      </section>
+
+      <div class="play-layout">
+        <ol class="play-list" id="play-list" aria-label="놀이 목록"></ol>
+
+        <section class="play-stage" aria-labelledby="play-stage-title">
+          <h2 id="play-stage-title" class="play-stage__title">놀이 1</h2>
+          <div class="play-stage__screen" id="play-stage-screen" role="img" aria-label="게임 화면 자리">
+            <span>게임 화면 자리<br>[추후 구현]</span>
+          </div>
+          <p class="play-stage__status" id="play-status" role="status" aria-live="polite"></p>
+          <div class="play-stage__actions">
+            <button class="e-btn e-btn--yellow e-btn--kid" id="play-done" type="button">다 했어요</button>
+            <button class="e-btn e-btn--line e-btn--kid" id="play-rest" type="button">잠깐 쉬기</button>
+            <button class="e-btn e-btn--primary e-btn--kid" id="play-next" type="button">다음 놀이</button>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <div class="play-rest" id="play-rest-panel" role="dialog" aria-modal="true" aria-labelledby="play-rest-title" hidden>
+      <div class="play-rest__box">
+        <h2 id="play-rest-title" class="play-rest__title">잠깐 쉬어요</h2>
+        <p class="play-rest__text">물을 마시고, 눈을 감고 크게 숨을 쉬어 봐요.</p>
+        <button class="e-btn e-btn--yellow e-btn--kid e-btn--block" id="play-rest-close" type="button">다시 놀래요</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="../../shared/config.js"></script>
+  <script src="../../shared/event-bus.js"></script>
+  <script src="../../shared/session.js"></script>
+  <script src="../../shared/e-auth.js"></script>
+  <script src="./play.js"></script>
+</body>
+</html>

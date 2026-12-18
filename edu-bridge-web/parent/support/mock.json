@@ -1,0 +1,14 @@
+{
+  "note": "[예시] 모든 제도명·대상·출처·수집 시각은 자리 표시입니다. 실제 제도 정보는 공공데이터 연동 후 교체하세요. 점수·등급·판정은 없습니다.",
+  "lastCollectedAt": "[마지막 수집 시각]",
+  "regions": ["[예시] 시·군·구 A", "[예시] 시·군·구 B"],
+  "grades": ["초1", "초2", "초3", "초4", "초5", "초6"],
+  "fields": ["학습", "돌봄", "독서·문화", "체험"],
+  "items": [
+    { "id": "sup-1", "name": "[예시] 제도명 1", "field": "학습", "regions": ["[예시] 시·군·구 A", "[예시] 시·군·구 B"], "grades": ["초1", "초2", "초3", "초4", "초5", "초6"], "target": "[예시] 대상 안내", "sourceName": "[출처 기관명]", "sourceUrl": "", "applyUrl": "", "collectedAt": "[마지막 수집 시각]" },
+    { "id": "sup-2", "name": "[예시] 제도명 2", "field": "돌봄", "regions": ["[예시] 시·군·구 A"], "grades": ["초1", "초2", "초3", "초4"], "target": "[예시] 대상 안내", "sourceName": "[출처 기관명]", "sourceUrl": "", "applyUrl": "", "collectedAt": "[마지막 수집 시각]" },
+    { "id": "sup-3", "name": "[예시] 제도명 3", "field": "독서·문화", "regions": ["[예시] 시·군·구 B"], "grades": ["초3", "초4", "초5", "초6"], "target": "[예시] 대상 안내", "sourceName": "[출처 기관명]", "sourceUrl": "", "applyUrl": "", "collectedAt": "[마지막 수집 시각]" },
+    { "id": "sup-4", "name": "[예시] 제도명 4", "field": "체험", "regions": ["[예시] 시·군·구 A", "[예시] 시·군·구 B"], "grades": ["초1", "초2", "초3"], "target": "[예시] 대상 안내", "sourceName": "[출처 기관명]", "sourceUrl": "", "applyUrl": "", "collectedAt": "[마지막 수집 시각]" },
+    { "id": "sup-5", "name": "[예시] 제도명 5", "field": "학습", "regions": ["[예시] 시·군·구 A"], "grades": ["초4", "초5", "초6"], "target": "[예시] 대상 안내", "sourceName": "[출처 기관명]", "sourceUrl": "", "applyUrl": "", "collectedAt": "[마지막 수집 시각]" }
+  ]
+}

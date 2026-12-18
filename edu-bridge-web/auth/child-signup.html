@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edu Bridge · 아이 아이디 만들기</title>
+  <link rel="stylesheet" href="../shared/common.css">
+</head>
+<body class="e-body">
+  <main class="e-auth e-auth--kid">
+    <div class="e-auth__in">
+      <a class="e-auth__back" href="./child-login.html">← 아이디로 들어가기</a>
+      <h1 class="e-auth__title">아이디 만들기</h1>
+      <p class="e-auth__sub">아이디는 엄마, 아빠가 만들어 줘요.</p>
+      <div style="text-align:center">
+        <button class="e-speak" type="button" data-speak="kid-steps">🔊 소리로 듣기</button>
+      </div>
+
+      <nav class="e-types" aria-label="이용 유형">
+        <a class="e-type" href="./child-login.html" aria-current="page">아이<small>놀이 시작</small></a>
+        <a class="e-type" href="./parent-login.html">보호자<small>지원 정보</small></a>
+      </nav>
+
+      <section class="e-panel" aria-labelledby="ks-title">
+        <h2 id="ks-title" class="e-sr-only">아이디 만드는 방법</h2>
+        <ol id="kid-steps" style="margin:0 0 24px;padding-left:24px;line-height:2">
+          <li>엄마, 아빠에게 "아이디 만들어 주세요" 하고 말해요.</li>
+          <li>엄마, 아빠가 아이디를 만들어 줘요.</li>
+          <li>그 아이디를 쓰고 놀러 가요!</li>
+        </ol>
+        <p class="e-notice" style="margin:0 0 24px">이름이나 나이는 쓰지 않아도 돼요.</p>
+        <div class="e-auth__actions" style="margin-top:0">
+          <a class="e-btn e-btn--yellow e-btn--kid e-btn--block" href="./child-login.html">아이디로 들어가기</a>
+          <a class="e-btn e-btn--line e-btn--kid e-btn--block" href="./parent-signup.html">엄마·아빠 가입 화면 보기</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="../shared/e-auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edu Bridge · 지원 제도 안내</title>
+  <link rel="stylesheet" href="../../shared/common.css">
+  <link rel="stylesheet" href="../_shared/parent-shell.css">
+  <link rel="stylesheet" href="./support.css">
+</head>
+<body class="e-body" data-e-root="../../" data-parent-tab="support">
+  <main class="e-wrap sup-main">
+    <section class="sup-check" aria-labelledby="sup-check-title">
+      <h1 id="sup-check-title" class="e-sec-title">30초 체크</h1>
+      <p class="sup-lead">지역·학년·관심 분야만 고르면 돼요. 소득이나 가족 상황 같은 민감한 내용은 묻지 않아요.</p>
+      <form class="sup-form" id="sup-form" novalidate>
+        <div class="e-field">
+          <label class="e-label" for="sup-region">지역</label>
+          <select class="e-input" id="sup-region"></select>
+        </div>
+        <div class="e-field">
+          <label class="e-label" for="sup-grade">학년</label>
+          <select class="e-input" id="sup-grade"></select>
+        </div>
+        <fieldset class="sup-field-set">
+          <legend class="e-label">관심 분야 <span class="e-muted">(여러 개 선택 가능)</span></legend>
+          <div class="e-chips" id="sup-fields" role="group" aria-label="관심 분야"></div>
+        </fieldset>
+        <button class="e-btn e-btn--primary" type="submit">결과 보기</button>
+      </form>
+      <p class="sup-result" id="sup-result" role="status" aria-live="polite">결과 n건</p>
+    </section>
+
+    <section class="sup-list-wrap" aria-labelledby="sup-list-title">
+      <h2 id="sup-list-title" class="e-sec-title">지원 제도 목록</h2>
+      <div class="e-chips" id="sup-list-chips" role="group" aria-label="분야 필터"></div>
+      <p class="sup-collected e-muted" id="sup-collected"></p>
+      <ul class="sup-list" id="sup-list"></ul>
+    </section>
+
+    <section class="sup-saved" id="saved" aria-labelledby="sup-saved-title">
+      <h2 id="sup-saved-title" class="e-sec-title">저장함</h2>
+      <ul class="sup-saved-list" id="sup-saved-list"></ul>
+    </section>
+  </main>
+
+  <script src="../../shared/config.js"></script>
+  <script src="../../shared/event-bus.js"></script>
+  <script src="../../shared/session.js"></script>
+  <script src="../_shared/contract.js"></script>
+  <script src="../_shared/parent-nav.js"></script>
+  <script src="./support.js"></script>
+</body>
+</html>

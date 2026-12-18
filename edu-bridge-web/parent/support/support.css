@@ -1,0 +1,52 @@
+/* 보호자 지원 제도 전용 스타일 (접두어: .sup-*). 공통 토큰·부품은 shared/common.css 의 --e-* / .e-* 를 재사용한다. */
+.sup-main { padding-top: var(--e-s8); }
+
+.sup-check {
+  margin: 0 0 var(--e-s12);
+  padding: var(--e-s8);
+  border-radius: var(--e-r-card);
+  background: var(--e-butter);
+}
+.sup-check .e-sec-title { border-bottom-color: var(--e-ink); }
+.sup-lead { margin: 0 0 var(--e-s6); color: var(--e-text2); }
+.sup-form { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e-s4) var(--e-s6); align-items: end; }
+.sup-form .e-field { margin: 0; }
+.sup-field-set { grid-column: 1 / -1; min-width: 0; margin: 0; padding: 0; border: 0; }
+.sup-form > .e-btn { grid-column: 1 / -1; justify-self: start; }
+.sup-result { margin: var(--e-s4) 0 0; font-size: 1.125rem; font-weight: 700; color: var(--e-ink); }
+
+.sup-collected { margin: var(--e-s4) 0; font-size: 0.875rem; }
+.sup-list,
+.sup-saved-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--e-s4); margin: 0; padding: 0; list-style: none; }
+.sup-list { margin-top: var(--e-s4); }
+.sup-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--e-s2);
+  padding: var(--e-s6);
+  border: 1px solid var(--e-border);
+  border-radius: var(--e-r-card);
+  background: #fff;
+}
+.sup-card__head { display: flex; align-items: center; gap: var(--e-s2); }
+.sup-card__name { margin: 0; font-size: 1.125rem; font-weight: 700; }
+.sup-card__row { margin: 0; font-size: 0.9375rem; color: var(--e-text2); }
+.sup-card__row strong { color: var(--e-text); font-weight: 700; }
+.sup-card__src a { color: var(--e-accent); text-decoration: underline; }
+.sup-card__actions { display: flex; flex-wrap: wrap; gap: var(--e-s2); margin-top: var(--e-s2); }
+.sup-card__actions .e-btn { flex: 1; min-width: 120px; padding: 0 var(--e-s3); }
+.sup-card__note { min-height: 1.7em; margin: 0; font-size: 0.875rem; color: var(--e-accent-strong); font-weight: 500; }
+.sup-empty { grid-column: 1 / -1; padding: var(--e-s6) var(--e-s4); border: 1px dashed var(--e-border-strong); border-radius: var(--e-r-btn); color: var(--e-muted); text-align: center; }
+.sup-saved { margin: var(--e-s12) 0 0; scroll-margin-top: 96px; }
+.sup-saved-item { display: flex; align-items: center; justify-content: space-between; gap: var(--e-s3); padding: var(--e-s3) var(--e-s4); border: 1px solid var(--e-border); border-radius: var(--e-r-btn); background: #fff; }
+.sup-saved-item .e-btn { height: 40px; padding: 0 var(--e-s3); font-size: 0.875rem; }
+
+@media (max-width: 767px) {
+  .sup-main { padding-top: var(--e-s6); }
+  .sup-check { padding: var(--e-s6) var(--e-s4); margin-bottom: var(--e-s8); }
+  .sup-form { grid-template-columns: 1fr; }
+  .sup-form > .e-btn { justify-self: stretch; }
+  .sup-list,
+  .sup-saved-list { grid-template-columns: 1fr; }
+  .sup-card { padding: var(--e-s4); }
+}

@@ -1,0 +1,51 @@
+/* 보호자 FAQ 전용 스타일 (접두어: .faq-*). 공통 토큰·부품은 shared/common.css 의 --e-* / .e-* 를 재사용한다. */
+.faq-main { padding-top: var(--e-s8); }
+.faq-layout { display: grid; grid-template-columns: 1fr 360px; gap: var(--e-s8); align-items: start; }
+.faq-body { display: flex; flex-direction: column; gap: var(--e-s6); min-width: 0; }
+
+/* 아코디언 */
+.faq-acc { display: flex; flex-direction: column; gap: var(--e-s2); }
+.faq-q { margin: 0; }
+.faq-q__btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e-s4);
+  width: 100%;
+  min-height: 56px;
+  padding: var(--e-s3) var(--e-s4);
+  border: 1px solid var(--e-border);
+  border-radius: var(--e-r-btn);
+  background: #fff;
+  color: var(--e-text);
+  font: inherit;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+}
+.faq-q__btn:hover { background: var(--e-accent-subtle); }
+.faq-q__btn[aria-expanded="true"] { border-color: var(--e-ink); background: var(--e-yellow-subtle); border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.faq-q__mark { flex: none; font-size: 1.25rem; line-height: 1; }
+.faq-a {
+  margin: 0;
+  padding: var(--e-s4);
+  border: 1px solid var(--e-ink);
+  border-top: 0;
+  border-radius: 0 0 var(--e-r-btn) var(--e-r-btn);
+  background: #fff;
+  color: var(--e-text2);
+}
+.faq-a[hidden] { display: none; }
+.faq-empty { padding: var(--e-s6) var(--e-s4); border: 1px dashed var(--e-border-strong); border-radius: var(--e-r-btn); color: var(--e-muted); text-align: center; }
+
+/* 안심 카드: 공통 홈카드(.e-home-card) 위에 약간만 덧입힌다. */
+.faq-safe { min-height: 0; padding-bottom: var(--e-s8); position: sticky; top: 112px; }
+.faq-safe__list { margin: var(--e-s3) 0 0; padding-left: var(--e-s6); color: var(--e-text2); }
+.faq-safe__list li { margin: 0 0 var(--e-s2); }
+
+@media (max-width: 767px) {
+  .faq-main { padding-top: var(--e-s6); }
+  .faq-layout { grid-template-columns: 1fr; gap: var(--e-s6); }
+  .faq-safe { position: static; padding: var(--e-s6) var(--e-s4); }
+  .faq-body .e-chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: var(--e-s1); }
+}
