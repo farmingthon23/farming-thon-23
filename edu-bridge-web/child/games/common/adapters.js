@@ -38,14 +38,25 @@
   // 로그인 정보 입력은 다른 담당(auth/, shared/session.js)이다. 여기서는 아이 코드와 학년만 읽는다.
   function getChild(){
     try{
-      // TODO(이진우와 확인): shared/session.js 가 내보내는 객체 이름과 필드 이름
       const s = window.EduSession || window.session;
       if(s){
-        const info = typeof s.get === 'function' ? s.get() : (typeof s.current === 'function' ? s.current() : s);
-        if(info && (info.child_id || info.childId)) return {child_id: info.child_id || info.childId, grade: info.grade != null ? +info.grade : null};
+        // 1순위: shared/session.js 의 getChild() = 지금 입장한 아이 {id, isDemo}.
+        //        학년은 보호자 세션 get().children 에서 같은 아이의 grade 를 찾는다. (get() 자체는 child_id 가 아니라 activeChildId·childGrade 를 돌려준다)
+        if(typeof s.getChild === 'function'){
+          const c = s.getChild();
+          if(c && c.id){
+            const info = typeof s.get === 'function' ? s.get() : null;
+            const kid = info && Array.isArray(info.children) ? info.children.filter(function(x){ return x && x.id === c.id; })[0] : null;
+            const g = kid && kid.grade != null ? +kid.grade : (c.isDemo ? 3 : null);   // 데모 아이는 session.js 기본 학년(3)
+            return {child_id: c.id, grade: g};
+          }
+        }
+        // 2순위: 예전 모양(child_id / childId 필드)도 받아 준다.
+        const info2 = typeof s.get === 'function' ? s.get() : (typeof s.current === 'function' ? s.current() : s);
+        if(info2 && (info2.child_id || info2.childId)) return {child_id: info2.child_id || info2.childId, grade: info2.grade != null ? +info2.grade : null};
       }
     }catch(e){}
-    return {child_id: 'demo-child', grade: null};   // 로그인 없이 열면 데모 세션
+    return {child_id: 'demo-child', grade: null};   // EduSession 이 없는 화면(단독으로 연 경우)은 데모 세션
   }
 
   // ---- 3) 진행 상태(단계·실행 횟수) -----------------------------------
