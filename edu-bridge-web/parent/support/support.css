@@ -36,6 +36,9 @@
 .sup-card__actions { display: flex; flex-wrap: wrap; gap: var(--e-s2); margin-top: var(--e-s2); }
 .sup-card__actions .e-btn { flex: 1; min-width: 120px; padding: 0 var(--e-s3); gap: var(--e-s1); }
 .sup-icon { flex: none; vertical-align: middle; }
+.sup-card__level { padding: 0 var(--e-s2); border-radius: var(--e-s1); background: var(--e-yellow-subtle); color: var(--e-ink); font-size: 0.8125rem; font-weight: 700; }
+.sup-card__long { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; white-space: pre-line; overflow-wrap: anywhere; }
+.sup-card__check { color: var(--e-accent-strong); font-weight: 700; }
 .sup-card__note { min-height: 1.7em; margin: 0; font-size: 0.875rem; color: var(--e-accent-strong); font-weight: 500; }
 .sup-empty { grid-column: 1 / -1; padding: var(--e-s6) var(--e-s4); border: 1px dashed var(--e-border-strong); border-radius: var(--e-r-btn); color: var(--e-muted); text-align: center; }
 .sup-saved { margin: var(--e-s12) 0 0; scroll-margin-top: 96px; }

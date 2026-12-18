@@ -120,6 +120,12 @@ python scripts/build-institutions.py
 - 지도 화면은 `../../data/institutions.json`을 읽고, 읽지 못하면 `parent/map/mock.json`의 `[예시]`로 대체합니다.
 - 원문의 "확인 필요"는 그대로 보여 줍니다. 화면 표시용 문구 순화(`MapLabels.soften`)는 화면에서만 적용되고 JSON 원문은 바꾸지 않습니다.
 
+## 지원 제도 실데이터 (`parent/support/`)
+
+1. `edu-bridge-web/.env`에 `DATA_GO_KR_KEY=`(공공데이터포털 **Decoding** 키)를 넣습니다. `.env`는 커밋되지 않고, 키는 출력하지 않습니다. (`.env.example` 참고)
+2. `python scripts/build-supports.py --probe`로 응답 필드명과 건수를 먼저 확인합니다. (중앙부처는 하루 100회 한도라 상세조회를 `data/raw/supports-cache.json`에 캐시합니다.)
+3. `python scripts/build-supports.py`로 `data/supports.json`을 만들어 커밋합니다. 읽지 못하면 화면은 `parent/support/mock.json`의 `[예시]`로 대체합니다.
+
 ## 규칙
 
 - 모든 링크·경로는 `./` 또는 `../` 상대 경로만 사용합니다. (`/`로 시작하는 절대 경로 금지)
