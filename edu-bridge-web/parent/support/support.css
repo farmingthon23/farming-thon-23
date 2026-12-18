@@ -34,7 +34,8 @@
 .sup-card__row strong { color: var(--e-text); font-weight: 700; }
 .sup-card__src a { color: var(--e-accent); text-decoration: underline; }
 .sup-card__actions { display: flex; flex-wrap: wrap; gap: var(--e-s2); margin-top: var(--e-s2); }
-.sup-card__actions .e-btn { flex: 1; min-width: 120px; padding: 0 var(--e-s3); }
+.sup-card__actions .e-btn { flex: 1; min-width: 120px; padding: 0 var(--e-s3); gap: var(--e-s1); }
+.sup-icon { flex: none; vertical-align: middle; }
 .sup-card__note { min-height: 1.7em; margin: 0; font-size: 0.875rem; color: var(--e-accent-strong); font-weight: 500; }
 .sup-empty { grid-column: 1 / -1; padding: var(--e-s6) var(--e-s4); border: 1px dashed var(--e-border-strong); border-radius: var(--e-r-btn); color: var(--e-muted); text-align: center; }
 .sup-saved { margin: var(--e-s12) 0 0; scroll-margin-top: 96px; }

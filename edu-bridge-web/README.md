@@ -20,7 +20,7 @@ edu-bridge-web/
 ├─ parent/             # 보호자용 (feed / care 물리적 분리)
 │  ├─ _shared/         # 공통 상단(기관띠+헤더)·footer·모바일 탭바, 데이터 규격 주석
 │  ├─ feed/            # ★ 서비스 메인 페이지 — 숏폼 배너·연동 자녀·홈카드 (.feed-* 접두어)
-│  ├─ map/             # 우리 동네 교육기관 — 목록 + 번호핀 지도 (.map-* 접두어)
+│  ├─ map/             # 우리 동네 교육기관 — 카카오맵 + 목록·필터·내 주변·구별 보기 (.map-* 접두어)
 │  ├─ support/         # 30초 체크 + 지원 제도 목록 + 저장함 (.sup-* 접두어)
 │  ├─ faq/             # 자주 묻는 질문 아코디언 (.faq-* 접두어)
 │  └─ care/            # 코칭·리포트·기관 연계 (.care-* 접두어)
@@ -75,6 +75,46 @@ python -m http.server 5500
 # http://localhost:5500/
 ```
 
+**지도 화면(`parent/map/`)은 3000번 포트로 여세요.** 카카오 JavaScript SDK 도메인에 `http://127.0.0.1:3000`, `http://localhost:3000`을 등록해 두었기 때문입니다. 아래 둘 중 하나로 **저장소 루트**(`edu-bridge-web/`의 한 단계 위)를 서빙합니다.
+
+- 저장소 루트에서 `python -m http.server 3000`
+- 또는 VS Code Live Server 포트를 3000으로 설정해 열기
+
+그러면 지도 화면 주소는 `http://127.0.0.1:3000/edu-bridge-web/parent/map/index.html` 입니다. 지도 핀이 안 뜨면 주소 끝에 `?debug=1`을 붙여 진단 패널로 원인을 확인하세요. (키 값과 좌표는 표시하지 않습니다.)
+
+## 우리 동네 교육기관 지도 (`parent/map/`)
+
+### 1) 카카오맵 설정 (로컬 전용, JavaScript 키만 사용)
+
+REST 키는 쓰지 않습니다. 좌표·주소 검색은 브라우저에서 카카오맵 JavaScript SDK(`libraries=services,clusterer`)로 **페이지가 열릴 때 실시간으로만** 하고, 결과는 메모리에만 두며 localStorage·sessionStorage·파일에 저장하지 않습니다.
+
+1. [카카오 개발자 콘솔](https://developers.kakao.com)에서 앱을 만들고 **카카오맵 사용 설정을 ON**으로 바꿉니다.
+2. **JavaScript SDK 도메인**에 아래 주소를 등록합니다. (플랫폼 > Web)
+   - `http://127.0.0.1:3000`
+   - `http://localhost:3000`
+3. `parent/map/kakao-config.example.js`를 같은 폴더에 `kakao-config.js`로 복사하고 `JS_KEY`에 **JavaScript 키**를 넣습니다. `kakao-config.js`는 `.gitignore` 대상이라 커밋되지 않습니다.
+4. 키 파일이 없거나 SDK 로딩에 실패하면 지도 없이 **목록 전용 모드**로 동작합니다. (목록·필터·상세 안내는 그대로 사용 가능)
+
+Live Server를 저장소 루트에서 3000번 포트로 열었다면 주소는 `http://127.0.0.1:3000/edu-bridge-web/parent/map/index.html` 입니다. 내 위치(geolocation)는 `localhost`/`127.0.0.1`에서는 동작하지만, **배포할 때는 HTTPS가 필요**합니다. 키 파일은 커밋하지 않으므로 GitHub Pages 배포본에서는 지도가 뜨지 않고 목록 전용 모드가 됩니다. (배포 방식은 추후 결정)
+
+### 2) 기관 데이터 만들기 (한 번만 실행)
+
+엑셀 `기관모음클로드조사_사진반영.xlsx`(와 선택 CSV)를 `data/raw/`에 두고 실행합니다. `data/raw/`는 공개 배포에서 제외되고, 생성된 `data/*.json`만 커밋합니다.
+
+```bash
+cd edu-bridge-web
+python -m venv .venv
+.venv\Scripts\activate            # macOS/Linux: source .venv/bin/activate
+pip install -r scripts/requirements.txt
+python scripts/build-institutions.py
+```
+
+- 결과: `data/institutions.json`, `data/districts.json`, `data/filter-options.json`. 좌표는 비어 있고(`lat`/`lng` null), 공공데이터 CSV에 위도·경도가 있을 때만 채웁니다.
+- 각 장소에는 지도가 실시간 검색에 쓰는 `geocodeQuery`(주소)와 `keywordQuery`(괄호 안 장소명)가 들어 있습니다. 같은 주소(`locationKey`)는 마커 하나로 합쳐 상세카드에 여러 서비스를 함께 보여 줍니다.
+- `scope`: `point`(지도 마커) · `citywide`("서울 어디서나 이용" 카드) · `district`(구 정보 패널에만 표시, 마커 없음).
+- 지도 화면은 `../../data/institutions.json`을 읽고, 읽지 못하면 `parent/map/mock.json`의 `[예시]`로 대체합니다.
+- 원문의 "확인 필요"는 그대로 보여 줍니다. 화면 표시용 문구 순화(`MapLabels.soften`)는 화면에서만 적용되고 JSON 원문은 바꾸지 않습니다.
+
 ## 규칙
 
 - 모든 링크·경로는 `./` 또는 `../` 상대 경로만 사용합니다. (`/`로 시작하는 절대 경로 금지)
@@ -101,7 +141,8 @@ python -m http.server 5500
 ## 알려진 제한
 
 - PWA 아이콘은 파일 수 최소화를 위해 아직 포함하지 않았습니다. 추후 `manifest.json`에 추가하세요.
-- 지도(`parent/map`)는 지도 모양 CSS 배경과 % 좌표 핀입니다. 실제 지도 서비스와 길찾기는 연결 전입니다.
+- 지도(`parent/map`)는 카카오 JavaScript 키 파일(`kakao-config.js`)이 있을 때만 표시됩니다. 없으면 목록 전용 모드입니다. 길찾기는 카카오맵 링크로 새 창을 엽니다.
+- 좌표는 저장하지 않고 열 때마다 실시간으로 찾으므로, 목록이 먼저 나오고 위치는 잠시 뒤 채워집니다. 못 찾은 장소는 "지도 위치 확인 중"으로 목록에만 표시됩니다.
 - 푸터의 개인정보처리방침·아동 개인정보 보호 정책·이용약관·데이터 출처 링크는 문서가 없어 `#` 자리 링크입니다.
 - 아이 놀이 화면의 게임 영역은 `[추후 구현]` 자리이고, 진행 n/5는 화면 안에서만 세며 저장하지 않습니다.
 - 현재 가입·로그인은 mock(브라우저 저장)이며 실제 인증이 아닙니다. 아동 아이디는 보안 수단이 아닙니다.

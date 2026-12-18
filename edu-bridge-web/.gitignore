@@ -7,6 +7,7 @@ Thumbs.db
 # Env / Secrets (절대 커밋 금지)
 .env
 .env.*
+!.env.example
 *.pem
 *.key
 
@@ -15,3 +16,16 @@ node_modules/
 
 # Logs
 *.log
+
+# 카카오맵 JavaScript 키 파일 (로컬 전용, 커밋 금지) — 예시는 kakao-config.example.js
+parent/map/kakao-config.js
+
+# 변환 스크립트 원본·점검 파일 (공개 배포 제외). 생성된 data/*.json 만 커밋한다.
+data/raw/*
+!data/raw/.gitkeep
+
+# Python (scripts/build-institutions.py)
+.venv/
+__pycache__/
+*.pyc
+

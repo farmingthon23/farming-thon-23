@@ -11,46 +11,122 @@
 <body class="e-body" data-e-root="../../" data-parent-tab="map">
   <main class="e-wrap map-main">
     <h1 class="e-sec-title">우리 동네 교육기관</h1>
+    <p class="map-lead">내 주변이나 우리 구의 교육·돌봄 기관과 상담 창구를 찾아보세요. 정보는 변경될 수 있으니 이용 전 기관에 확인해 주세요.</p>
 
     <div class="map-layout">
       <section class="map-side" aria-label="기관 검색과 목록">
-        <form class="map-search" id="map-search-form" role="search">
-          <label class="e-sr-only" for="map-q">기관 이름 검색</label>
-          <input class="e-input" id="map-q" type="search" placeholder="기관 이름 검색" autocomplete="off">
-          <button class="e-btn e-btn--primary" type="submit">검색</button>
-        </form>
-        <div class="e-chips" id="map-chips" role="group" aria-label="기관 종류"></div>
-        <p class="map-count" id="map-count" role="status" aria-live="polite"></p>
-        <ol class="map-list" id="map-list"></ol>
-      </section>
+        <div class="map-side__top">
+          <form class="map-search" id="map-search-form" role="search">
+            <label class="e-sr-only" for="map-q">기관 이름 검색</label>
+            <input class="e-input" id="map-q" type="search" placeholder="기관 이름 검색" autocomplete="off">
+            <button class="e-btn e-btn--primary" type="submit" aria-label="기관 이름으로 검색">검색</button>
+          </form>
 
-      <section class="map-view" aria-label="지도">
-        <div class="map-canvas" id="map-canvas">
-          <p class="map-canvas__badge">[지도 자리 · 추후 지도 서비스 연결]</p>
-          <div class="map-pins" id="map-pins"></div>
+          <div class="map-where">
+            <button class="e-btn e-btn--yellow" id="map-near-btn" type="button" aria-label="내 주변 기관 보기. 누르면 위치 사용 안내가 먼저 나와요"><svg class="map-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>내 주변 기관 보기</span></button>
+            <div class="map-where__district">
+              <label class="e-sr-only" for="map-district">구 선택</label>
+              <select class="e-input" id="map-district" aria-label="서울 자치구 선택">
+                <option value="">구 선택 (서울 전체 보기)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="map-radius" id="map-radius" hidden>
+            <div class="e-chips" id="map-radius-chips" role="group" aria-label="내 주변 반경 선택"></div>
+            <button class="e-btn e-btn--ghost map-radius__end" id="map-near-end" type="button" aria-label="내 주변 보기 끝내기">내 주변 보기 끝내기</button>
+          </div>
+
+          <p class="map-notice" id="map-notice" role="status" aria-live="polite"></p>
+
+          <div class="map-filters">
+            <div class="map-filter">
+              <span class="map-filter__label" id="f-cat-label">기관 유형</span>
+              <div class="e-chips" id="f-category" role="group" aria-labelledby="f-cat-label"></div>
+            </div>
+            <div class="map-filter">
+              <span class="map-filter__label" id="f-spec-label">특화 정도</span>
+              <div class="e-chips" id="f-spec" role="group" aria-labelledby="f-spec-label"></div>
+            </div>
+            <div class="map-filter">
+              <span class="map-filter__label" id="f-etc-label">그 밖의 조건</span>
+              <div class="e-chips" role="group" aria-labelledby="f-etc-label">
+                <button class="e-chip" id="f-free" type="button" aria-pressed="false">무료</button>
+                <button class="e-chip" id="f-assess" type="button" aria-pressed="false">상담·검사 안내</button>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <article class="map-detail" id="map-detail" hidden aria-live="polite">
-          <button class="map-detail__close e-btn e-btn--ghost" id="map-detail-close" type="button" aria-label="상세 닫기">닫기</button>
-          <span class="e-tag" id="map-detail-type"></span>
-          <h2 class="map-detail__name" id="map-detail-name"></h2>
-          <p class="map-detail__row e-muted" id="map-detail-address"></p>
-          <p class="map-detail__row e-muted" id="map-detail-hours"></p>
-          <div class="map-detail__actions">
-            <button class="e-btn e-btn--primary" id="map-route" type="button">길찾기</button>
-            <button class="e-btn e-btn--line" id="map-save" type="button" aria-pressed="false">저장하기</button>
+        <div class="map-sheet" id="map-sheet">
+          <button class="map-sheet__handle" id="map-sheet-toggle" type="button" aria-expanded="false" aria-controls="map-sheet-body">
+            <span class="map-sheet__bar" aria-hidden="true"></span>
+            <span id="map-sheet-label">목록 열기</span>
+          </button>
+          <div class="map-sheet__body" id="map-sheet-body">
+            <p class="map-count" id="map-count" role="status" aria-live="polite"></p>
+            <ol class="map-list" id="map-list" aria-label="기관 목록. 위아래 방향키로 이동할 수 있어요"></ol>
+            <p class="map-foot">정보는 변경될 수 있으니 이용 전 기관에 확인하세요.</p>
           </div>
-          <p class="map-detail__status" id="map-detail-status" role="status"></p>
-        </article>
+        </div>
+      </section>
+
+      <section class="map-view" aria-label="지도와 안내">
+        <details class="map-citywide" id="map-citywide" open>
+          <summary id="map-citywide-summary">서울 어디서나 이용</summary>
+          <div class="map-citywide__list" id="map-citywide-list"></div>
+        </details>
+
+        <section class="map-dinfo" id="map-dinfo" hidden aria-live="polite" aria-labelledby="map-dinfo-title">
+          <h2 class="map-dinfo__title" id="map-dinfo-title"></h2>
+          <dl class="map-dinfo__list" id="map-dinfo-list"></dl>
+        </section>
+
+        <div class="map-stage">
+          <p class="map-banner" id="map-banner" role="status" aria-live="polite" hidden></p>
+          <div class="map-canvas" id="map-canvas" aria-label="기관 위치 지도. 같은 내용은 목록에서도 볼 수 있어요"></div>
+          <div class="map-fallback" id="map-fallback" hidden>
+            <p class="map-fallback__title">지도 없이 목록으로 보여 드려요</p>
+            <p class="map-fallback__text" id="map-fallback-text"></p>
+          </div>
+
+          <article class="map-detail" id="map-detail" hidden aria-live="polite" aria-label="기관 상세 안내">
+            <button class="map-detail__close e-btn e-btn--ghost" id="map-detail-close" type="button" aria-label="상세 안내 닫기">닫기</button>
+            <div id="map-detail-body"></div>
+            <p class="map-detail__status" id="map-detail-status" role="status"></p>
+          </article>
+
+          <details class="map-legend" id="map-legend" open>
+            <summary>범례</summary>
+            <ul class="map-legend__list" id="map-legend-list" aria-label="핀 색 안내"></ul>
+          </details>
+        </div>
       </section>
     </div>
   </main>
+
+  <div class="map-modal" id="map-modal" hidden>
+    <div class="map-modal__box" role="dialog" aria-modal="true" aria-labelledby="map-modal-title" aria-describedby="map-modal-desc">
+      <h2 class="map-modal__title" id="map-modal-title">내 주변 기관을 찾을게요</h2>
+      <p class="map-modal__desc" id="map-modal-desc">주변 기관을 찾기 위해서만 현재 위치를 사용하며, 위치는 저장하거나 전송하지 않습니다.</p>
+      <div class="map-modal__actions">
+        <button class="e-btn e-btn--primary" id="map-modal-agree" type="button" aria-label="위치 사용에 동의하고 내 주변 보기">동의하고 보기</button>
+        <button class="e-btn e-btn--line" id="map-modal-cancel" type="button" aria-label="위치를 사용하지 않고 닫기">사용하지 않을게요</button>
+      </div>
+    </div>
+  </div>
 
   <script src="../../shared/config.js"></script>
   <script src="../../shared/event-bus.js"></script>
   <script src="../../shared/session.js"></script>
   <script src="../_shared/contract.js"></script>
   <script src="../_shared/parent-nav.js"></script>
+  <!-- 카카오맵 JavaScript 키 파일(로컬 전용, .gitignore 대상). 파일이 없거나 비어 있으면 목록 전용 모드로 동작한다. -->
+  <script src="./kakao-config.js"></script>
+  <script src="./map-labels.js"></script>
+  <script src="./map-data.js"></script>
+  <script src="./map-kakao.js"></script>
+  <script src="./map-debug.js"></script>
   <script src="./map.js"></script>
 </body>
 </html>

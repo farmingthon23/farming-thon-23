@@ -1,15 +1,28 @@
 /* 보호자 지도 전용 스타일 (접두어: .map-*). 공통 토큰·부품은 shared/common.css 의 --e-* / .e-* 를 재사용한다. */
 .map-main { padding-top: var(--e-s8); }
+.map-main [hidden], .map-modal[hidden] { display: none !important; }
+.map-lead { margin: calc(-1 * var(--e-s2)) 0 var(--e-s6); color: var(--e-text2); }
 
 .map-layout { display: grid; grid-template-columns: 420px 1fr; gap: var(--e-s6); align-items: start; }
 
-/* 좌: 검색 + 종류칩 + 목록 */
+/* 좌: 검색 + 내 주변/구 선택 + 필터 + 목록 */
 .map-side { display: flex; flex-direction: column; gap: var(--e-s3); min-width: 0; }
+.map-side__top { display: flex; flex-direction: column; gap: var(--e-s3); }
 .map-search { display: flex; gap: var(--e-s2); }
 .map-search .e-input { flex: 1; min-width: 0; }
 .map-search .e-btn { flex: none; padding: 0 var(--e-s4); }
-.map-count { margin: 0; color: var(--e-text2); font-size: 0.9375rem; }
-.map-list { display: flex; flex-direction: column; gap: var(--e-s2); max-height: 560px; margin: 0; padding: 0; overflow-y: auto; list-style: none; }
+.map-where { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e-s2); }
+.map-where .e-btn { padding: 0 var(--e-s3); font-size: 0.9375rem; }
+.map-where__district .e-input { height: 52px; padding: 0 var(--e-s3); }
+.map-radius { display: flex; flex-wrap: wrap; align-items: center; gap: var(--e-s2); }
+.map-radius__end { height: 40px; padding: 0 var(--e-s3); font-size: 0.875rem; }
+.map-notice { margin: 0; color: var(--e-accent-strong); font-size: 0.9375rem; font-weight: 500; }
+.map-notice:empty { display: none; }
+.map-filters { display: flex; flex-direction: column; gap: var(--e-s2); }
+.map-filter__label { display: block; margin-bottom: var(--e-s1); color: var(--e-text2); font-size: 0.8125rem; font-weight: 700; }
+
+.map-count { margin: 0 0 var(--e-s2); color: var(--e-text2); font-size: 0.9375rem; }
+.map-list { display: flex; flex-direction: column; gap: var(--e-s2); max-height: 480px; margin: 0; padding: 0; overflow-y: auto; list-style: none; }
 .map-item {
   display: flex;
   gap: var(--e-s3);
@@ -25,7 +38,7 @@
 }
 .map-item:hover { background: var(--e-accent-subtle); }
 .map-item[aria-current="true"] { border: 2px solid var(--e-ink); background: var(--e-yellow-subtle); }
-.map-item__no {
+.map-item__dot {
   flex: none;
   display: flex;
   align-items: center;
@@ -35,101 +48,204 @@
   border-radius: 50%;
   background: var(--e-accent);
   color: #fff;
-  font-size: 0.875rem;
+  font-size: 0.8125rem;
   font-weight: 700;
 }
-.map-item[aria-current="true"] .map-item__no { background: var(--e-yellow); color: var(--e-ink); }
-.map-item__name { display: block; font-weight: 700; }
-.map-item__meta { display: block; font-size: 0.875rem; color: var(--e-muted); }
+.map-item__text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.map-item__name { display: block; font-weight: 700; overflow-wrap: anywhere; }
+.map-item__meta { display: block; font-size: 0.875rem; color: var(--e-muted); overflow-wrap: anywhere; }
+.map-item__pending { display: block; font-size: 0.8125rem; color: var(--e-text2); }
+.map-item__dist { display: block; font-size: 0.875rem; font-weight: 700; color: var(--e-accent-strong); }
 .map-empty { padding: var(--e-s6) var(--e-s4); border: 1px dashed var(--e-border-strong); border-radius: var(--e-r-btn); color: var(--e-muted); text-align: center; }
+.map-empty-inline { margin: 0; color: var(--e-muted); }
+.map-foot { margin: var(--e-s3) 0 0; color: var(--e-muted); font-size: 0.8125rem; }
+.map-sheet__handle { display: none; }
 
-/* 우: 지도 + 번호핀 (네이버 지도형: 연한 지형, 도로, 물길) */
-.map-view { position: relative; min-width: 0; }
+/* 우: 서울 어디서나 이용 + 구 정보 + 지도 */
+.map-view { position: relative; display: flex; flex-direction: column; gap: var(--e-s3); min-width: 0; }
+.map-citywide { border: 1px solid var(--e-border); border-radius: var(--e-r-btn); background: var(--e-yellow-subtle); }
+.map-citywide > summary { padding: var(--e-s3) var(--e-s4); font-weight: 700; cursor: pointer; }
+.map-citywide__list { display: flex; flex-wrap: wrap; gap: var(--e-s2); padding: 0 var(--e-s4) var(--e-s4); }
+.map-cw {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 160px;
+  padding: var(--e-s3);
+  border: 1px solid var(--e-border-strong);
+  border-radius: var(--e-r-btn);
+  background: #fff;
+  color: var(--e-text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.map-cw:hover { background: var(--e-accent-subtle); }
+.map-cw[aria-current="true"] { border: 2px solid var(--e-ink); }
+.map-cw__name { font-weight: 700; font-size: 0.9375rem; }
+.map-cw__meta { font-size: 0.8125rem; color: var(--e-muted); }
+
+.map-dinfo { padding: var(--e-s4); border: 1px solid var(--e-border); border-radius: var(--e-r-btn); background: var(--e-accent-subtle); }
+.map-dinfo__title { margin: 0 0 var(--e-s2); font-size: 1.125rem; }
+.map-dinfo__list, .map-kv { display: grid; grid-template-columns: 8.5em 1fr; gap: var(--e-s1) var(--e-s3); margin: 0; font-size: 0.9375rem; }
+.map-dinfo__list dt, .map-kv dt { color: var(--e-text2); font-weight: 700; }
+.map-dinfo__list dd, .map-kv dd { margin: 0; overflow-wrap: anywhere; }
+.map-link { color: var(--e-accent); text-decoration: underline; }
+.map-tel { display: inline-block; margin: 0 var(--e-s2) 0 0; color: var(--e-accent); font-weight: 700; text-decoration: underline; }
+
+.map-stage { position: relative; }
 .map-canvas {
-  position: relative;
+  width: 100%;
   height: 620px;
   overflow: hidden;
   border: 1px solid var(--e-border-strong);
   border-radius: var(--e-r-card);
-  background-color: #EAF1E4;
-  background-image:
-    linear-gradient(115deg, transparent 0 46%, #FFFFFF 46% 49%, #F6D98B 49% 50%, #FFFFFF 50% 53%, transparent 53%),
-    linear-gradient(20deg, transparent 0 62%, #FFFFFF 62% 64%, transparent 64%),
-    linear-gradient(0deg, transparent 0 30%, #FFFFFF 30% 31.5%, transparent 31.5%),
-    linear-gradient(90deg, transparent 0 18%, #FFFFFF 18% 19.2%, transparent 19.2%),
-    linear-gradient(160deg, transparent 0 78%, #BFDDF0 78% 90%, transparent 90%),
-    linear-gradient(rgba(27, 33, 48, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(27, 33, 48, 0.04) 1px, transparent 1px);
-  background-size: auto, auto, auto, auto, auto, 48px 48px, 48px 48px;
+  background: #EAF1E4;
 }
-.map-canvas__badge {
+.map-fallback {
+  padding: var(--e-s6);
+  border: 1px dashed var(--e-border-strong);
+  border-radius: var(--e-r-card);
+  background: var(--e-surface);
+}
+.map-fallback__title { margin: 0 0 var(--e-s2); font-weight: 700; }
+.map-fallback__text { margin: 0; color: var(--e-text2); }
+/* 범례: 지도 왼쪽 아래, 카카오 로고(맨 아래) 위에 둔다. 접을 수 있다. */
+.map-legend {
   position: absolute;
-  top: var(--e-s3);
-  left: var(--e-s3);
-  margin: 0;
-  padding: var(--e-s1) var(--e-s3);
-  border-radius: var(--e-s2);
-  background: rgba(255, 255, 255, 0.9);
-  color: var(--e-text2);
+  left: var(--e-s2);
+  bottom: 36px;
+  z-index: 4;
+  max-width: 220px;
+  border: 1px solid var(--e-border-strong);
+  border-radius: var(--e-r-btn);
+  background: rgba(255, 255, 255, 0.96);
   font-size: 0.8125rem;
-  font-weight: 500;
 }
-.map-pins { position: absolute; inset: 0; }
-.map-pin {
+.map-legend > summary { display: flex; align-items: center; min-height: 32px; padding: 0 var(--e-s3); font-weight: 700; cursor: pointer; }
+.map-legend__list { display: flex; flex-direction: column; gap: var(--e-s1); margin: 0; padding: 0 var(--e-s3) var(--e-s2); list-style: none; }
+.map-legend__item { display: flex; align-items: center; gap: var(--e-s2); }
+.map-legend__dot { flex: none; width: 12px; height: 12px; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 0 1px var(--e-border-strong); }
+.map-legend__dot--selected { background: var(--e-yellow); border-color: var(--e-ink); box-shadow: none; }
+.map-stage.is-list .map-legend { display: none; }
+
+.map-banner { margin: 0 0 var(--e-s2); padding: var(--e-s2) var(--e-s4); border-radius: var(--e-r-btn); background: var(--e-butter); color: var(--e-ink); font-size: 0.875rem; font-weight: 500; }
+
+/* 선 아이콘 (이모지 대신): 16~18px, 선 1.75, 글자색을 따른다 */
+.map-icon { flex: none; vertical-align: middle; }
+.map-where .e-btn { gap: var(--e-s2); }
+.map-tel { display: inline-flex; align-items: center; gap: var(--e-s1); }
+.map-save { gap: var(--e-s1); }
+
+/* 진단 패널 (?debug=1 일 때만 만들어진다) */
+.map-dbg {
   position: absolute;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 36px;
-  height: 36px;
-  padding: 0;
-  border: 3px solid #fff;
-  border-radius: 50% 50% 50% 0;
-  background: var(--e-accent);
-  color: #fff;
-  font: inherit;
-  font-size: 0.875rem;
-  font-weight: 700;
-  box-shadow: 0 4px 10px rgba(27, 33, 48, 0.3);
-  transform: translate(-50%, -100%) rotate(-45deg);
-  cursor: pointer;
+  top: var(--e-s2);
+  right: var(--e-s2);
+  z-index: 8;
+  width: min(360px, calc(100% - 2 * var(--e-s2)));
+  max-height: calc(100% - 2 * var(--e-s2));
+  overflow-y: auto;
+  padding: var(--e-s3);
+  border: 1px solid var(--e-border-strong);
+  border-radius: var(--e-r-btn);
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 4px 16px rgba(27, 33, 48, 0.2);
+  font-size: 0.8125rem;
+  line-height: 1.5;
 }
-.map-pin span { transform: rotate(45deg); }
-.map-pin[aria-pressed="true"] { z-index: 2; width: 44px; height: 44px; background: var(--e-yellow); color: var(--e-ink); border-color: var(--e-ink); }
-.map-pin[hidden] { display: none; }
+.map-dbg__head { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--e-s2); }
+.map-dbg__title { font-weight: 700; }
+.map-dbg__toggle { padding: var(--e-s1) var(--e-s2); border: 1px solid var(--e-border-strong); border-radius: var(--e-s1); background: #fff; color: var(--e-text2); font: inherit; cursor: pointer; }
+.map-dbg__list { display: flex; flex-direction: column; gap: var(--e-s2); margin: 0; padding: 0; list-style: none; }
+.map-dbg__row { display: flex; gap: var(--e-s2); align-items: flex-start; }
+.map-dbg__text { display: flex; flex-direction: column; min-width: 0; overflow-wrap: anywhere; }
+.map-dbg__text span { color: var(--e-text2); }
+.map-dbg__mark { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: 50%; font-weight: 700; }
+.map-dbg__mark--ok { background: var(--e-mint); color: #0F766E; }
+.map-dbg__mark--fail { background: #FDE8E6; color: var(--e-danger); }
+.map-dbg__mark--wait { background: var(--e-strip); color: var(--e-muted); }
+.map-dbg__fails { margin-top: var(--e-s3); padding-top: var(--e-s2); border-top: 1px solid var(--e-border); }
+.map-dbg__fails ul { margin: var(--e-s1) 0 0; padding-left: var(--e-s4); }
 
 /* 선택한 기관 상세카드 */
 .map-detail {
   position: absolute;
-  left: var(--e-s4);
-  right: var(--e-s4);
+  right: var(--e-s4); /* 왼쪽 아래는 범례와 카카오 로고 자리라서 상세카드는 오른쪽 아래에 둔다 */
   bottom: var(--e-s4);
-  z-index: 3;
-  max-width: 420px;
+  z-index: 5;
+  width: min(440px, calc(100% - 2 * var(--e-s4)));
+  max-height: calc(100% - 2 * var(--e-s4));
+  overflow-y: auto;
   padding: var(--e-s6);
   border: 1px solid var(--e-border);
   border-radius: var(--e-r-card);
   background: #fff;
   box-shadow: 0 8px 24px rgba(27, 33, 48, 0.18);
 }
-.map-detail[hidden] { display: none; }
+.map-stage.is-list .map-detail { position: static; width: auto; max-height: none; margin-top: var(--e-s3); box-shadow: none; }
 .map-detail__close { position: absolute; top: var(--e-s2); right: var(--e-s2); height: 40px; padding: 0 var(--e-s3); }
-.map-detail__name { margin: var(--e-s2) 0; font-size: 1.25rem; }
-.map-detail__row { margin: 0; font-size: 0.9375rem; }
-.map-detail__actions { display: flex; gap: var(--e-s2); margin-top: var(--e-s4); }
-.map-detail__actions .e-btn { flex: 1; padding: 0 var(--e-s3); }
+.map-detail__name { margin: 0 var(--e-s12) var(--e-s2) 0; font-size: 1.25rem; }
+.map-detail__row { margin: 0 0 var(--e-s2); font-size: 0.9375rem; }
+.map-detail__row--pending { color: var(--e-text2); font-weight: 700; }
 .map-detail__status { margin: var(--e-s2) 0 0; min-height: 1.7em; color: var(--e-accent-strong); font-size: 0.875rem; font-weight: 500; }
+.map-route { display: flex; width: 100%; margin: 0 0 var(--e-s3); text-align: center; text-decoration: none; }
+.map-route--off { height: auto; padding: var(--e-s2) var(--e-s3); border-radius: var(--e-r-btn); background: var(--e-strip); color: var(--e-text2); font-size: 0.875rem; }
+
+.map-svc { margin: var(--e-s3) 0 0; padding: var(--e-s3) 0 0; border-top: 1px solid var(--e-border); }
+.map-svc:first-of-type { border-top: 0; padding-top: 0; }
+.map-svc__head { display: flex; flex-wrap: wrap; gap: var(--e-s2); align-items: center; margin-bottom: var(--e-s2); }
+.map-svc__spec { padding: 0 var(--e-s2); border-radius: var(--e-s1); background: var(--e-yellow-subtle); color: var(--e-ink); font-size: 0.8125rem; font-weight: 700; }
+.map-svc__name { margin: 0 0 var(--e-s2); font-size: 1rem; }
+.map-save { height: 44px; margin-top: var(--e-s3); padding: 0 var(--e-s4); }
+
+/* 위치 사용 안내 모달 */
+.map-modal { position: fixed; inset: 0; z-index: 300; display: flex; align-items: center; justify-content: center; padding: var(--e-s4); background: rgba(27, 33, 48, 0.55); }
+.map-modal__box { width: 100%; max-width: 440px; padding: var(--e-s8); border-radius: var(--e-r-card); background: #fff; }
+.map-modal__title { margin: 0 0 var(--e-s3); font-size: 1.25rem; }
+.map-modal__desc { margin: 0 0 var(--e-s6); color: var(--e-text2); }
+.map-modal__actions { display: grid; gap: var(--e-s2); }
 
 @media (max-width: 767px) {
   .map-main { padding-top: var(--e-s6); }
   .map-layout { grid-template-columns: 1fr; gap: var(--e-s4); }
-  /* 모바일 1열: 검색·칩 → 지도 → 목록 순서 */
-  .map-side { display: contents; }
-  .map-search { order: 1; }
-  .map-side .e-chips { order: 2; flex-wrap: nowrap; overflow-x: auto; padding-bottom: var(--e-s1); }
-  .map-view { order: 3; }
-  .map-count { order: 4; }
-  .map-list { order: 5; max-height: none; overflow: visible; }
-  .map-canvas { height: 360px; }
-  .map-detail { left: var(--e-s2); right: var(--e-s2); bottom: var(--e-s2); max-width: none; padding: var(--e-s4); }
+  .map-where { grid-template-columns: 1fr; }
+  .map-filters .e-chips { flex-wrap: nowrap; overflow-x: auto; padding-bottom: var(--e-s1); }
+  .map-dinfo__list, .map-kv { grid-template-columns: 1fr; }
+  .map-dinfo__list dt, .map-kv dt { margin-top: var(--e-s2); }
+  .map-canvas { height: 62vh; min-height: 360px; }
+
+  /* 모바일: 목록은 화면 아래에서 올라오는 바텀시트 (하단 탭바 64px 위) */
+  .map-sheet {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 64px;
+    z-index: 90;
+    border-radius: var(--e-r-card) var(--e-r-card) 0 0;
+    background: #fff;
+    box-shadow: 0 -8px 24px rgba(27, 33, 48, 0.18);
+  }
+  .map-sheet__handle {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--e-s1);
+    width: 100%;
+    height: 56px;
+    padding: var(--e-s2) 0;
+    border: 0;
+    background: transparent;
+    color: var(--e-text);
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .map-sheet__bar { width: 40px; height: 4px; border-radius: 2px; background: var(--e-border-strong); }
+  .map-sheet__body { display: none; max-height: 56vh; overflow-y: auto; padding: 0 var(--e-s4) var(--e-s4); }
+  .map-sheet.is-open .map-sheet__body { display: block; }
+  .map-list { max-height: none; overflow: visible; }
+  .map-main { padding-bottom: 72px; }
+  .map-detail:not([hidden]) ~ .map-legend { display: none; } /* 좁은 화면: 상세카드가 열려 있으면 범례는 숨긴다 */
+  .map-detail { left: var(--e-s2); right: auto; width: calc(100% - 2 * var(--e-s2)); bottom: calc(var(--e-s2) + 56px); max-height: 60%; padding: var(--e-s4); }
 }

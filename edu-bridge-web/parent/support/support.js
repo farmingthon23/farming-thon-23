@@ -24,6 +24,22 @@
 
   function savedKey(id) { return "sup:" + id; }
 
+  // 선 아이콘(16px, 선 1.75, 글자색을 따름): 문자 기호·이모지 대신 SVG 로 그린다.
+  function checkIcon() {
+    var NS = "http://www.w3.org/2000/svg";
+    var svg = document.createElementNS(NS, "svg");
+    var attrs = {
+      "class": "sup-icon", width: "16", height: "16", viewBox: "0 0 24 24", fill: "none",
+      stroke: "currentColor", "stroke-width": "1.75", "stroke-linecap": "round", "stroke-linejoin": "round",
+      "aria-hidden": "true", focusable: "false"
+    };
+    Object.keys(attrs).forEach(function (k) { svg.setAttribute(k, attrs[k]); });
+    var path = document.createElementNS(NS, "path");
+    path.setAttribute("d", "M5 12.5l4.5 4.5L19 7.5");
+    svg.appendChild(path);
+    return svg;
+  }
+
   function el(tag, className, text) {
     var node = document.createElement(tag);
     if (className) node.className = className;
@@ -126,7 +142,9 @@
     save.type = "button";
     function paintSave() {
       var saved = EduSession.isSaved(savedKey(item.id));
-      save.textContent = saved ? "저장됨 ✓" : "저장하기";
+      save.textContent = "";
+      if (saved) save.appendChild(checkIcon());
+      save.appendChild(el("span", "", saved ? "저장됨" : "저장하기"));
       save.setAttribute("aria-pressed", saved ? "true" : "false");
     }
     paintSave();
