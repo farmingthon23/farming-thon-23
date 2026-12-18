@@ -2,6 +2,7 @@
  * 보호자 메인(피드) 스크립트: mock.json 으로 숏폼 배너(3개 순환) / 전체 피드 / 연동 자녀 / 이번 주 놀이 참여를 그린다.
  * - 세션은 EduSession.get() 만 사용한다. 연동 세션이 없으면 데모 세션(demo-child)으로 동작한다. (리다이렉트 없음)
  * - care 쪽 파일을 읽거나 import 하지 않는다. (홈카드의 ../care/ 링크만 있음)
+ * - 숏폼 카드 큐는 queue.js(EduFeedQueue), 세로 스와이프 뷰어·BGM 은 reels.js(EduReels) 가 맡는다.
  */
 (function () {
   "use strict";
@@ -118,9 +119,56 @@
     });
   }
 
-  document.getElementById("feed-play").addEventListener("click", function () {
-    statusEl.textContent = "[영상 재생 자리 · 추후 연결]";
-  });
+  // ── 숏폼 카드 큐 + 세로 스와이프 뷰어 ───────────────────────
+  var thumbBtn = document.getElementById("feed-thumb");
+  var thumbImg = document.getElementById("feed-thumb-img");
+  var playBtn = document.getElementById("feed-play");
+  var viewerReady = false;
+
+  // 추후 추천 알고리즘(2×2 매트릭스 Q1~Q4) 결과는 이 값만 바꿔 넘기면 된다. (자세한 옵션은 queue.js 머리말)
+  //   예) { mode: "ratio", guideRatio: 0.25 }  /  { guideRatio: 0.3, minGuideGap: 3, weights: { "card-13": 2 } }
+  // 초기 기본값은 mock.json 의 shortform.queueOptions (baseline, guideRatio: null → 카테고리 구분 없이 동일 확률 셔플).
+  var DEFAULT_QUEUE_OPTIONS = { mode: "baseline", guideRatio: null };
+
+  function setupViewer(queue) {
+    EduReels.init(queue);
+    viewerReady = queue.length > 0;
+    if (viewerReady) {
+      // 배너 미리보기: 9:16 어두운 프레임 안에 첫 번째 정사각 카드를 가운데에 놓는다.
+      thumbImg.src = queue[0].image;
+      thumbImg.alt = queue[0].alt || "";
+      thumbImg.hidden = false;
+    }
+    playBtn.disabled = !viewerReady;
+    thumbBtn.disabled = !viewerReady;
+  }
+
+  // USE_MOCK=true : mock.json 의 카드·BGM 목록으로 프런트에서 큐를 만든다.
+  function prepareMockQueue(data) {
+    var sf = data.shortform || {};
+    var options = {};
+    Object.keys(DEFAULT_QUEUE_OPTIONS).forEach(function (key) { options[key] = DEFAULT_QUEUE_OPTIONS[key]; });
+    Object.keys(sf.queueOptions || {}).forEach(function (key) { options[key] = sf.queueOptions[key]; });
+    options.bgm = sf.bgm || [];
+    return EduFeedQueue.buildShortformQueue(sf.cards || [], options);
+  }
+
+  // USE_MOCK=false : 백엔드(FastAPI)가 이미 정렬해 준 카드 배열을 그대로 받는다.
+  // TODO: EDU_CONFIG.API_BASE_URL 의 숏폼 카드 API 를 호출해 serverCards 를 받은 뒤 아래처럼 연결한다.
+  //   - 서버 배열의 순서를 그대로 쓰고, buildShortformQueue 로 다시 섞지 않는다.
+  //   - BGM 은 서버가 주지 않으면 EduFeedQueue.assignBgm(serverCards, bgmList) 로 붙인다.
+  //   - 예: fetch(EDU_CONFIG.API_BASE_URL + "/...").then(function (res) { return res.json(); })
+  //         .then(function (serverCards) { setupViewer(EduFeedQueue.assignBgm(serverCards, BGM_LIST)); });
+  //   (카드 항목 형식: { id, category, image, alt, bgm? })  이미지·BGM 경로는 ./ 상대 경로로 맞춘다.
+
+  function openViewer() {
+    // 클릭 핸들러 안에서 동기로 호출해야 BGM 자동 재생이 허용된다.
+    if (viewerReady) EduReels.open();
+  }
+  playBtn.addEventListener("click", openViewer);
+  thumbBtn.addEventListener("click", openViewer);
+  playBtn.disabled = true;
+  thumbBtn.disabled = true;
 
   allToggle.addEventListener("click", function () {
     var open = allSection.hidden;
@@ -136,10 +184,11 @@
     renderBanner();
     renderList(items);
     renderChildren(data.weeklyPlay);
+    setupViewer(prepareMockQueue(data));
   }
 
   if (!EDU_CONFIG.USE_MOCK) {
-    // TODO: EDU_CONFIG.API_BASE_URL 로 실제 API 연동
+    // TODO: EDU_CONFIG.API_BASE_URL 로 실제 API 연동 (숏폼 카드 배열은 위 "USE_MOCK=false" TODO 참고)
     titleEl.textContent = "API 모드는 아직 연결되지 않았습니다.";
     renderChildren(null);
     return;
