@@ -103,6 +103,7 @@
     location.href = ROOT + "index.html";
   });
   user.appendChild(logout);
+  if (session && session.isGuest) { user.replaceChildren(link(ROOT + "auth/parent-login.html", "보호자 로그인", "e-hdr__logout")); }
   hdrIn.appendChild(user);
   header.appendChild(hdrIn);
   top.appendChild(header);
@@ -127,7 +128,7 @@
   document.body.appendChild(footer);
 
   // ── 모바일(<768): 하단 탭바 피드/지도/지원/리포트 ─────────────
-  var isTabPage = TABS.some(function (tab) { return tab.id === CURRENT; });
+  var isTabPage = !(session && session.isGuest) && TABS.some(function (tab) { return tab.id === CURRENT; });
   if (isTabPage) {
     document.body.classList.add("e-has-tabbar");
     var tabbar = el("nav", "e-tabbar");

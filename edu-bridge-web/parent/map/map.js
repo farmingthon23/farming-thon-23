@@ -265,6 +265,7 @@
     }
     paint();
     btn.addEventListener("click", function () {
+      if (EduSession.get().isGuest) { location.href="../../auth/parent-login.html"; return; }
       var now = EduSession.toggleSaved(savedKey(it.id));
       paint();
       refreshHeaderCount();

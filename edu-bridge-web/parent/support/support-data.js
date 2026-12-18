@@ -163,6 +163,7 @@
     btn.addEventListener("click", function (event) {
       event.preventDefault();
       event.stopPropagation(); // 카드 전체가 링크라서 저장 버튼 클릭이 상세로 넘어가지 않게 한다
+      if (global.EduSession.get().isGuest) { location.href="../../auth/parent-login.html"; return; }
       var now = global.EduSession.toggleSaved(savedKey(item.id));
       paint();
       refreshHeaderCount();

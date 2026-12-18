@@ -104,6 +104,7 @@ def create(remote=False, final=False):
 
     @app.get('/child/play/index.html')
     def child_play(req:Request):
+        if final and req.query_params.get('demo')=='1': return FileResponse(WEB/'child/play/index.html')
         sid=req.cookies.get('bridge09')
         db.verify(sid)
         if roles.get(sid)!='child' or (final and not db.read(db.verify(sid))['consent']): fail()
@@ -264,10 +265,12 @@ def create(remote=False, final=False):
         def latest_pages(path:str,req:Request):
             parts=path.split('/')
             if any(x in ('.','..') or x.startswith('.') for x in parts): fail(404)
-            if path in ('manifest.json','sw.js'):
+            if path in ('manifest.json','sw.js','about.html'):
                 return FileResponse(WEB/path)
             if not parts or parts[0] not in ('auth','child','parent','shared','data'): fail(404)
-            if parts[0] in ('child','parent') and (path.endswith('.html') or path.endswith('/') or (WEB/path).is_dir()):
+            public_pages={'parent/map/index.html','parent/support/index.html','parent/support/detail.html','parent/faq/index.html'}
+            demo_game=(req.query_params.get('demo')=='1' and len(parts)==4 and parts[:2]==['child','games'] and parts[2] in {f'g{i:02}' for i in range(1,11)} and parts[3]=='index.html')
+            if not demo_game and path not in public_pages and parts[0] in ('child','parent') and (path.endswith('.html') or path.endswith('/') or (WEB/path).is_dir()):
                 sid=req.cookies.get('bridge09')
                 db.verify(sid)
                 if roles.get(sid)!=parts[0] or (parts[0]=='child' and not db.read(db.verify(sid))['consent']): fail()
