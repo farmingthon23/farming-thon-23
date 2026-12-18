@@ -1,0 +1,180 @@
+{
+  "schema_version": "0.2.0",
+  "session_id": "cd1fe4f5-62f4-4efc-afd9-919795156401",
+  "child_id": "anon-test-002",
+  "grade": null,
+  "game_id": "seq_tap",
+  "domain": "working_memory",
+  "level": 4,
+  "form_id": "B",
+  "session_no_overall": 1,
+  "session_no_game": 1,
+  "started_at": "2026-12-18T15:48:52.161Z",
+  "duration_ms": 1381,
+  "status": "abandoned",
+  "device": {
+    "os": "Linux"
+  },
+  "app_version": "0.1.0",
+  "motor_baseline_ms": 520,
+  "level_result": {
+    "passed": false,
+    "finished": false,
+    "hint_used": false,
+    "first_try_acc": 0.2,
+    "expected_trials": 10,
+    "played_trials": 2,
+    "pass_rule": "끝까지 + 힌트 0회 + 첫 시도 정답률 ≥ 0.8",
+    "level": 4,
+    "next_level": 4,
+    "max_level_cleared": false
+  },
+  "summary": {
+    "n_trials": 2,
+    "accuracy_rate": 1,
+    "rt_median_ms": null,
+    "hint_rate": 0,
+    "max_load": 3,
+    "top_error_type": null
+  },
+  "trials": [
+    {
+      "trial_no": 1,
+      "item_id": "sq_B_P1",
+      "is_practice": true,
+      "level": 4,
+      "load": 2,
+      "load_unit": "cells",
+      "presented_at_ms": 40,
+      "input_enabled_at_ms": 256,
+      "rt_ms": 8,
+      "is_correct_first": true,
+      "result": "correct_first",
+      "wrong_count": 0,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [],
+      "extra": {
+        "target_seq": [
+          7,
+          2
+        ],
+        "direction": "forward",
+        "input_seq": [
+          7,
+          2
+        ],
+        "inter_tap_ms": [
+          6
+        ]
+      }
+    },
+    {
+      "trial_no": 2,
+      "item_id": "sq_B_P2",
+      "is_practice": true,
+      "level": 4,
+      "load": 2,
+      "load_unit": "cells",
+      "presented_at_ms": 326,
+      "input_enabled_at_ms": 542,
+      "rt_ms": 22,
+      "is_correct_first": true,
+      "result": "correct_first",
+      "wrong_count": 0,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [],
+      "extra": {
+        "target_seq": [
+          8,
+          5
+        ],
+        "direction": "forward",
+        "input_seq": [
+          8,
+          5
+        ],
+        "inter_tap_ms": [
+          6
+        ]
+      }
+    },
+    {
+      "trial_no": 3,
+      "item_id": "sq_B_L04_01",
+      "is_practice": false,
+      "level": 4,
+      "load": 3,
+      "load_unit": "cells",
+      "presented_at_ms": 660,
+      "input_enabled_at_ms": 940,
+      "rt_ms": 4,
+      "is_correct_first": true,
+      "result": "correct_first",
+      "wrong_count": 0,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [],
+      "extra": {
+        "target_seq": [
+          7,
+          5,
+          8
+        ],
+        "direction": "forward",
+        "input_seq": [
+          7,
+          5,
+          8
+        ],
+        "inter_tap_ms": [
+          6,
+          10
+        ]
+      }
+    },
+    {
+      "trial_no": 4,
+      "item_id": "sq_B_L04_02",
+      "is_practice": false,
+      "level": 4,
+      "load": 3,
+      "load_unit": "cells",
+      "presented_at_ms": 1016,
+      "input_enabled_at_ms": 1296,
+      "rt_ms": 8,
+      "is_correct_first": true,
+      "result": "correct_first",
+      "wrong_count": 0,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [],
+      "extra": {
+        "target_seq": [
+          1,
+          3,
+          8
+        ],
+        "direction": "forward",
+        "input_seq": [
+          1,
+          3,
+          8
+        ],
+        "inter_tap_ms": [
+          6,
+          10
+        ]
+      }
+    }
+  ]
+}

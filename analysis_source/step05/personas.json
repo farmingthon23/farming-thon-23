@@ -1,0 +1,536 @@
+{
+  "status": "synthetic_test_only",
+  "personas": [
+    {
+      "first_correct_probability": [
+        0.7,
+        0.95
+      ],
+      "reaction_center_ms": [
+        900,
+        2800
+      ],
+      "hint_probability": [
+        0.05,
+        0.3
+      ],
+      "retry_probability": [
+        0.15,
+        0.55
+      ],
+      "hint_improvement_probability": [
+        0.25,
+        0.65
+      ],
+      "target_error_repeat_probability": [
+        0.05,
+        0.25
+      ],
+      "code": "1A",
+      "grade": 1,
+      "behavior": "A",
+      "task_profile": "grade1_pending",
+      "reaction_spread_ms": [
+        200,
+        1000
+      ],
+      "step_load_penalty": [
+        0,
+        0.12
+      ],
+      "memory_load_penalty": [
+        0,
+        0.15
+      ],
+      "daily_probability_shift": [
+        -0.1,
+        0.1
+      ],
+      "daily_time_multiplier": [
+        0.85,
+        1.15
+      ],
+      "target_task_penalty": [
+        0,
+        0.08
+      ],
+      "target": {
+        "game_id": "DEMO",
+        "variant_id": "A",
+        "error": "sequence_confusion"
+      }
+    },
+    {
+      "first_correct_probability": [
+        0.5,
+        0.85
+      ],
+      "reaction_center_ms": [
+        1200,
+        3600
+      ],
+      "hint_probability": [
+        0.25,
+        0.7
+      ],
+      "retry_probability": [
+        0.3,
+        0.75
+      ],
+      "hint_improvement_probability": [
+        0.5,
+        0.9
+      ],
+      "target_error_repeat_probability": [
+        0.1,
+        0.4
+      ],
+      "code": "1B",
+      "grade": 1,
+      "behavior": "B",
+      "task_profile": "grade1_pending",
+      "reaction_spread_ms": [
+        200,
+        1000
+      ],
+      "step_load_penalty": [
+        0,
+        0.12
+      ],
+      "memory_load_penalty": [
+        0,
+        0.15
+      ],
+      "daily_probability_shift": [
+        -0.1,
+        0.1
+      ],
+      "daily_time_multiplier": [
+        0.85,
+        1.15
+      ],
+      "target_task_penalty": [
+        0,
+        0.08
+      ],
+      "target": {
+        "game_id": "DEMO",
+        "variant_id": "A",
+        "error": "sequence_confusion"
+      }
+    },
+    {
+      "first_correct_probability": [
+        0.6,
+        0.9
+      ],
+      "reaction_center_ms": [
+        1000,
+        3400
+      ],
+      "hint_probability": [
+        0.15,
+        0.65
+      ],
+      "retry_probability": [
+        0.25,
+        0.75
+      ],
+      "hint_improvement_probability": [
+        0.25,
+        0.75
+      ],
+      "target_error_repeat_probability": [
+        0.4,
+        0.8
+      ],
+      "code": "1C",
+      "grade": 1,
+      "behavior": "C",
+      "task_profile": "grade1_pending",
+      "reaction_spread_ms": [
+        200,
+        1000
+      ],
+      "step_load_penalty": [
+        0,
+        0.12
+      ],
+      "memory_load_penalty": [
+        0,
+        0.15
+      ],
+      "daily_probability_shift": [
+        -0.1,
+        0.1
+      ],
+      "daily_time_multiplier": [
+        0.85,
+        1.15
+      ],
+      "target_task_penalty": [
+        0.15,
+        0.35
+      ],
+      "target": {
+        "game_id": "DEMO",
+        "variant_id": "A",
+        "error": "sequence_confusion"
+      }
+    },
+    {
+      "first_correct_probability": [
+        0.7,
+        0.95
+      ],
+      "reaction_center_ms": [
+        900,
+        2800
+      ],
+      "hint_probability": [
+        0.05,
+        0.3
+      ],
+      "retry_probability": [
+        0.15,
+        0.55
+      ],
+      "hint_improvement_probability": [
+        0.25,
+        0.65
+      ],
+      "target_error_repeat_probability": [
+        0.05,
+        0.25
+      ],
+      "code": "2A",
+      "grade": 2,
+      "behavior": "A",
+      "task_profile": "grade2_pending",
+      "reaction_spread_ms": [
+        200,
+        1000
+      ],
+      "step_load_penalty": [
+        0,
+        0.12
+      ],
+      "memory_load_penalty": [
+        0,
+        0.15
+      ],
+      "daily_probability_shift": [
+        -0.1,
+        0.1
+      ],
+      "daily_time_multiplier": [
+        0.85,
+        1.15
+      ],
+      "target_task_penalty": [
+        0,
+        0.08
+      ],
+      "target": {
+        "game_id": "DEMO",
+        "variant_id": "A",
+        "error": "sequence_confusion"
+      }
+    },
+    {
+      "first_correct_probability": [
+        0.5,
+        0.85
+      ],
+      "reaction_center_ms": [
+        1200,
+        3600
+      ],
+      "hint_probability": [
+        0.25,
+        0.7
+      ],
+      "retry_probability": [
+        0.3,
+        0.75
+      ],
+      "hint_improvement_probability": [
+        0.5,
+        0.9
+      ],
+      "target_error_repeat_probability": [
+        0.1,
+        0.4
+      ],
+      "code": "2B",
+      "grade": 2,
+      "behavior": "B",
+      "task_profile": "grade2_pending",
+      "reaction_spread_ms": [
+        200,
+        1000
+      ],
+      "step_load_penalty": [
+        0,
+        0.12
+      ],
+      "memory_load_penalty": [
+        0,
+        0.15
+      ],
+      "daily_probability_shift": [
+        -0.1,
+        0.1
+      ],
+      "daily_time_multiplier": [
+        0.85,
+        1.15
+      ],
+      "target_task_penalty": [
+        0,
+        0.08
+      ],
+      "target": {
+        "game_id": "DEMO",
+        "variant_id": "A",
+        "error": "sequence_confusion"
+      }
+    },
+    {
+      "first_correct_probability": [
+        0.6,
+        0.9
+      ],
+      "reaction_center_ms": [
+        1000,
+        3400
+      ],
+      "hint_probability": [
+        0.15,
+        0.65
+      ],
+      "retry_probability": [
+        0.25,
+        0.75
+      ],
+      "hint_improvement_probability": [
+        0.25,
+        0.75
+      ],
+      "target_error_repeat_probability": [
+        0.4,
+        0.8
+      ],
+      "code": "2C",
+      "grade": 2,
+      "behavior": "C",
+      "task_profile": "grade2_pending",
+      "reaction_spread_ms": [
+        200,
+        1000
+      ],
+      "step_load_penalty": [
+        0,
+        0.12
+      ],
+      "memory_load_penalty": [
+        0,
+        0.15
+      ],
+      "daily_probability_shift": [
+        -0.1,
+        0.1
+      ],
+      "daily_time_multiplier": [
+        0.85,
+        1.15
+      ],
+      "target_task_penalty": [
+        0.15,
+        0.35
+      ],
+      "target": {
+        "game_id": "DEMO",
+        "variant_id": "A",
+        "error": "sequence_confusion"
+      }
+    },
+    {
+      "first_correct_probability": [
+        0.7,
+        0.95
+      ],
+      "reaction_center_ms": [
+        900,
+        2800
+      ],
+      "hint_probability": [
+        0.05,
+        0.3
+      ],
+      "retry_probability": [
+        0.15,
+        0.55
+      ],
+      "hint_improvement_probability": [
+        0.25,
+        0.65
+      ],
+      "target_error_repeat_probability": [
+        0.05,
+        0.25
+      ],
+      "code": "3A",
+      "grade": 3,
+      "behavior": "A",
+      "task_profile": "grade3_pending",
+      "reaction_spread_ms": [
+        200,
+        1000
+      ],
+      "step_load_penalty": [
+        0,
+        0.12
+      ],
+      "memory_load_penalty": [
+        0,
+        0.15
+      ],
+      "daily_probability_shift": [
+        -0.1,
+        0.1
+      ],
+      "daily_time_multiplier": [
+        0.85,
+        1.15
+      ],
+      "target_task_penalty": [
+        0,
+        0.08
+      ],
+      "target": {
+        "game_id": "DEMO",
+        "variant_id": "A",
+        "error": "sequence_confusion"
+      }
+    },
+    {
+      "first_correct_probability": [
+        0.5,
+        0.85
+      ],
+      "reaction_center_ms": [
+        1200,
+        3600
+      ],
+      "hint_probability": [
+        0.25,
+        0.7
+      ],
+      "retry_probability": [
+        0.3,
+        0.75
+      ],
+      "hint_improvement_probability": [
+        0.5,
+        0.9
+      ],
+      "target_error_repeat_probability": [
+        0.1,
+        0.4
+      ],
+      "code": "3B",
+      "grade": 3,
+      "behavior": "B",
+      "task_profile": "grade3_pending",
+      "reaction_spread_ms": [
+        200,
+        1000
+      ],
+      "step_load_penalty": [
+        0,
+        0.12
+      ],
+      "memory_load_penalty": [
+        0,
+        0.15
+      ],
+      "daily_probability_shift": [
+        -0.1,
+        0.1
+      ],
+      "daily_time_multiplier": [
+        0.85,
+        1.15
+      ],
+      "target_task_penalty": [
+        0,
+        0.08
+      ],
+      "target": {
+        "game_id": "DEMO",
+        "variant_id": "A",
+        "error": "sequence_confusion"
+      }
+    },
+    {
+      "first_correct_probability": [
+        0.6,
+        0.9
+      ],
+      "reaction_center_ms": [
+        1000,
+        3400
+      ],
+      "hint_probability": [
+        0.15,
+        0.65
+      ],
+      "retry_probability": [
+        0.25,
+        0.75
+      ],
+      "hint_improvement_probability": [
+        0.25,
+        0.75
+      ],
+      "target_error_repeat_probability": [
+        0.4,
+        0.8
+      ],
+      "code": "3C",
+      "grade": 3,
+      "behavior": "C",
+      "task_profile": "grade3_pending",
+      "reaction_spread_ms": [
+        200,
+        1000
+      ],
+      "step_load_penalty": [
+        0,
+        0.12
+      ],
+      "memory_load_penalty": [
+        0,
+        0.15
+      ],
+      "daily_probability_shift": [
+        -0.1,
+        0.1
+      ],
+      "daily_time_multiplier": [
+        0.85,
+        1.15
+      ],
+      "target_task_penalty": [
+        0.15,
+        0.35
+      ],
+      "target": {
+        "game_id": "DEMO",
+        "variant_id": "A",
+        "error": "sequence_confusion"
+      }
+    }
+  ]
+}

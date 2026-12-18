@@ -1,0 +1,251 @@
+{
+ "sent": 12,
+ "http_status": [
+  201,
+  201,
+  201,
+  201,
+  201,
+  201,
+  201,
+  201,
+  201,
+  201,
+  201,
+  201
+ ],
+ "rows": [
+  {
+   "name": "seq_tap",
+   "game": "seq_tap",
+   "received": true,
+   "server_hold": [
+    "early_touch_over_limit"
+   ],
+   "step03_reasons": [
+    "fast"
+   ],
+   "cli_reasons": [
+    "fast"
+   ],
+   "cli_quality": "excluded",
+   "analysis03_quality": "excluded",
+   "same_as_cli": true,
+   "summary_vs_recompute_differences": [],
+   "orig_vs_db_mismatch": []
+  },
+  {
+   "name": "digit_back",
+   "game": "digit_back",
+   "received": true,
+   "server_hold": [
+    "early_touch_over_limit"
+   ],
+   "step03_reasons": [
+    "fast"
+   ],
+   "cli_reasons": [
+    "fast"
+   ],
+   "cli_quality": "excluded",
+   "analysis03_quality": "excluded",
+   "same_as_cli": true,
+   "summary_vs_recompute_differences": [],
+   "orig_vs_db_mismatch": []
+  },
+  {
+   "name": "sign_search",
+   "game": "sign_search",
+   "received": true,
+   "server_hold": [
+    "early_touch_over_limit"
+   ],
+   "step03_reasons": [
+    "fast"
+   ],
+   "cli_reasons": [
+    "fast"
+   ],
+   "cli_quality": "excluded",
+   "analysis03_quality": "excluded",
+   "same_as_cli": true,
+   "summary_vs_recompute_differences": [],
+   "orig_vs_db_mismatch": []
+  },
+  {
+   "name": "go_nogo",
+   "game": "go_nogo",
+   "received": true,
+   "server_hold": [
+    "early_touch_over_limit"
+   ],
+   "step03_reasons": [
+    "fast"
+   ],
+   "cli_reasons": [
+    "fast"
+   ],
+   "cli_quality": "excluded",
+   "analysis03_quality": "excluded",
+   "same_as_cli": true,
+   "summary_vs_recompute_differences": [],
+   "orig_vs_db_mismatch": []
+  },
+  {
+   "name": "pattern_pick",
+   "game": "pattern_pick",
+   "received": true,
+   "server_hold": [
+    "early_touch_over_limit"
+   ],
+   "step03_reasons": [
+    "fast"
+   ],
+   "cli_reasons": [
+    "fast"
+   ],
+   "cli_quality": "excluded",
+   "analysis03_quality": "excluded",
+   "same_as_cli": true,
+   "summary_vs_recompute_differences": [],
+   "orig_vs_db_mismatch": []
+  },
+  {
+   "name": "rule_shift_L1",
+   "game": "rule_shift",
+   "received": true,
+   "server_hold": [
+    "early_touch_over_limit"
+   ],
+   "step03_reasons": [
+    "fast"
+   ],
+   "cli_reasons": [
+    "fast"
+   ],
+   "cli_quality": "excluded",
+   "analysis03_quality": "excluded",
+   "same_as_cli": true,
+   "summary_vs_recompute_differences": [],
+   "orig_vs_db_mismatch": []
+  },
+  {
+   "name": "rule_shift_L4",
+   "game": "rule_shift",
+   "received": true,
+   "server_hold": [
+    "early_touch_over_limit"
+   ],
+   "step03_reasons": [
+    "fast"
+   ],
+   "cli_reasons": [
+    "fast"
+   ],
+   "cli_quality": "excluded",
+   "analysis03_quality": "excluded",
+   "same_as_cli": true,
+   "summary_vs_recompute_differences": [],
+   "orig_vs_db_mismatch": []
+  },
+  {
+   "name": "word_pic",
+   "game": "word_pic",
+   "received": true,
+   "server_hold": [
+    "early_touch_over_limit"
+   ],
+   "step03_reasons": [
+    "fast"
+   ],
+   "cli_reasons": [
+    "fast"
+   ],
+   "cli_quality": "excluded",
+   "analysis03_quality": "excluded",
+   "same_as_cli": true,
+   "summary_vs_recompute_differences": [
+    "rt_median_ms"
+   ],
+   "orig_vs_db_mismatch": []
+  },
+  {
+   "name": "num_sense",
+   "game": "num_sense",
+   "received": true,
+   "server_hold": [
+    "early_touch_over_limit"
+   ],
+   "step03_reasons": [
+    "fast"
+   ],
+   "cli_reasons": [
+    "fast"
+   ],
+   "cli_quality": "excluded",
+   "analysis03_quality": "excluded",
+   "same_as_cli": true,
+   "summary_vs_recompute_differences": [],
+   "orig_vs_db_mismatch": []
+  },
+  {
+   "name": "sound_same",
+   "game": "sound_same",
+   "received": true,
+   "server_hold": [
+    "early_touch_over_limit"
+   ],
+   "step03_reasons": [
+    "fast"
+   ],
+   "cli_reasons": [
+    "fast"
+   ],
+   "cli_quality": "excluded",
+   "analysis03_quality": "excluded",
+   "same_as_cli": true,
+   "summary_vs_recompute_differences": [],
+   "orig_vs_db_mismatch": []
+  },
+  {
+   "name": "pic_match",
+   "game": "pic_match",
+   "received": true,
+   "server_hold": [
+    "early_touch_over_limit"
+   ],
+   "step03_reasons": [
+    "fast"
+   ],
+   "cli_reasons": [
+    "fast"
+   ],
+   "cli_quality": "excluded",
+   "analysis03_quality": "excluded",
+   "same_as_cli": true,
+   "summary_vs_recompute_differences": [],
+   "orig_vs_db_mismatch": []
+  },
+  {
+   "name": "seq_tap_early_stop",
+   "game": "seq_tap",
+   "received": true,
+   "server_hold": [
+    "early_touch_over_limit"
+   ],
+   "step03_reasons": [
+    "fast"
+   ],
+   "cli_reasons": [
+    "fast"
+   ],
+   "cli_quality": "excluded",
+   "analysis03_quality": "excluded",
+   "same_as_cli": true,
+   "summary_vs_recompute_differences": [
+    "rt_median_ms"
+   ],
+   "orig_vs_db_mismatch": []
+  }
+ ]
+}

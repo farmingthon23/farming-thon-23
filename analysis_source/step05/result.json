@@ -1,0 +1,111 @@
+{
+  "groups": [
+    {
+      "group": {
+        "child_id": "TEST",
+        "grade": "1",
+        "game_id": "DEMO",
+        "game_type": "A",
+        "difficulty": "demo",
+        "measurement": "demo-v1"
+      },
+      "question_count": 5,
+      "answer_count": 7,
+      "no_first_answer": 0,
+      "missing_first_time": 0,
+      "time_count": 5,
+      "mean_ms": 1000,
+      "median_ms": 1000,
+      "population_sd_ms": 0.0,
+      "first_wrong_rate": {
+        "numerator": 2,
+        "denominator": 5,
+        "percent": 40.0,
+        "fraction": 0.4
+      },
+      "hint_rate": {
+        "numerator": 1,
+        "denominator": 5,
+        "percent": 20.0,
+        "fraction": 0.2
+      },
+      "retry_rate": {
+        "numerator": 1,
+        "denominator": 5,
+        "percent": 20.0,
+        "fraction": 0.2
+      },
+      "final_success_rate": {
+        "numerator": 4,
+        "denominator": 5,
+        "percent": 80.0,
+        "fraction": 0.8
+      },
+      "error_counts": {},
+      "error_session_counts": {},
+      "repeated_error_types": 0
+    }
+  ],
+  "sessions": {
+    "S1": {
+      "status": "completed",
+      "question_count": 5,
+      "answer_count": 7,
+      "no_first_answer": 0,
+      "missing_first_time": 0,
+      "time_count": 5,
+      "mean_ms": 1000,
+      "median_ms": 1000,
+      "population_sd_ms": 0.0,
+      "first_wrong_rate": {
+        "numerator": 2,
+        "denominator": 5,
+        "percent": 40.0,
+        "fraction": 0.4
+      },
+      "hint_rate": {
+        "numerator": 1,
+        "denominator": 5,
+        "percent": 20.0,
+        "fraction": 0.2
+      },
+      "retry_rate": {
+        "numerator": 1,
+        "denominator": 5,
+        "percent": 20.0,
+        "fraction": 0.2
+      },
+      "final_success_rate": {
+        "numerator": 4,
+        "denominator": 5,
+        "percent": 80.0,
+        "fraction": 0.8
+      },
+      "error_counts": {},
+      "error_session_counts": {},
+      "repeated_error_types": 0
+    }
+  },
+  "excluded": {},
+  "aborted_sessions": [],
+  "feature_candidates": [
+    {
+      "group": {
+        "child_id": "TEST",
+        "grade": "1",
+        "game_id": "DEMO",
+        "game_type": "A",
+        "difficulty": "demo",
+        "measurement": "demo-v1"
+      },
+      "features": {
+        "first_wrong_rate": 0.4,
+        "hint_rate": 0.2,
+        "retry_rate": 0.2,
+        "median_ms": 1000,
+        "population_sd_ms": 0.0,
+        "repeated_error_types": 0
+      }
+    }
+  ]
+}

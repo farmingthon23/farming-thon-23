@@ -1,0 +1,54 @@
+{
+  "version": "step06-demo-v1",
+  "condition": [
+    3,
+    "seq_tap",
+    1,
+    "synthetic09",
+    10,
+    1
+  ],
+  "columns": [
+    "first_error_rate",
+    "hint_rate",
+    "rt_median_ms",
+    "rt_std_ms"
+  ],
+  "units": {
+    "first_error_rate": "ratio",
+    "hint_rate": "ratio",
+    "rt_median_ms": "ms",
+    "rt_std_ms": "ms"
+  },
+  "schema": {
+    "columns": [
+      "first_error_rate",
+      "hint_rate",
+      "rt_median_ms",
+      "rt_std_ms"
+    ],
+    "excluded": {
+      "retry_rate": "constant"
+    },
+    "train_rows": 60,
+    "status": "provisional"
+  },
+  "input_version": "0.2.0",
+  "train_children": 60,
+  "calibration_children": 6,
+  "options": {
+    "n_estimators": 100,
+    "max_samples": "auto",
+    "contamination": "auto",
+    "random_state": 23,
+    "n_jobs": 1
+  },
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "sklearn": "1.8.0",
+  "joblib": "1.5.3",
+  "sha256": "699e803edb13cd1b8dd9a45ffa13166162ce599e519a3f5f348e106f4ba2a4cd",
+  "source": "synthetic_only",
+  "test_opened": false,
+  "distinct_vectors": 60
+}

@@ -1,0 +1,38 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>한걸음 · 함께 보는 놀이 기록</title>
+<link rel="stylesheet" href="/parent/feed/feed.css">
+<style>
+*{box-sizing:border-box}body{background:#f5f6f0;color:#173e3c;margin:0;font:16px/1.65 system-ui,sans-serif;word-break:keep-all}
+main{max-width:920px;margin:auto;padding:26px 18px}header,nav,.actions{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}
+strong{font-size:23px}h1{font-size:clamp(25px,4vw,37px);line-height:1.35;margin:15px 0}h2{font-size:20px;margin:0 0 9px}section{margin:16px 0;padding:24px;background:white;border-radius:22px}button,input,select{font:inherit;padding:9px 15px;border:1px solid #d2ded6;border-radius:13px;color:inherit;background:white;max-width:100%}button{cursor:pointer;font-weight:650}button:hover{border-color:#04665d}.primary{background:#06675c;color:white}#play{background:#ffda65;color:#183b37}small,p{color:#536664}#notice{background:#e3eee9;padding:8px 14px;border-radius:10px}#deck{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:18px}article img{width:100%;border-radius:14px}article button{font-size:14px}a{color:#06594f}iframe{height:72vh;width:100%;border:none}label{display:block;margin:10px 0}#login{max-width:570px;margin:8vh auto}#login button{margin:8px 3px}input[type=checkbox]{accent-color:#06675c} [hidden]{display:none!important}
+</style>
+<main><header><strong>한걸음 · 보호자</strong><a href="/">처음으로</a><small id="env"></small><button id="logout" hidden>로그아웃</button></header>
+<p role="status" id="notice">연결을 확인하고 있어요.</p>
+<section id="login" hidden><small>보호자 공간</small><h1>아이와 함께한 놀이를<br>다시 살펴볼까요?</h1>
+<div id="local" hidden><p>가상의 두 계정으로 저장과 계정 전환을 확인하세요. 개인정보는 입력하지 마세요.</p><button id="a" class="primary">보호자 A</button><button id="b">보호자 B</button></div>
+<form id="auth" hidden><input type="email" placeholder="개발 계정 이메일" required><input type="password" placeholder="비밀번호" required><button class="primary">로그인</button></form></section>
+<section id="join" hidden><h2>기록 이용 설정</h2><p>동의하면 이 계정에 연결된 놀이 기록으로 진행 상황을 보여 드려요. 철회하면 개인화가 중단됩니다. 기존 놀이 기록은 남습니다.</p>
+<label id="support">합성 지원 항목 <select id="tag"><option value="care_gap">돌봄 공백 예시</option><option value="voucher">이용권 예시</option><option value="">미선택</option></select></label>
+<label><input id="agree" type="checkbox"> 놀이 기록 저장과 분석에 동의합니다.</label><button class="primary" id="signup">시작하기</button></section>
+<div id="home" hidden>
+<section><h2>아동 놀이 기록</h2><p id="summary"></p><button id="example">이틀치 합성 예시 보기</button><p><a href="/parent/feed/index.html">기존 보호자 숏폼 화면 열기</a></p><small>직접 플레이 기록은 통계만 표시합니다.</small></section><section><h2>함께 읽는 교육 정보</h2>
+<label><input id="opt" type="checkbox"> 전문 평가 후 관련 학습 안내 숏폼도 받겠습니다. 언제든 해제할 수 있어요.</label>
+<nav><button id="play">숏폼 보기</button><button id="feed">전체 피드</button><button id="care">돌봄 · 저장한 카드</button></nav>
+<p id="count"></p><div id="deck"></div></section><button id="withdraw">기록 이용 동의 철회</button></div></main>
+  <div class="feed-reels-modal" id="feed-reels" role="dialog" aria-modal="true" aria-label="숏폼 카드 보기" hidden>
+    <div class="feed-reels__stage">
+      <div class="feed-reels__bar feed-reels__bar--top">
+        <span class="feed-reels__count" id="feed-reels-count" aria-live="polite">1 / 1</span>
+        <div class="feed-reels__tools">
+          <button class="feed-reels__btn" id="feed-reels-mute" type="button">소리 끄기</button>
+          <button class="feed-reels__btn feed-reels__btn--close" id="feed-reels-close" type="button" aria-label="닫기">&times;</button>
+        </div>
+      </div>
+      <div class="feed-reels__track" id="feed-reels-track"></div>
+      <div class="feed-reels__bar feed-reels__bar--bottom">
+        <p class="feed-reels__hint" id="feed-reels-hint">위아래로 넘겨 보세요</p>
+      </div>
+    </div>
+  </div>
+
+<script src="/parent/feed/reels.js"></script><script src="/step09/ui.js"></script></html>

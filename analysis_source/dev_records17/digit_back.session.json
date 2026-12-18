@@ -1,0 +1,476 @@
+{
+ "schema_version": "0.2.0",
+ "session_id": "e1bcd428-ad41-4b5d-a8f4-e96939e836d6",
+ "child_id": "haneul01",
+ "grade": 2,
+ "game_id": "digit_back",
+ "domain": "working_memory",
+ "level": 3,
+ "form_id": "B",
+ "session_no_overall": 1,
+ "session_no_game": 1,
+ "started_at": "2026-12-18T17:08:49.639Z",
+ "duration_ms": 3565,
+ "status": "completed",
+ "device": {
+  "os": "Linux",
+  "screen_w_px": null,
+  "screen_h_px": null
+ },
+ "app_version": "0.1.0",
+ "motor_baseline_ms": 520,
+ "level_result": {
+  "passed": true,
+  "finished": true,
+  "hint_used": false,
+  "first_try_acc": 0.9,
+  "expected_trials": 10,
+  "played_trials": 10,
+  "pass_rule": "끝까지 + 힌트 0회 + 첫 시도 정답률 ≥ 0.8",
+  "level": 3,
+  "next_level": 4,
+  "max_level_cleared": false
+ },
+ "summary": {
+  "n_trials": 10,
+  "accuracy_rate": 0.9,
+  "rt_median_ms": 24,
+  "hint_rate": 0,
+  "max_load": 2,
+  "top_error_type": "forward_order"
+ },
+ "trials": [
+  {
+   "trial_no": 1,
+   "item_id": "db_B_P1",
+   "is_practice": true,
+   "level": 3,
+   "load": 2,
+   "load_unit": "digits",
+   "presented_at_ms": 39,
+   "input_enabled_at_ms": 199,
+   "rt_ms": 24,
+   "is_correct_first": false,
+   "result": "correct_after_retry",
+   "wrong_count": 1,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 1,
+   "rt_after_help_ms": 222,
+   "error_type": [
+    "forward_order"
+   ],
+   "extra": {
+    "target_digits": [
+     4,
+     2
+    ],
+    "answer_digits": [
+     2,
+     4
+    ],
+    "audio_mode": "auto",
+    "n_backspace": 0,
+    "input_digits": [
+     4,
+     2
+    ],
+    "wrong_positions": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "trial_no": 2,
+   "item_id": "db_B_P2",
+   "is_practice": true,
+   "level": 3,
+   "load": 2,
+   "load_unit": "digits",
+   "presented_at_ms": 585,
+   "input_enabled_at_ms": 739,
+   "rt_ms": 24,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "target_digits": [
+     3,
+     6
+    ],
+    "answer_digits": [
+     6,
+     3
+    ],
+    "audio_mode": "auto",
+    "n_backspace": 0,
+    "input_digits": [
+     6,
+     3
+    ]
+   }
+  },
+  {
+   "trial_no": 3,
+   "item_id": "db_B_L03_01",
+   "is_practice": false,
+   "level": 3,
+   "load": 2,
+   "load_unit": "digits",
+   "presented_at_ms": 859,
+   "input_enabled_at_ms": 1019,
+   "rt_ms": 24,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "target_digits": [
+     9,
+     7
+    ],
+    "answer_digits": [
+     7,
+     9
+    ],
+    "audio_mode": "auto",
+    "n_backspace": 0,
+    "input_digits": [
+     7,
+     9
+    ]
+   }
+  },
+  {
+   "trial_no": 4,
+   "item_id": "db_B_L03_02",
+   "is_practice": false,
+   "level": 3,
+   "load": 2,
+   "load_unit": "digits",
+   "presented_at_ms": 1105,
+   "input_enabled_at_ms": 1259,
+   "rt_ms": 24,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "target_digits": [
+     9,
+     2
+    ],
+    "answer_digits": [
+     2,
+     9
+    ],
+    "audio_mode": "auto",
+    "n_backspace": 0,
+    "input_digits": [
+     2,
+     9
+    ]
+   }
+  },
+  {
+   "trial_no": 5,
+   "item_id": "db_B_L03_03",
+   "is_practice": false,
+   "level": 3,
+   "load": 2,
+   "load_unit": "digits",
+   "presented_at_ms": 1345,
+   "input_enabled_at_ms": 1499,
+   "rt_ms": 24,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "target_digits": [
+     8,
+     2
+    ],
+    "answer_digits": [
+     2,
+     8
+    ],
+    "audio_mode": "auto",
+    "n_backspace": 0,
+    "input_digits": [
+     2,
+     8
+    ]
+   }
+  },
+  {
+   "trial_no": 6,
+   "item_id": "db_B_L03_04",
+   "is_practice": false,
+   "level": 3,
+   "load": 2,
+   "load_unit": "digits",
+   "presented_at_ms": 1585,
+   "input_enabled_at_ms": 1739,
+   "rt_ms": 24,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "target_digits": [
+     7,
+     4
+    ],
+    "answer_digits": [
+     4,
+     7
+    ],
+    "audio_mode": "auto",
+    "n_backspace": 0,
+    "input_digits": [
+     4,
+     7
+    ]
+   }
+  },
+  {
+   "trial_no": 7,
+   "item_id": "db_B_L03_05",
+   "is_practice": false,
+   "level": 3,
+   "load": 2,
+   "load_unit": "digits",
+   "presented_at_ms": 1825,
+   "input_enabled_at_ms": 1979,
+   "rt_ms": 24,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "target_digits": [
+     3,
+     2
+    ],
+    "answer_digits": [
+     2,
+     3
+    ],
+    "audio_mode": "auto",
+    "n_backspace": 0,
+    "input_digits": [
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "trial_no": 8,
+   "item_id": "db_B_L03_06",
+   "is_practice": false,
+   "level": 3,
+   "load": 2,
+   "load_unit": "digits",
+   "presented_at_ms": 2065,
+   "input_enabled_at_ms": 2219,
+   "rt_ms": 24,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "target_digits": [
+     2,
+     8
+    ],
+    "answer_digits": [
+     8,
+     2
+    ],
+    "audio_mode": "auto",
+    "n_backspace": 0,
+    "input_digits": [
+     8,
+     2
+    ]
+   }
+  },
+  {
+   "trial_no": 9,
+   "item_id": "db_B_L03_07",
+   "is_practice": false,
+   "level": 3,
+   "load": 2,
+   "load_unit": "digits",
+   "presented_at_ms": 2306,
+   "input_enabled_at_ms": 2459,
+   "rt_ms": 24,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "target_digits": [
+     6,
+     3
+    ],
+    "answer_digits": [
+     3,
+     6
+    ],
+    "audio_mode": "auto",
+    "n_backspace": 0,
+    "input_digits": [
+     3,
+     6
+    ]
+   }
+  },
+  {
+   "trial_no": 10,
+   "item_id": "db_B_L03_08",
+   "is_practice": false,
+   "level": 3,
+   "load": 2,
+   "load_unit": "digits",
+   "presented_at_ms": 2545,
+   "input_enabled_at_ms": 2699,
+   "rt_ms": 24,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "target_digits": [
+     7,
+     9
+    ],
+    "answer_digits": [
+     9,
+     7
+    ],
+    "audio_mode": "auto",
+    "n_backspace": 0,
+    "input_digits": [
+     9,
+     7
+    ]
+   }
+  },
+  {
+   "trial_no": 11,
+   "item_id": "db_B_L03_09",
+   "is_practice": false,
+   "level": 3,
+   "load": 2,
+   "load_unit": "digits",
+   "presented_at_ms": 2785,
+   "input_enabled_at_ms": 2939,
+   "rt_ms": 24,
+   "is_correct_first": false,
+   "result": "correct_after_retry",
+   "wrong_count": 1,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 1,
+   "rt_after_help_ms": 222,
+   "error_type": [
+    "forward_order"
+   ],
+   "extra": {
+    "target_digits": [
+     4,
+     5
+    ],
+    "answer_digits": [
+     5,
+     4
+    ],
+    "audio_mode": "auto",
+    "n_backspace": 0,
+    "input_digits": [
+     4,
+     5
+    ],
+    "wrong_positions": [
+     0,
+     1
+    ]
+   }
+  },
+  {
+   "trial_no": 12,
+   "item_id": "db_B_L03_10",
+   "is_practice": false,
+   "level": 3,
+   "load": 2,
+   "load_unit": "digits",
+   "presented_at_ms": 3325,
+   "input_enabled_at_ms": 3479,
+   "rt_ms": 24,
+   "is_correct_first": true,
+   "result": "correct_first",
+   "wrong_count": 0,
+   "hint_count": 0,
+   "hint_level_max": 0,
+   "retry_count": 0,
+   "rt_after_help_ms": null,
+   "error_type": [],
+   "extra": {
+    "target_digits": [
+     8,
+     5
+    ],
+    "answer_digits": [
+     5,
+     8
+    ],
+    "audio_mode": "auto",
+    "n_backspace": 0,
+    "input_digits": [
+     5,
+     8
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,581 @@
+{
+  "schema_version": "0.2.0",
+  "session_id": "73c9c59a-b3f4-4490-a76d-b4fcf6fc8a4a",
+  "child_id": "anon-test-003",
+  "grade": null,
+  "game_id": "rule_shift",
+  "domain": "reasoning",
+  "level": 6,
+  "form_id": "B",
+  "session_no_overall": 1,
+  "session_no_game": 1,
+  "started_at": "2026-12-18T15:49:00.799Z",
+  "duration_ms": 2121,
+  "status": "completed",
+  "device": {
+    "os": "Linux"
+  },
+  "app_version": "0.1.0",
+  "motor_baseline_ms": 520,
+  "level_result": {
+    "passed": false,
+    "finished": true,
+    "hint_used": false,
+    "first_try_acc": 0.417,
+    "expected_trials": 12,
+    "played_trials": 12,
+    "pass_rule": "끝까지 + 힌트 0회 + 첫 시도 정답률 ≥ 0.8",
+    "level": 6,
+    "next_level": 6,
+    "max_level_cleared": false
+  },
+  "summary": {
+    "n_trials": 12,
+    "accuracy_rate": 0.417,
+    "rt_median_ms": 28,
+    "hint_rate": 0,
+    "max_load": 2,
+    "top_error_type": "other",
+    "n_switch_trials": 2,
+    "acc_switch": 0.5,
+    "acc_repeat": 0.4,
+    "rt_switch_median_ms": 20,
+    "rt_repeat_median_ms": 28,
+    "switch_cost_ms": -8,
+    "perseverative_rate": 0
+  },
+  "trials": [
+    {
+      "trial_no": 1,
+      "item_id": "rs_B_P_c01",
+      "is_practice": true,
+      "level": 6,
+      "load": 0,
+      "load_unit": "rule_switches",
+      "presented_at_ms": 34,
+      "input_enabled_at_ms": 34,
+      "rt_ms": 35,
+      "is_correct_first": true,
+      "result": "correct_first",
+      "wrong_count": 0,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [],
+      "extra": {
+        "current_rule": "color",
+        "prev_rule": null,
+        "is_switch": false,
+        "trials_since_shift": 0,
+        "cue": "named",
+        "card": {
+          "color": "red",
+          "shape": "triangle",
+          "count": 2
+        },
+        "chosen_slot": 0
+      }
+    },
+    {
+      "trial_no": 2,
+      "item_id": "rs_B_P_c02",
+      "is_practice": true,
+      "level": 6,
+      "load": 0,
+      "load_unit": "rule_switches",
+      "presented_at_ms": 121,
+      "input_enabled_at_ms": 121,
+      "rt_ms": 28,
+      "is_correct_first": false,
+      "result": "failed",
+      "wrong_count": 1,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [
+        "other"
+      ],
+      "extra": {
+        "current_rule": "color",
+        "prev_rule": "color",
+        "is_switch": false,
+        "trials_since_shift": 1,
+        "cue": "named",
+        "card": {
+          "color": "blue",
+          "shape": "triangle",
+          "count": 1
+        },
+        "chosen_slot": 0
+      }
+    },
+    {
+      "trial_no": 3,
+      "item_id": "rs_B_P_c03",
+      "is_practice": true,
+      "level": 6,
+      "load": 0,
+      "load_unit": "rule_switches",
+      "presented_at_ms": 261,
+      "input_enabled_at_ms": 261,
+      "rt_ms": 28,
+      "is_correct_first": false,
+      "result": "failed",
+      "wrong_count": 1,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [
+        "other"
+      ],
+      "extra": {
+        "current_rule": "color",
+        "prev_rule": "color",
+        "is_switch": false,
+        "trials_since_shift": 2,
+        "cue": "named",
+        "card": {
+          "color": "yellow",
+          "shape": "square",
+          "count": 1
+        },
+        "chosen_slot": 0
+      }
+    },
+    {
+      "trial_no": 4,
+      "item_id": "rs_B_P_c04",
+      "is_practice": true,
+      "level": 6,
+      "load": 0,
+      "load_unit": "rule_switches",
+      "presented_at_ms": 401,
+      "input_enabled_at_ms": 401,
+      "rt_ms": 28,
+      "is_correct_first": false,
+      "result": "failed",
+      "wrong_count": 1,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [
+        "other"
+      ],
+      "extra": {
+        "current_rule": "color",
+        "prev_rule": "color",
+        "is_switch": false,
+        "trials_since_shift": 3,
+        "cue": "named",
+        "card": {
+          "color": "red",
+          "shape": "square",
+          "count": 3
+        },
+        "chosen_slot": 1
+      }
+    },
+    {
+      "trial_no": 5,
+      "item_id": "rs_B_L06_c01",
+      "is_practice": false,
+      "level": 6,
+      "load": 2,
+      "load_unit": "rule_switches",
+      "presented_at_ms": 574,
+      "input_enabled_at_ms": 574,
+      "rt_ms": 35,
+      "is_correct_first": true,
+      "result": "correct_first",
+      "wrong_count": 0,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [],
+      "extra": {
+        "current_rule": "color",
+        "prev_rule": null,
+        "is_switch": false,
+        "trials_since_shift": 0,
+        "cue": "named",
+        "card": {
+          "color": "red",
+          "shape": "triangle",
+          "count": 2
+        },
+        "chosen_slot": 0
+      }
+    },
+    {
+      "trial_no": 6,
+      "item_id": "rs_B_L06_c02",
+      "is_practice": false,
+      "level": 6,
+      "load": 2,
+      "load_unit": "rule_switches",
+      "presented_at_ms": 661,
+      "input_enabled_at_ms": 661,
+      "rt_ms": 28,
+      "is_correct_first": false,
+      "result": "failed",
+      "wrong_count": 1,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [
+        "other"
+      ],
+      "extra": {
+        "current_rule": "color",
+        "prev_rule": "color",
+        "is_switch": false,
+        "trials_since_shift": 1,
+        "cue": "named",
+        "card": {
+          "color": "red",
+          "shape": "square",
+          "count": 3
+        },
+        "chosen_slot": 1
+      }
+    },
+    {
+      "trial_no": 7,
+      "item_id": "rs_B_L06_c03",
+      "is_practice": false,
+      "level": 6,
+      "load": 2,
+      "load_unit": "rule_switches",
+      "presented_at_ms": 801,
+      "input_enabled_at_ms": 801,
+      "rt_ms": 28,
+      "is_correct_first": false,
+      "result": "failed",
+      "wrong_count": 1,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [
+        "other"
+      ],
+      "extra": {
+        "current_rule": "color",
+        "prev_rule": "color",
+        "is_switch": false,
+        "trials_since_shift": 2,
+        "cue": "named",
+        "card": {
+          "color": "yellow",
+          "shape": "square",
+          "count": 1
+        },
+        "chosen_slot": 1
+      }
+    },
+    {
+      "trial_no": 8,
+      "item_id": "rs_B_L06_c04",
+      "is_practice": false,
+      "level": 6,
+      "load": 2,
+      "load_unit": "rule_switches",
+      "presented_at_ms": 941,
+      "input_enabled_at_ms": 941,
+      "rt_ms": 28,
+      "is_correct_first": false,
+      "result": "failed",
+      "wrong_count": 1,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [
+        "other"
+      ],
+      "extra": {
+        "current_rule": "color",
+        "prev_rule": "color",
+        "is_switch": false,
+        "trials_since_shift": 3,
+        "cue": "named",
+        "card": {
+          "color": "yellow",
+          "shape": "circle",
+          "count": 2
+        },
+        "chosen_slot": 0
+      }
+    },
+    {
+      "trial_no": 9,
+      "item_id": "rs_B_L06_c05",
+      "is_practice": false,
+      "level": 6,
+      "load": 2,
+      "load_unit": "rule_switches",
+      "presented_at_ms": 1081,
+      "input_enabled_at_ms": 1169,
+      "rt_ms": 20,
+      "is_correct_first": false,
+      "result": "failed",
+      "wrong_count": 1,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [
+        "other"
+      ],
+      "extra": {
+        "current_rule": "shape",
+        "prev_rule": "color",
+        "is_switch": true,
+        "trials_since_shift": 0,
+        "cue": "named",
+        "card": {
+          "color": "blue",
+          "shape": "triangle",
+          "count": 1
+        },
+        "chosen_slot": 0
+      }
+    },
+    {
+      "trial_no": 10,
+      "item_id": "rs_B_L06_c06",
+      "is_practice": false,
+      "level": 6,
+      "load": 2,
+      "load_unit": "rule_switches",
+      "presented_at_ms": 1301,
+      "input_enabled_at_ms": 1301,
+      "rt_ms": 28,
+      "is_correct_first": true,
+      "result": "correct_first",
+      "wrong_count": 0,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [],
+      "extra": {
+        "current_rule": "shape",
+        "prev_rule": "shape",
+        "is_switch": false,
+        "trials_since_shift": 1,
+        "cue": "named",
+        "card": {
+          "color": "blue",
+          "shape": "circle",
+          "count": 3
+        },
+        "chosen_slot": 0
+      }
+    },
+    {
+      "trial_no": 11,
+      "item_id": "rs_B_L06_c07",
+      "is_practice": false,
+      "level": 6,
+      "load": 2,
+      "load_unit": "rule_switches",
+      "presented_at_ms": 1381,
+      "input_enabled_at_ms": 1381,
+      "rt_ms": 28,
+      "is_correct_first": false,
+      "result": "failed",
+      "wrong_count": 1,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [
+        "other"
+      ],
+      "extra": {
+        "current_rule": "shape",
+        "prev_rule": "shape",
+        "is_switch": false,
+        "trials_since_shift": 2,
+        "cue": "named",
+        "card": {
+          "color": "yellow",
+          "shape": "circle",
+          "count": 2
+        },
+        "chosen_slot": 2
+      }
+    },
+    {
+      "trial_no": 12,
+      "item_id": "rs_B_L06_c08",
+      "is_practice": false,
+      "level": 6,
+      "load": 2,
+      "load_unit": "rule_switches",
+      "presented_at_ms": 1521,
+      "input_enabled_at_ms": 1521,
+      "rt_ms": 28,
+      "is_correct_first": true,
+      "result": "correct_first",
+      "wrong_count": 0,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [],
+      "extra": {
+        "current_rule": "shape",
+        "prev_rule": "shape",
+        "is_switch": false,
+        "trials_since_shift": 3,
+        "cue": "named",
+        "card": {
+          "color": "red",
+          "shape": "square",
+          "count": 3
+        },
+        "chosen_slot": 1
+      }
+    },
+    {
+      "trial_no": 13,
+      "item_id": "rs_B_L06_c09",
+      "is_practice": false,
+      "level": 6,
+      "load": 2,
+      "load_unit": "rule_switches",
+      "presented_at_ms": 1601,
+      "input_enabled_at_ms": 1689,
+      "rt_ms": 20,
+      "is_correct_first": true,
+      "result": "correct_first",
+      "wrong_count": 0,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [],
+      "extra": {
+        "current_rule": "count",
+        "prev_rule": "shape",
+        "is_switch": true,
+        "trials_since_shift": 0,
+        "cue": "named",
+        "card": {
+          "color": "yellow",
+          "shape": "square",
+          "count": 1
+        },
+        "chosen_slot": 0
+      }
+    },
+    {
+      "trial_no": 14,
+      "item_id": "rs_B_L06_c10",
+      "is_practice": false,
+      "level": 6,
+      "load": 2,
+      "load_unit": "rule_switches",
+      "presented_at_ms": 1761,
+      "input_enabled_at_ms": 1761,
+      "rt_ms": 28,
+      "is_correct_first": false,
+      "result": "failed",
+      "wrong_count": 1,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [
+        "other"
+      ],
+      "extra": {
+        "current_rule": "count",
+        "prev_rule": "count",
+        "is_switch": false,
+        "trials_since_shift": 1,
+        "cue": "named",
+        "card": {
+          "color": "blue",
+          "shape": "circle",
+          "count": 3
+        },
+        "chosen_slot": 0
+      }
+    },
+    {
+      "trial_no": 15,
+      "item_id": "rs_B_L06_c11",
+      "is_practice": false,
+      "level": 6,
+      "load": 2,
+      "load_unit": "rule_switches",
+      "presented_at_ms": 1901,
+      "input_enabled_at_ms": 1901,
+      "rt_ms": 28,
+      "is_correct_first": false,
+      "result": "failed",
+      "wrong_count": 1,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [
+        "other"
+      ],
+      "extra": {
+        "current_rule": "count",
+        "prev_rule": "count",
+        "is_switch": false,
+        "trials_since_shift": 2,
+        "cue": "named",
+        "card": {
+          "color": "blue",
+          "shape": "triangle",
+          "count": 1
+        },
+        "chosen_slot": 2
+      }
+    },
+    {
+      "trial_no": 16,
+      "item_id": "rs_B_L06_c12",
+      "is_practice": false,
+      "level": 6,
+      "load": 2,
+      "load_unit": "rule_switches",
+      "presented_at_ms": 2041,
+      "input_enabled_at_ms": 2041,
+      "rt_ms": 28,
+      "is_correct_first": true,
+      "result": "correct_first",
+      "wrong_count": 0,
+      "hint_count": 0,
+      "hint_level_max": 0,
+      "retry_count": 0,
+      "rt_after_help_ms": null,
+      "error_type": [],
+      "extra": {
+        "current_rule": "count",
+        "prev_rule": "count",
+        "is_switch": false,
+        "trials_since_shift": 3,
+        "cue": "named",
+        "card": {
+          "color": "red",
+          "shape": "triangle",
+          "count": 2
+        },
+        "chosen_slot": 1
+      }
+    }
+  ]
+}

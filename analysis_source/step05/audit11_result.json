@@ -1,0 +1,349 @@
+{
+  "robot_game_logs": {
+    "rule_shift_with_switches.session": {
+      "format": "session_object",
+      "sessions": [
+        {
+          "metadata": {
+            "game_id": "rule_shift",
+            "grade": null,
+            "form_id": "B",
+            "level": 6,
+            "session_no_game": 1,
+            "session_no_overall": 1,
+            "status": "completed"
+          },
+          "grade_for_comparison": null,
+          "quality": "excluded",
+          "reasons": [
+            "fast"
+          ],
+          "pending": [],
+          "input_errors": [],
+          "counts": {
+            "played": 12,
+            "practice": 4,
+            "first_wrong": 7,
+            "hint_trials": 0,
+            "retry_trials": 0,
+            "final_success": 5
+          },
+          "raw_diagnostic": {
+            "n_trials": 12,
+            "accuracy_rate": 0.4166666666666667,
+            "hint_rate": 0.0,
+            "rt_median_ms": 28.0,
+            "max_load": 2,
+            "top_error_type": "other"
+          },
+          "eligible_metrics": null,
+          "comparison": [
+            {
+              "field": "n_trials",
+              "recorded": 12,
+              "computed": 12,
+              "difference": 0,
+              "status": "match"
+            },
+            {
+              "field": "accuracy_rate",
+              "recorded": 0.417,
+              "computed": 0.4166666666666667,
+              "difference": -0.0003333333333332966,
+              "status": "match"
+            },
+            {
+              "field": "hint_rate",
+              "recorded": 0,
+              "computed": 0.0,
+              "difference": 0.0,
+              "status": "match"
+            },
+            {
+              "field": "rt_median_ms",
+              "recorded": 28,
+              "computed": 28.0,
+              "difference": 0.0,
+              "status": "match"
+            },
+            {
+              "field": "max_load",
+              "recorded": 2,
+              "computed": 2,
+              "difference": 0,
+              "status": "match"
+            },
+            {
+              "field": "top_error_type",
+              "recorded": "other",
+              "computed": "other",
+              "difference": null,
+              "status": "match"
+            },
+            {
+              "field": "switch_cost_ms",
+              "recorded": -8,
+              "computed": null,
+              "difference": null,
+              "status": "missing"
+            },
+            {
+              "field": "passed",
+              "recorded": false,
+              "computed": false,
+              "difference": null,
+              "status": "match"
+            }
+          ]
+        }
+      ],
+      "legacy_analysis": null,
+      "status": null,
+      "conflicts": []
+    },
+    "seq_tap_abandoned.session": {
+      "format": "session_object",
+      "sessions": [
+        {
+          "metadata": {
+            "game_id": "seq_tap",
+            "grade": null,
+            "form_id": "B",
+            "level": 4,
+            "session_no_game": 1,
+            "session_no_overall": 1,
+            "status": "abandoned"
+          },
+          "grade_for_comparison": null,
+          "quality": "excluded",
+          "reasons": [
+            "abandoned",
+            "low_played",
+            "fast"
+          ],
+          "pending": [],
+          "input_errors": [],
+          "counts": {
+            "played": 2,
+            "practice": 2,
+            "first_wrong": 0,
+            "hint_trials": 0,
+            "retry_trials": 0,
+            "final_success": 2
+          },
+          "raw_diagnostic": {
+            "n_trials": 2,
+            "accuracy_rate": 1.0,
+            "hint_rate": 0.0,
+            "rt_median_ms": 6.0,
+            "max_load": 3,
+            "top_error_type": null
+          },
+          "eligible_metrics": null,
+          "comparison": [
+            {
+              "field": "n_trials",
+              "recorded": 2,
+              "computed": 2,
+              "difference": 0,
+              "status": "match"
+            },
+            {
+              "field": "accuracy_rate",
+              "recorded": 1,
+              "computed": 1.0,
+              "difference": 0.0,
+              "status": "match"
+            },
+            {
+              "field": "hint_rate",
+              "recorded": 0,
+              "computed": 0.0,
+              "difference": 0.0,
+              "status": "match"
+            },
+            {
+              "field": "rt_median_ms",
+              "recorded": null,
+              "computed": 6.0,
+              "difference": null,
+              "status": "missing"
+            },
+            {
+              "field": "max_load",
+              "recorded": 3,
+              "computed": 3,
+              "difference": 0,
+              "status": "match"
+            },
+            {
+              "field": "top_error_type",
+              "recorded": null,
+              "computed": null,
+              "difference": null,
+              "status": "missing"
+            },
+            {
+              "field": "passed",
+              "recorded": false,
+              "computed": false,
+              "difference": null,
+              "status": "match"
+            }
+          ]
+        }
+      ],
+      "legacy_analysis": null,
+      "status": null,
+      "conflicts": []
+    },
+    "seq_tap_completed.session": {
+      "format": "session_object",
+      "sessions": [
+        {
+          "metadata": {
+            "game_id": "seq_tap",
+            "grade": null,
+            "form_id": "B",
+            "level": 3,
+            "session_no_game": 1,
+            "session_no_overall": 1,
+            "status": "completed"
+          },
+          "grade_for_comparison": null,
+          "quality": "excluded",
+          "reasons": [
+            "fast"
+          ],
+          "pending": [],
+          "input_errors": [],
+          "counts": {
+            "played": 10,
+            "practice": 2,
+            "first_wrong": 3,
+            "hint_trials": 1,
+            "retry_trials": 2,
+            "final_success": 10
+          },
+          "raw_diagnostic": {
+            "n_trials": 10,
+            "accuracy_rate": 0.7,
+            "hint_rate": 0.1,
+            "rt_median_ms": 4.0,
+            "max_load": 3,
+            "top_error_type": "swap"
+          },
+          "eligible_metrics": null,
+          "comparison": [
+            {
+              "field": "n_trials",
+              "recorded": 10,
+              "computed": 10,
+              "difference": 0,
+              "status": "match"
+            },
+            {
+              "field": "accuracy_rate",
+              "recorded": 0.7,
+              "computed": 0.7,
+              "difference": 0.0,
+              "status": "match"
+            },
+            {
+              "field": "hint_rate",
+              "recorded": 0.1,
+              "computed": 0.1,
+              "difference": 0.0,
+              "status": "match"
+            },
+            {
+              "field": "rt_median_ms",
+              "recorded": 300,
+              "computed": 4.0,
+              "difference": -296.0,
+              "status": "different"
+            },
+            {
+              "field": "max_load",
+              "recorded": 3,
+              "computed": 3,
+              "difference": 0,
+              "status": "match"
+            },
+            {
+              "field": "top_error_type",
+              "recorded": "swap",
+              "computed": "swap",
+              "difference": null,
+              "status": "match"
+            },
+            {
+              "field": "passed",
+              "recorded": false,
+              "computed": false,
+              "difference": null,
+              "status": "match"
+            }
+          ]
+        }
+      ],
+      "legacy_analysis": null,
+      "status": null,
+      "conflicts": []
+    }
+  },
+  "game_status": {
+    "seq_tap": {
+      "synthetic_test": "passed in step09",
+      "robot_log": "checked",
+      "screen": "unverified"
+    },
+    "digit_back": {
+      "synthetic_test": "passed in step09",
+      "robot_log": "missing",
+      "screen": "unverified"
+    },
+    "sign_search": {
+      "synthetic_test": "passed in step09",
+      "robot_log": "missing",
+      "screen": "unverified"
+    },
+    "go_nogo": {
+      "synthetic_test": "passed in step09",
+      "robot_log": "missing",
+      "screen": "unverified"
+    },
+    "pattern_pick": {
+      "synthetic_test": "passed in step09",
+      "robot_log": "missing",
+      "screen": "unverified"
+    },
+    "rule_shift": {
+      "synthetic_test": "passed in step09",
+      "robot_log": "checked",
+      "screen": "unverified"
+    },
+    "word_pic": {
+      "synthetic_test": "passed in step09",
+      "robot_log": "missing",
+      "screen": "unverified"
+    },
+    "num_sense": {
+      "synthetic_test": "passed in step09",
+      "robot_log": "missing",
+      "screen": "unverified"
+    },
+    "sound_same": {
+      "synthetic_test": "passed in step09",
+      "robot_log": "missing",
+      "screen": "unverified"
+    },
+    "pic_match": {
+      "synthetic_test": "passed in step09",
+      "robot_log": "missing",
+      "screen": "unverified"
+    }
+  },
+  "legacy_format": "legacy_events",
+  "screen": "not available in supplied project"
+}

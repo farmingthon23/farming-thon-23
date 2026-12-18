@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head><base href="/child/games/g01/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>한걸음 놀이</title>
+<link rel="stylesheet" href="../common/game.css">
+</head>
+<body>
+<div id="app">
+  <div id="top" style="visibility:hidden">
+    <button id="homeBtn" title="게임 목록">🏠</button>
+    <span id="prog"></span>
+    <button id="hintBtn" disabled style="visibility:hidden">💡 힌트</button>
+    <button id="quitBtn">그만하기</button>
+  </div>
+  <div id="stage"></div>
+</div>
+<!-- 게임 공통 -->
+<script>
+const player=parent.currentPlayer();
+let progress=player.progress;
+window.EduAdapters={loadProgress:()=>progress,saveProgress:p=>{progress=p;},publish:(type,p)=>{
+ if(type==='game_end')parent.finishGame(p.session,player.queue);
+}};
+</script>
+<script src="../common/games-meta.js"></script>
+<script src="../common/engine.js"></script>
+<!-- 이 게임 -->
+<script src="./game.js"></script>
+<script src="../common/dev-robot.js"></script>
+<script>window.__GID = 'seq_tap'; EduEngine.boot('seq_tap');</script>
+</body>
+</html>

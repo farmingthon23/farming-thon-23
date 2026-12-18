@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.db
+*.pem
+*.key
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+*.zip
+analysis_source/step05/runs/
+analysis_source/step05/report05.json
+analysis_source/step06/model/calibration.json

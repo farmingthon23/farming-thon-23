@@ -24,6 +24,8 @@
     return global.MapLabels ? global.MapLabels.soften(text) : text;
   }
 
+  function safeUrl(value) { try { var u = new URL(value); return u.protocol === "https:" && !u.username && !u.password ? u.href : ""; } catch (_) { return ""; } }
+
   function savedKey(id) { return "sup:" + id; }
 
   function getJson(url) {
@@ -59,7 +61,7 @@
       howToApply: s.howToApply || null,
       contact: s.contact || null,
       sourceName: s.source || "",
-      sourceUrl: s.url || "",
+      sourceUrl: safeUrl(s.url),
       collectedAt: s.fetchedAt || collectedAt
     };
   }
@@ -82,7 +84,7 @@
         id: m.id, name: m.name, field: m.field, level: null, district: null,
         regions: m.regions || ["*"], grades: m.grades || GRADES,
         summary: m.target || null, target: m.target || null, content: null, howToApply: null, contact: null,
-        sourceName: m.sourceName || "", sourceUrl: m.sourceUrl || "", collectedAt: m.collectedAt || json.lastCollectedAt
+        sourceName: m.sourceName || "", sourceUrl: safeUrl(m.sourceUrl), collectedAt: m.collectedAt || json.lastCollectedAt
       };
     });
     return { real: false, regions: json.regions || [], grades: json.grades || GRADES, fields: json.fields || [], items: items, lastCollectedAt: json.lastCollectedAt || "" };
@@ -97,6 +99,7 @@
       })
       .catch(function (err) {
         console.warn("[support] supports.json 을 읽지 못해 mock.json 으로 대체합니다:", err);
+        if (!global.EDU_CONFIG || !global.EDU_CONFIG.USE_MOCK) throw err;
         return getJson(MOCK_URL).then(fromMock);
       });
   }

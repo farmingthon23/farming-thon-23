@@ -34,7 +34,7 @@
 
           <p class="e-error" id="login-error" role="alert"></p>
           <div class="e-auth__actions">
-            <button class="e-btn e-btn--yellow e-btn--kid e-btn--block" type="submit">들어가기</button>
+            <label>입장 PIN<input class="e-input" id="child-pin" type="password" inputmode="numeric"></label><button class="e-btn e-btn--yellow e-btn--kid e-btn--block" type="submit">들어가기</button>
             <button class="e-btn e-btn--line e-btn--kid e-btn--block" id="login-demo" type="button">구경하러 가기 (데모)</button>
           </div>
         </form>
@@ -72,7 +72,7 @@
         location.href = "../child/play/index.html";
       }
 
-      document.getElementById("login-form").addEventListener("submit", function (event) {
+      document.getElementById("login-form").addEventListener("submit", async function (event) {
         event.preventDefault();
         errorBox.textContent = "";
         // 빈칸 오류: 아이디가 비어 있으면 쉬운 말로 안내하고 들어가지 않는다.
@@ -81,14 +81,14 @@
         ])) return;
         if (!EDU_CONFIG.USE_MOCK) {
           // TODO: EDU_CONFIG.API_BASE_URL 로 실제 아동 로그인 API 호출
-          errorBox.textContent = "실제 API 로그인은 아직 연결되지 않았습니다. (USE_MOCK=true 에서 사용하세요)";
+          try{await BridgeApi('auth/child-login',{childId:input.value,pin:document.getElementById('child-pin').value});location.href='../child/play/index.html';}catch(e){errorBox.textContent='아이디와 PIN 또는 보호자 동의를 확인해 주세요.';}
           return;
         }
         enter(input.value);
       });
 
       document.getElementById("login-demo").addEventListener("click", function () {
-        enter(EduSession.DEMO_CHILD_ID);
+        location.href="./child-signup.html";
       });
     })();
   </script>
