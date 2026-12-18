@@ -191,3 +191,361 @@ button {
   color: var(--color-primary);
   text-decoration: underline;
 }
+
+/* ==========================================================================
+   E안 공통 토큰·부품 (접두어: --e-*, .e-*)  ※ 1번만 정의하고 모든 E안 화면이 재사용한다.
+   적용 방법: <body class="e-body">. 기존 .btn / .form-* 은 그대로 둔다. (admin 등 영향 없음)
+   ========================================================================== */
+:root {
+  --e-text: #1E2530;
+  --e-text2: #3D4859;
+  --e-muted: #5F6B7A;
+  --e-accent: #2B4C8C;
+  --e-accent-strong: #1D3566;
+  --e-accent-subtle: #EEF2FA;
+  --e-yellow: #F4C24E;
+  --e-yellow-subtle: #FFF6DC;
+  --e-surface: #FCFDFE;
+  --e-page-soft: #EEF3FB;
+  --e-strip: #EDEFF3;
+  --e-border: #E3E7ED;
+  --e-border-strong: #B8C2CF;
+  --e-sky: #DCEAF9;
+  --e-butter: #FFF1CC;
+  --e-mint: #DCF0E8;
+  --e-ink: #1B2130;
+  --e-footer: #23262B;
+  --e-danger: #B42318;
+
+  --e-r-btn: 12px;
+  --e-r-card: 24px;
+  /* 간격: 4배수 */
+  --e-s1: 4px;
+  --e-s2: 8px;
+  --e-s3: 12px;
+  --e-s4: 16px;
+  --e-s6: 24px;
+  --e-s8: 32px;
+  --e-s12: 48px;
+  --e-s16: 64px;
+
+  --e-font: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", sans-serif;
+}
+
+.e-body {
+  margin: 0;
+  background: var(--e-surface);
+  color: var(--e-text);
+  font-family: var(--e-font);
+  font-size: 16px;
+  line-height: 1.7;
+  font-weight: 400;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+.e-body h1,
+.e-body h2,
+.e-body h3 {
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.e-body :focus-visible {
+  outline: 3px solid var(--e-accent);
+  outline-offset: 2px;
+}
+
+.e-body .e-on-dark :focus-visible {
+  outline-color: var(--e-yellow);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .e-body *,
+  .e-body *::before,
+  .e-body *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.e-wrap {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--e-s6);
+}
+
+.e-muted { color: var(--e-muted); }
+.e-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* 버튼 h52: primary / yellow / line / ghost */
+.e-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--e-s2);
+  height: 52px;
+  padding: 0 var(--e-s6);
+  border: 2px solid transparent;
+  border-radius: var(--e-r-btn);
+  background: transparent;
+  color: var(--e-text);
+  font: inherit;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+.e-btn--primary { background: var(--e-accent); color: #fff; }
+.e-btn--primary:hover { background: var(--e-accent-strong); }
+.e-btn--yellow { background: var(--e-yellow); color: var(--e-ink); }
+.e-btn--yellow:hover { background: #E8B53A; }
+.e-btn--line { border-color: var(--e-accent); color: var(--e-accent); background: #fff; }
+.e-btn--line:hover { background: var(--e-accent-subtle); }
+.e-btn--ghost { color: var(--e-text2); }
+.e-btn--ghost:hover { background: var(--e-accent-subtle); }
+.e-btn--block { display: flex; width: 100%; }
+.e-btn--kid { height: 64px; font-size: 1.125rem; }
+.e-btn[disabled],
+.e-btn[aria-disabled="true"] {
+  background: var(--e-strip);
+  border-color: var(--e-border);
+  color: var(--e-muted);
+  cursor: not-allowed;
+}
+
+/* 체크 = 노랑 원 + 남색 체크 */
+.e-check {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--e-s3);
+  min-height: 48px;
+  padding: var(--e-s2) 0;
+  cursor: pointer;
+}
+.e-check input {
+  position: absolute;
+  top: var(--e-s2);
+  left: 0;
+  width: 28px;
+  height: 28px;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+.e-check__box {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border: 2px solid var(--e-border-strong);
+  border-radius: 50%;
+  background: #fff;
+}
+.e-check__box::after {
+  content: "";
+  width: 6px;
+  height: 12px;
+  margin-top: -2px;
+  border: solid var(--e-accent-strong);
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
+  opacity: 0;
+}
+.e-check input:checked + .e-check__box { background: var(--e-yellow); border-color: var(--e-yellow); }
+.e-check input:checked + .e-check__box::after { opacity: 1; }
+.e-check input:focus-visible + .e-check__box { outline: 3px solid var(--e-accent); outline-offset: 2px; }
+
+/* 필터칩 h36 (선택 = ink) */
+.e-chips { display: flex; flex-wrap: wrap; gap: var(--e-s2); }
+.e-chip {
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  padding: 0 var(--e-s4);
+  border: 1px solid var(--e-border-strong);
+  border-radius: 18px;
+  background: #fff;
+  color: var(--e-text2);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.e-chip:hover { background: var(--e-accent-subtle); }
+.e-chip[aria-pressed="true"] { background: var(--e-ink); border-color: var(--e-ink); color: #fff; }
+
+/* 입력 h56 (아이 화면 h64) */
+.e-field { display: block; margin: 0 0 var(--e-s4); }
+.e-label { display: block; margin: 0 0 var(--e-s2); font-weight: 700; color: var(--e-text); }
+.e-input {
+  display: block;
+  width: 100%;
+  height: 56px;
+  padding: 0 var(--e-s4);
+  border: 1px solid var(--e-border-strong);
+  border-radius: var(--e-r-btn);
+  background: #fff;
+  color: var(--e-text);
+  font: inherit;
+}
+.e-input--kid { height: 64px; font-size: 1.125rem; }
+.e-input[aria-invalid="true"] { border-color: var(--e-danger); border-width: 2px; }
+.e-hint { margin: var(--e-s1) 0 0; font-size: 0.875rem; color: var(--e-muted); }
+.e-error { margin: var(--e-s1) 0 0; font-size: 0.875rem; font-weight: 700; color: var(--e-danger); }
+.e-error:empty { display: none; }
+.e-pwd { position: relative; }
+.e-pwd .e-input { padding-right: 96px; }
+.e-pwd__toggle {
+  position: absolute;
+  top: 50%;
+  right: var(--e-s2);
+  transform: translateY(-50%);
+  height: 40px;
+  padding: 0 var(--e-s3);
+  border: 0;
+  border-radius: var(--e-s2);
+  background: var(--e-accent-subtle);
+  color: var(--e-accent-strong);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+/* 섹션제목 26/700 + 하단 2px선 */
+.e-sec-title {
+  margin: 0 0 var(--e-s6);
+  padding-bottom: var(--e-s3);
+  border-bottom: 2px solid var(--e-ink);
+  font-size: 1.625rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* 홈카드: r24 + 우하단 68px 홈 안에 48px ink 원 화살표 */
+.e-home-card {
+  position: relative;
+  display: block;
+  min-height: 220px;
+  padding: var(--e-s8) var(--e-s8) 88px;
+  border-radius: var(--e-r-card);
+  background: var(--e-sky);
+  color: var(--e-text);
+  text-decoration: none;
+  overflow: hidden;
+}
+.e-home-card--butter { background: var(--e-butter); }
+.e-home-card--mint { background: var(--e-mint); }
+.e-home-card__title { margin: 0 0 var(--e-s2); font-size: 1.375rem; font-weight: 700; }
+.e-home-card__desc { margin: 0; color: var(--e-text2); }
+.e-home-card__notch {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 68px;
+  height: 68px;
+  border-top-left-radius: var(--e-r-card);
+  background: var(--e-notch-bg, var(--e-surface));
+}
+.e-home-card__arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--e-ink);
+  color: #fff;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+/* 흰 패널 r24 / 필터칩 옆 작은 배지 / 안내 박스 */
+.e-panel {
+  padding: var(--e-s8);
+  border: 1px solid var(--e-border);
+  border-radius: var(--e-r-card);
+  background: #fff;
+}
+.e-tag {
+  display: inline-block;
+  padding: 0 var(--e-s2);
+  border-radius: var(--e-s1);
+  background: var(--e-strip);
+  color: var(--e-text2);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.8;
+}
+.e-tag--yellow { background: var(--e-yellow-subtle); color: var(--e-ink); }
+.e-ph { color: var(--e-muted); }
+
+/* 로그인·가입 화면 공통 (page-soft 바탕, 가운데 제목, 유형카드, 흰 패널 r24) */
+.e-auth { min-height: 100vh; padding: var(--e-s8) var(--e-s4) var(--e-s16); background: var(--e-page-soft); }
+.e-auth__in { max-width: 520px; margin: 0 auto; }
+.e-auth__back { display: inline-block; padding: var(--e-s2) 0; color: var(--e-accent); font-weight: 500; text-decoration: underline; }
+.e-auth__title { margin: var(--e-s4) 0 var(--e-s2); text-align: center; font-size: 2rem; }
+.e-auth__sub { margin: 0 0 var(--e-s6); text-align: center; color: var(--e-text2); }
+.e-types { display: grid; grid-template-columns: 1fr 1fr; gap: var(--e-s3); margin: 0 0 var(--e-s6); }
+.e-type {
+  display: block;
+  padding: var(--e-s4);
+  border: 2px solid var(--e-border);
+  border-radius: var(--e-r-card);
+  background: #fff;
+  color: var(--e-text2);
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+.e-type small { display: block; font-size: 0.875rem; font-weight: 400; color: var(--e-muted); }
+.e-type:hover { border-color: var(--e-border-strong); }
+.e-type[aria-current="page"] { border-color: var(--e-ink); background: var(--e-yellow-subtle); color: var(--e-ink); }
+.e-auth__actions { display: grid; gap: var(--e-s3); margin-top: var(--e-s6); }
+.e-auth__links { margin: var(--e-s6) 0 0; text-align: center; color: var(--e-text2); }
+.e-auth__links a { color: var(--e-accent); font-weight: 500; text-decoration: underline; }
+.e-auth--kid { font-size: 1.125rem; }
+.e-auth--kid .e-label { font-size: 1.125rem; }
+.e-speak {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--e-s2);
+  height: 44px;
+  margin: 0 0 var(--e-s4);
+  padding: 0 var(--e-s4);
+  border: 2px solid var(--e-accent);
+  border-radius: var(--e-r-btn);
+  background: #fff;
+  color: var(--e-accent-strong);
+  font: inherit;
+  font-weight: 700;
+}
+.e-speak:hover { background: var(--e-accent-subtle); }
+.e-notice { padding: var(--e-s4); border-radius: var(--e-r-btn); background: var(--e-accent-subtle); color: var(--e-text2); }
+
+/* 모바일: 1열 */
+@media (max-width: 767px) {
+  .e-panel { padding: var(--e-s6) var(--e-s4); }
+  .e-sec-title { font-size: 1.375rem; }
+  .e-auth__title { font-size: 1.625rem; }
+}

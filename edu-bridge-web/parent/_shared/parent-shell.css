@@ -1,0 +1,156 @@
+/*
+ * 보호자 공통 상단(기관띠 + 헤더) · 하단(footer, 모바일 탭바) 스타일. (접두어: .e-top-*, .e-hdr-*, .e-ftr-*, .e-tabbar-*)
+ * parent/_shared/parent-nav.js 가 마크업을 주입한다. 토큰은 shared/common.css 의 --e-* 를 쓴다.
+ * feed/care 는 서로를 참조하지 않고 이 공통 파일만 공유한다.
+ */
+.e-top-strip {
+  background: var(--e-strip);
+  border-bottom: 1px solid var(--e-border);
+}
+.e-top-strip__in {
+  display: flex;
+  align-items: center;
+  gap: var(--e-s3);
+  height: 48px;
+  font-size: 0.8125rem;
+  color: var(--e-text2);
+}
+.e-top-strip__logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  padding: 0 var(--e-s3);
+  border: 1px dashed var(--e-border-strong);
+  border-radius: var(--e-s1);
+  background: #fff;
+  color: var(--e-muted);
+  font-weight: 500;
+}
+
+.e-hdr {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #fff;
+  border-bottom: 1px solid var(--e-border);
+}
+.e-hdr__in {
+  display: flex;
+  align-items: center;
+  gap: var(--e-s6);
+  height: 80px;
+}
+.e-hdr__brand {
+  flex: none;
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: var(--e-accent-strong);
+  text-decoration: none;
+}
+.e-hdr__menu {
+  display: flex;
+  flex: 1;
+  gap: var(--e-s2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.e-hdr__menu a {
+  display: block;
+  padding: var(--e-s2) var(--e-s3);
+  border-radius: var(--e-r-btn);
+  color: var(--e-text2);
+  font-weight: 500;
+  text-decoration: none;
+}
+.e-hdr__menu a:hover { background: var(--e-accent-subtle); }
+.e-hdr__menu a[aria-current="page"] { color: var(--e-accent-strong); font-weight: 700; }
+.e-hdr__user {
+  display: flex;
+  align-items: center;
+  gap: var(--e-s2);
+  margin-left: auto;
+  font-size: 0.9375rem;
+}
+.e-hdr__saved {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--e-s1);
+  height: 40px;
+  padding: 0 var(--e-s3);
+  border-radius: var(--e-r-btn);
+  color: var(--e-text2);
+  font-weight: 500;
+  text-decoration: none;
+}
+.e-hdr__saved:hover { background: var(--e-accent-subtle); }
+.e-hdr__name { color: var(--e-text); font-weight: 700; white-space: nowrap; }
+.e-hdr__logout {
+  height: 40px;
+  padding: 0 var(--e-s3);
+  border: 1px solid var(--e-border-strong);
+  border-radius: var(--e-r-btn);
+  background: #fff;
+  color: var(--e-text2);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.e-hdr__logout:hover { background: var(--e-accent-subtle); }
+
+.e-ftr {
+  margin-top: var(--e-s16);
+  background: var(--e-footer);
+  color: #D5D9E0;
+  font-size: 0.875rem;
+}
+.e-ftr__in { padding-top: var(--e-s8); padding-bottom: var(--e-s8); }
+.e-ftr__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--e-s2) var(--e-s6);
+  margin: 0 0 var(--e-s4);
+  padding: 0;
+  list-style: none;
+}
+.e-ftr__links a { display: inline-block; padding: var(--e-s1) 0; color: #fff; text-decoration: underline; }
+.e-ftr__note { margin: 0; color: #AEB5C0; }
+
+.e-tabbar { display: none; }
+
+@media (max-width: 767px) {
+  .e-wrap { padding: 0 var(--e-s4); }
+  .e-hdr__in { height: 64px; gap: var(--e-s3); }
+  .e-hdr__menu { display: none; }
+  .e-hdr__brand { font-size: 1.125rem; }
+  .e-hdr__saved-text { display: none; }
+  .e-hdr__name { max-width: 120px; overflow: hidden; text-overflow: ellipsis; }
+  .e-ftr { margin-bottom: 0; }
+  .e-has-tabbar { padding-bottom: 72px; }
+  .e-tabbar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 100;
+    display: flex;
+    height: 64px;
+    background: #fff;
+    border-top: 1px solid var(--e-border);
+  }
+  .e-tabbar a {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--e-muted);
+    font-weight: 500;
+    text-decoration: none;
+  }
+  .e-tabbar a[aria-current="page"] {
+    color: var(--e-accent-strong);
+    font-weight: 700;
+    box-shadow: inset 0 3px 0 var(--e-yellow);
+  }
+}

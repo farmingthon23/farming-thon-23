@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edu Bridge · 우리 동네 교육기관</title>
+  <link rel="stylesheet" href="../../shared/common.css">
+  <link rel="stylesheet" href="../_shared/parent-shell.css">
+  <link rel="stylesheet" href="./map.css">
+</head>
+<body class="e-body" data-e-root="../../" data-parent-tab="map">
+  <main class="e-wrap map-main">
+    <h1 class="e-sec-title">우리 동네 교육기관</h1>
+
+    <div class="map-layout">
+      <section class="map-side" aria-label="기관 검색과 목록">
+        <form class="map-search" id="map-search-form" role="search">
+          <label class="e-sr-only" for="map-q">기관 이름 검색</label>
+          <input class="e-input" id="map-q" type="search" placeholder="기관 이름 검색" autocomplete="off">
+          <button class="e-btn e-btn--primary" type="submit">검색</button>
+        </form>
+        <div class="e-chips" id="map-chips" role="group" aria-label="기관 종류"></div>
+        <p class="map-count" id="map-count" role="status" aria-live="polite"></p>
+        <ol class="map-list" id="map-list"></ol>
+      </section>
+
+      <section class="map-view" aria-label="지도">
+        <div class="map-canvas" id="map-canvas">
+          <p class="map-canvas__badge">[지도 자리 · 추후 지도 서비스 연결]</p>
+          <div class="map-pins" id="map-pins"></div>
+        </div>
+
+        <article class="map-detail" id="map-detail" hidden aria-live="polite">
+          <button class="map-detail__close e-btn e-btn--ghost" id="map-detail-close" type="button" aria-label="상세 닫기">닫기</button>
+          <span class="e-tag" id="map-detail-type"></span>
+          <h2 class="map-detail__name" id="map-detail-name"></h2>
+          <p class="map-detail__row e-muted" id="map-detail-address"></p>
+          <p class="map-detail__row e-muted" id="map-detail-hours"></p>
+          <div class="map-detail__actions">
+            <button class="e-btn e-btn--primary" id="map-route" type="button">길찾기</button>
+            <button class="e-btn e-btn--line" id="map-save" type="button" aria-pressed="false">저장하기</button>
+          </div>
+          <p class="map-detail__status" id="map-detail-status" role="status"></p>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <script src="../../shared/config.js"></script>
+  <script src="../../shared/event-bus.js"></script>
+  <script src="../../shared/session.js"></script>
+  <script src="../_shared/contract.js"></script>
+  <script src="../_shared/parent-nav.js"></script>
+  <script src="./map.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Edu Bridge · 보호자 로그인</title>
+  <link rel="stylesheet" href="../shared/common.css">
+</head>
+<body class="e-body">
+  <main class="e-auth">
+    <div class="e-auth__in">
+      <a class="e-auth__back" href="../index.html">← 시작 페이지</a>
+      <h1 class="e-auth__title">보호자 로그인</h1>
+      <p class="e-auth__sub">우리 동네 교육·돌봄 지원 정보를 확인해요.</p>
+
+      <nav class="e-types" aria-label="이용 유형">
+        <a class="e-type" href="./child-login.html">아이<small>놀이 시작</small></a>
+        <a class="e-type" href="./parent-login.html" aria-current="page">보호자<small>지원 정보</small></a>
+      </nav>
+
+      <section class="e-panel" aria-labelledby="pl-title">
+        <h2 id="pl-title" class="e-w7" style="margin:0 0 24px;font-size:1.25rem">로그인</h2>
+        <form id="login-form" novalidate>
+          <div class="e-field">
+            <label class="e-label" for="login-nickname">보호자 닉네임</label>
+            <input class="e-input" id="login-nickname" type="text" maxlength="20" autocomplete="nickname" placeholder="예: 하늘맘" aria-describedby="err-nickname">
+            <p class="e-error" id="err-nickname"></p>
+          </div>
+          <div class="e-field">
+            <label class="e-label" for="login-password">비밀번호</label>
+            <div class="e-pwd">
+              <input class="e-input" id="login-password" type="password" autocomplete="current-password" aria-describedby="err-password">
+              <button class="e-pwd__toggle" type="button" data-pwd-toggle="login-password">보기</button>
+            </div>
+            <p class="e-error" id="err-password"></p>
+          </div>
+
+          <p class="e-error" id="login-error" role="alert"></p>
+          <div class="e-auth__actions">
+            <button class="e-btn e-btn--primary e-btn--block" type="submit">로그인</button>
+            <button class="e-btn e-btn--line e-btn--block" id="login-demo" type="button">데모로 둘러보기</button>
+          </div>
+        </form>
+      </section>
+
+      <p class="e-auth__links">처음이신가요? <a href="./parent-signup.html">보호자 가입·연동</a></p>
+    </div>
+  </main>
+
+  <script src="../shared/config.js"></script>
+  <script src="../shared/session.js"></script>
+  <script src="../shared/e-auth.js"></script>
+  <script>
+    (function () {
+      "use strict";
+
+      var form = document.getElementById("login-form");
+      var nickname = document.getElementById("login-nickname");
+      var errorBox = document.getElementById("login-error");
+      var FEED = "../parent/feed/index.html";
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        errorBox.textContent = "";
+
+        // 빈칸 오류: 비어 있는 칸마다 안내하고 로그인하지 않는다.
+        var filled = EduAuthUi.validateRequired([
+          { id: "login-nickname", errId: "err-nickname", message: "보호자 닉네임을 입력해 주세요." },
+          { id: "login-password", errId: "err-password", message: "비밀번호를 입력해 주세요." }
+        ]);
+        if (!filled) return;
+
+        if (!EDU_CONFIG.USE_MOCK) {
+          // TODO(USE_MOCK=false): HTTPS 로 EDU_CONFIG.API_BASE_URL 의 로그인 API 에 보낸다. 비밀번호는 브라우저에 저장하지 않는다.
+          errorBox.textContent = "실제 API 로그인은 아직 연결되지 않았습니다. (USE_MOCK=true 에서 사용하세요)";
+          return;
+        }
+
+        // USE_MOCK=true: 비밀번호는 확인·저장하지 않는다. 가입한 세션이 있으면 닉네임만 대조한다.
+        var session = EduSession.get();
+        if (!session.isDemo && session.parent.nickname !== nickname.value.trim()) {
+          errorBox.textContent = "가입한 닉네임과 달라요. 다시 확인하거나 데모로 둘러보세요.";
+          return;
+        }
+        location.href = FEED;
+      });
+
+      // Show Preview 용 데모: 입력 없이 데모 세션(demo-child)으로 메인을 연다.
+      document.getElementById("login-demo").addEventListener("click", function () {
+        location.href = FEED;
+      });
+    })();
+  </script>
+</body>
+</html>

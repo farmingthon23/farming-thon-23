@@ -1,6 +1,9 @@
 {
+  "intro": "몰라서, 혹은 망설여져서 건너지 못한 지원까지.",
+  "weeklyPlay": { "done": null, "total": 5 },
   "items": [
-    { "id": "feed-1", "title": "샘플 숏폼 1", "description": "피드 목업 데이터입니다." },
-    { "id": "feed-2", "title": "샘플 숏폼 2", "description": "자유롭게 교체하세요." }
+    { "id": "feed-1", "title": "[예시] 숏폼 제목 1", "description": "[예시] 1분 영상 설명이 들어갈 자리입니다." },
+    { "id": "feed-2", "title": "[예시] 숏폼 제목 2", "description": "[예시] 1분 영상 설명이 들어갈 자리입니다." },
+    { "id": "feed-3", "title": "[예시] 숏폼 제목 3", "description": "[예시] 1분 영상 설명이 들어갈 자리입니다." }
   ]
 }

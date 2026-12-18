@@ -5,12 +5,71 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Edu Bridge · 메인 (보호자 숏폼 피드)</title>
   <link rel="stylesheet" href="../../shared/common.css">
+  <link rel="stylesheet" href="../_shared/parent-shell.css">
   <link rel="stylesheet" href="./feed.css">
 </head>
-<body data-parent-tab="feed">
-  <main class="container stack">
-    <h1>메인 · 숏폼 피드</h1>
-    <ul class="feed-list" id="feed-list"></ul>
+<body class="e-body" data-e-root="../../" data-parent-tab="feed">
+  <div class="feed-intro">
+    <div class="e-wrap">
+      <p class="feed-intro__text" id="feed-intro">몰라서, 혹은 망설여져서 건너지 못한 지원까지.</p>
+    </div>
+  </div>
+
+  <main class="e-wrap feed-main">
+    <h1 class="e-sr-only">보호자 메인</h1>
+
+    <div class="feed-grid">
+      <section class="feed-banner e-on-dark" aria-roledescription="carousel" aria-label="숏폼 배너">
+        <div class="feed-banner__thumb" role="img" aria-label="9:16 영상 썸네일 자리">
+          <span>[9:16 썸네일]</span>
+        </div>
+        <div class="feed-banner__body">
+          <span class="e-tag e-tag--yellow">숏폼</span>
+          <h2 class="feed-banner__title" id="feed-banner-title">불러오는 중...</h2>
+          <p class="feed-banner__desc" id="feed-banner-desc"></p>
+          <div class="feed-banner__actions">
+            <button class="e-btn e-btn--yellow" id="feed-play" type="button">1분 영상 보기</button>
+            <button class="e-btn feed-btn-onaccent" id="feed-all-toggle" type="button" aria-expanded="false" aria-controls="feed-all">전체 피드 보기</button>
+          </div>
+          <p class="feed-banner__status" id="feed-status" role="status"></p>
+          <div class="feed-dots" id="feed-dots" role="group" aria-label="배너 선택"></div>
+        </div>
+      </section>
+
+      <aside class="feed-child" aria-labelledby="feed-child-title">
+        <h2 id="feed-child-title" class="feed-child__title">연동된 자녀</h2>
+        <div class="e-chips" id="feed-child-tabs" role="group" aria-label="자녀 선택"></div>
+        <p class="feed-child__label">이번 주 놀이 참여 <strong id="feed-week-text">n/5</strong></p>
+        <div class="feed-week" id="feed-week" role="img" aria-label="이번 주 놀이 참여 n/5"></div>
+        <a class="e-btn e-btn--line e-btn--block" href="../../auth/parent-signup.html">자녀 계정 관리</a>
+      </aside>
+    </div>
+
+    <section id="feed-all" class="feed-all" hidden aria-label="전체 피드">
+      <h2 class="e-sec-title">전체 피드</h2>
+      <ul class="feed-list" id="feed-list"></ul>
+    </section>
+
+    <section class="feed-cards" aria-labelledby="feed-cards-title">
+      <h2 id="feed-cards-title" class="e-sec-title">바로가기</h2>
+      <div class="feed-cards__grid">
+        <a class="e-home-card" href="../map/index.html">
+          <h3 class="e-home-card__title">우리 동네 교육기관</h3>
+          <p class="e-home-card__desc">가까운 교육·돌봄 기관을 지도에서 찾아봐요.</p>
+          <span class="e-home-card__notch" aria-hidden="true"><span class="e-home-card__arrow">→</span></span>
+        </a>
+        <a class="e-home-card e-home-card--butter" href="../support/index.html">
+          <h3 class="e-home-card__title">30초 체크</h3>
+          <p class="e-home-card__desc">지역·학년·관심 분야만 고르면 받을 수 있는 지원을 찾아 드려요.</p>
+          <span class="e-home-card__notch" aria-hidden="true"><span class="e-home-card__arrow">→</span></span>
+        </a>
+        <a class="e-home-card e-home-card--mint" href="../care/index.html">
+          <h3 class="e-home-card__title">학습 성향 요약과 가정 코칭</h3>
+          <p class="e-home-card__desc">놀이 기록을 바탕으로 집에서 해 볼 수 있는 응원 방법을 확인해요.</p>
+          <span class="e-home-card__notch" aria-hidden="true"><span class="e-home-card__arrow">→</span></span>
+        </a>
+      </div>
+    </section>
   </main>
 
   <script src="../../shared/config.js"></script>

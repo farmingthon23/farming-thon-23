@@ -5,87 +5,441 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Edu Bridge · 보호자 가입·연동</title>
   <link rel="stylesheet" href="../shared/common.css">
+  <link rel="stylesheet" href="../parent/_shared/parent-shell.css">
+  <style>
+    /* 이 페이지 전용 스타일 (접두어 su-). 360px 단일 열 → PC 에서는 가운데 정렬된 최대 640px 폼. */
+    .su-page {
+      --su-navy: #0F2537;
+      --su-teal: #0F766E;
+      --su-teal-soft: #E6F4F2;
+      --su-line: #C9D3DB;
+      --su-error: #B42318;
+      --su-radius: 6px;
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 16px 16px 48px;
+      color: var(--su-navy);
+    }
+    .su-page h1 { font-size: 1.5rem; line-height: 1.3; margin: 8px 0 8px; color: var(--su-navy); }
+    .su-lead { margin: 0 0 20px; color: #3A4D5C; }
+    .su-back { display: inline-block; padding: 8px 0; color: var(--su-teal); text-decoration: underline; }
+    .su-form { display: block; }
+    .su-section {
+      border: 1px solid var(--su-line);
+      border-radius: var(--su-radius);
+      background: #fff;
+      padding: 16px;
+      margin: 0 0 16px;
+    }
+    .su-section > h2 {
+      font-size: 1.0625rem;
+      margin: 0 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--su-navy);
+      color: var(--su-navy);
+    }
+    .su-field { display: block; margin: 0 0 16px; }
+    .su-field:last-child { margin-bottom: 0; }
+    .su-label { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 6px; font-weight: 700; }
+    .su-badge {
+      display: inline-block;
+      padding: 1px 8px;
+      border-radius: 4px;
+      font-size: 0.75rem;
+      line-height: 1.6;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .su-badge-required { background: var(--su-navy); color: #fff; }
+    .su-badge-optional { background: #fff; color: var(--su-teal); border: 1px solid var(--su-teal); }
+    .su-input {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      min-height: 48px;
+      padding: 10px 12px;
+      border: 1px solid #8795A1;
+      border-radius: var(--su-radius);
+      background: #fff;
+      color: var(--su-navy);
+      font: inherit;
+    }
+    .su-input:focus-visible,
+    .su-btn:focus-visible,
+    .su-details > summary:focus-visible,
+    .su-check input:focus-visible,
+    .su-error-link:focus-visible {
+      outline: 3px solid var(--su-teal);
+      outline-offset: 2px;
+    }
+    .su-input[aria-invalid="true"] { border-color: var(--su-error); border-width: 2px; }
+    .su-hint { margin: 6px 0 0; font-size: 0.875rem; color: #4A5D6C; }
+    .su-field-error { margin: 6px 0 0; font-size: 0.875rem; font-weight: 700; color: var(--su-error); }
+    .su-field-error:empty { display: none; }
+    .su-row { display: flex; flex-direction: column; gap: 8px; }
+    .su-btn {
+      min-height: 48px;
+      padding: 10px 16px;
+      border-radius: var(--su-radius);
+      border: 1px solid var(--su-teal);
+      background: #fff;
+      color: var(--su-teal);
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .su-btn-primary { background: var(--su-teal); color: #fff; width: 100%; }
+    .su-btn:hover { filter: brightness(0.96); }
+    .su-details {
+      border: 1px solid var(--su-line);
+      border-radius: var(--su-radius);
+      background: var(--su-teal-soft);
+    }
+    .su-details > summary {
+      cursor: pointer;
+      padding: 12px 16px;
+      font-weight: 700;
+      color: var(--su-navy);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .su-details-body { padding: 0 16px 16px; }
+    .su-details-note { margin: 0 0 12px; font-size: 0.9375rem; color: var(--su-navy); }
+    .su-check {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 10px 12px;
+      margin: 0 0 8px;
+      background: #fff;
+      border: 1px solid var(--su-line);
+      border-radius: var(--su-radius);
+      cursor: pointer;
+    }
+    .su-check:last-child { margin-bottom: 0; }
+    .su-check input { flex: 0 0 auto; width: 24px; height: 24px; margin: 0; accent-color: var(--su-teal); }
+    .su-consent-box {
+      margin: 0 0 12px;
+      padding: 12px 16px;
+      border: 1px solid var(--su-teal);
+      border-left-width: 6px;
+      border-radius: var(--su-radius);
+      background: var(--su-teal-soft);
+    }
+    .su-consent-box p { margin: 0 0 8px; font-weight: 700; }
+    .su-consent-box ol { margin: 0; padding-left: 20px; }
+    .su-consent-box li { margin: 0 0 6px; }
+    .su-consent-box li:last-child { margin-bottom: 0; }
+    .su-error-summary {
+      margin: 0 0 16px;
+      padding: 12px 16px;
+      border: 2px solid var(--su-error);
+      border-radius: var(--su-radius);
+      background: #FEF3F2;
+      color: #7A271A;
+    }
+    .su-error-summary[hidden] { display: none; }
+    .su-error-summary strong { display: block; margin: 0 0 8px; }
+    .su-error-summary ul { margin: 0; padding-left: 20px; }
+    .su-error-link {
+      padding: 0;
+      border: 0;
+      background: none;
+      color: var(--su-error);
+      font: inherit;
+      text-decoration: underline;
+      text-align: left;
+      cursor: pointer;
+    }
+    .su-server-error { margin: 0 0 12px; color: var(--su-error); font-weight: 700; }
+    .su-server-error:empty { display: none; }
+    .su-foot { margin-top: 20px; text-align: center; color: #4A5D6C; }
+    .su-foot a { color: var(--su-teal); text-decoration: underline; }
+    @media (min-width: 768px) {
+      .su-page { padding: 32px 24px 64px; }
+      .su-page h1 { font-size: 1.75rem; }
+      .su-section { padding: 24px; }
+      .su-row { flex-direction: row; align-items: stretch; }
+      .su-row .su-input { flex: 1 1 auto; }
+      .su-row .su-btn { flex: 0 0 auto; }
+      .su-btn-primary { width: auto; min-width: 240px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .su-page *, .su-page *::before, .su-page *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
 </head>
-<body>
-  <main class="container stack">
-    <a class="form-back" href="../index.html">← 시작 페이지</a>
+<body class="e-body" data-e-root="../" data-parent-tab="signup">
+  <main class="su-page">
+    <a class="su-back" href="../index.html">← 시작 페이지</a>
     <h1>보호자 가입 · 아이 연동</h1>
-    <p class="text-muted">보호자 정보를 입력하고, 아이가 사용할 아이디를 만들어 연결하세요.</p>
+    <p class="su-lead">보호자 정보를 입력하고, 아이가 사용할 아이디를 만들어 연결하세요.</p>
 
-    <form id="signup-form" class="stack" novalidate>
-      <h2>보호자 정보</h2>
-      <label class="form-field">
-        <span class="form-label">닉네임</span>
-        <input class="form-input" id="parent-nickname" type="text" maxlength="20" autocomplete="nickname" placeholder="예: 하늘맘" required>
-      </label>
-      <label class="form-field">
-        <span class="form-label">지역</span>
-        <select class="form-input" id="parent-region">
-          <option value="">선택 안 함</option>
-          <option>서울</option><option>경기</option><option>인천</option>
-          <option>강원</option><option>충청</option><option>전라</option>
-          <option>경상</option><option>제주</option>
-        </select>
-      </label>
+    <form id="signup-form" class="su-form" novalidate>
+      <div id="signup-summary" class="su-error-summary" role="alert" tabindex="-1" hidden></div>
 
-      <h2>아동 아이디 등록</h2>
-      <label class="form-field">
-        <span class="form-label">아이 이름(별명) <span class="text-muted">· 선택</span></span>
-        <input class="form-input" id="child-name" type="text" maxlength="20" placeholder="예: 하늘이">
-      </label>
-      <div class="form-field">
-        <label class="form-label" for="child-id">아동용 아이디</label>
-        <div class="form-row">
-          <input class="form-input" id="child-id" type="text" maxlength="20" autocapitalize="none" autocomplete="off" placeholder="예: sky-kid" required>
-          <button class="btn btn-secondary" id="child-id-generate" type="button">자동 생성</button>
+      <section class="su-section" aria-labelledby="sec-parent">
+        <h2 id="sec-parent">보호자 정보</h2>
+        <div class="su-field">
+          <label class="su-label" for="parent-nickname">
+            보호자 닉네임 <span class="su-badge su-badge-required">필수</span>
+          </label>
+          <input class="su-input" id="parent-nickname" type="text" maxlength="20" autocomplete="nickname" placeholder="예: 하늘맘" required aria-describedby="err-nickname">
+          <p class="su-field-error" id="err-nickname"></p>
         </div>
-        <p class="form-hint">영문 소문자·숫자·하이픈(-) 3~20자. 아이는 이 아이디로 입장해요.</p>
-      </div>
+        <div class="su-field">
+          <label class="su-label" for="parent-region">
+            거주 지역(시·군·구) <span class="su-badge su-badge-required">필수</span>
+          </label>
+          <input class="su-input" id="parent-region" type="text" maxlength="30" autocomplete="address-level2" placeholder="예: [예시] 시·군·구" required aria-describedby="hint-region err-region">
+          <p class="su-hint" id="hint-region">우리 동네 지원 정보를 찾는 데만 사용해요. 상세 주소는 받지 않아요.</p>
+          <p class="su-field-error" id="err-region"></p>
+        </div>
+      </section>
 
-      <p class="form-error" id="signup-error" role="alert"></p>
-      <button class="btn" type="submit">가입하고 연동하기</button>
+      <section class="su-section" aria-labelledby="sec-child">
+        <h2 id="sec-child">아이 정보</h2>
+        <div class="su-field">
+          <label class="su-label" for="child-name">
+            아이 이름(별명) <span class="su-badge su-badge-optional">선택</span>
+          </label>
+          <input class="su-input" id="child-name" type="text" maxlength="20" placeholder="예: 하늘이">
+        </div>
+        <div class="su-field">
+          <label class="su-label" for="child-id">
+            아동용 아이디 <span class="su-badge su-badge-required">필수</span>
+          </label>
+          <div class="su-row">
+            <input class="su-input" id="child-id" type="text" maxlength="20" autocapitalize="none" autocomplete="off" placeholder="예: sky-kid" required aria-describedby="hint-child-id err-child-id">
+            <button class="su-btn" id="child-id-generate" type="button">자동 생성</button>
+          </div>
+          <p class="su-hint" id="hint-child-id">영문 소문자·숫자·하이픈(-) 3~20자. 아이는 이 아이디로 입장해요.</p>
+          <p class="su-field-error" id="err-child-id"></p>
+        </div>
+        <div class="su-field">
+          <label class="su-label" for="child-grade">
+            아이 학년 <span class="su-badge su-badge-required">필수</span>
+          </label>
+          <select class="su-input" id="child-grade" required aria-describedby="hint-grade err-grade">
+            <option value="">학년을 선택하세요</option>
+            <option value="1">초등 1학년</option>
+            <option value="2">초등 2학년</option>
+            <option value="3">초등 3학년</option>
+            <option value="4">초등 4학년</option>
+            <option value="5">초등 5학년</option>
+            <option value="6">초등 6학년</option>
+          </select>
+          <p class="su-hint" id="hint-grade">주민등록번호와 생년월일은 받지 않아요. 학년으로만 알맞은 정보를 찾아요.</p>
+          <p class="su-field-error" id="err-grade"></p>
+        </div>
+      </section>
+
+      <section class="su-section" aria-labelledby="sec-support">
+        <h2 id="sec-support">맞춤 지원 안내 받기</h2>
+        <details class="su-details" id="support-details">
+          <summary>
+            <span>무료 교육·돌봄 지원 추천 항목 열기</span>
+            <span class="su-badge su-badge-optional">선택</span>
+          </summary>
+          <div class="su-details-body">
+            <p class="su-details-note">선택하지 않아도 가입 가능하며, 무료 교육·돌봄 지원 제도 추천에만 활용됩니다.</p>
+            <label class="su-check">
+              <input type="checkbox" name="supportTags" value="edu-benefit">
+              <span>교육급여 · 방과후 자유수강권 또는 학습 바우처 이용(대상) 중</span>
+            </label>
+            <label class="su-check">
+              <input type="checkbox" name="supportTags" value="care-gap">
+              <span>맞벌이 · 한부모 등 방과후 돌봄 공백 지원 필요</span>
+            </label>
+            <label class="su-check">
+              <input type="checkbox" name="supportTags" value="mentoring">
+              <span>지자체 무료 기초 학습 · 독서 멘토링 정보 우선 추천 희망</span>
+            </label>
+          </div>
+        </details>
+      </section>
+
+      <section class="su-section" aria-labelledby="sec-consent">
+        <h2 id="sec-consent">법정대리인 동의</h2>
+        <div class="su-consent-box">
+          <p>동의 내용 요약</p>
+          <ol>
+            <li>만 14세 미만 아동의 놀이 기반 학습 행동 패턴 수집에 법정대리인으로서 동의합니다.</li>
+            <li>수집한 내용은 의학적 진단이 아니며, 지역 교육·지원 추천 참고용입니다.</li>
+            <li>수집 정보는 암호화해 저장하며, 동의는 언제든 철회할 수 있습니다.</li>
+          </ol>
+        </div>
+        <div class="su-field">
+          <label class="su-check" for="consent-signed">
+            <input type="checkbox" id="consent-signed" aria-describedby="err-consent">
+            <span>위 내용을 확인했으며 법정대리인으로서 동의합니다. <span class="su-badge su-badge-required">필수</span></span>
+          </label>
+          <p class="su-field-error" id="err-consent"></p>
+        </div>
+      </section>
+
+      <p class="su-server-error" id="signup-error" role="alert"></p>
+      <button class="su-btn su-btn-primary" type="submit">가입하고 연동하기</button>
     </form>
 
-    <p class="text-muted" style="text-align:center">
-      이미 연동했나요? <a href="../parent/feed/index.html" style="text-decoration:underline">메인으로 바로 가기</a>
+    <p class="su-foot">
+      이미 연동했나요? <a href="../parent/feed/index.html">메인으로 바로 가기</a>
     </p>
   </main>
 
   <script src="../shared/config.js"></script>
   <script src="../shared/session.js"></script>
+  <script src="../parent/_shared/parent-nav.js"></script>
   <script>
     (function () {
       "use strict";
 
       var form = document.getElementById("signup-form");
-      var errorBox = document.getElementById("signup-error");
+      var summary = document.getElementById("signup-summary");
+      var serverError = document.getElementById("signup-error");
       var idInput = document.getElementById("child-id");
+      var ID_PATTERN = /^[a-z0-9-]{3,20}$/;
+      var attempted = false;
+
+      // 필수 5개: 보호자 닉네임, 거주 지역, 아동 아이디, 학년, 동의. 문제가 있으면 안내 문구를, 없으면 빈 문자열을 돌려준다.
+      var FIELDS = [
+        {
+          id: "parent-nickname", err: "err-nickname",
+          check: function (el) { return el.value.trim() ? "" : "보호자 닉네임을 입력해 주세요."; }
+        },
+        {
+          id: "parent-region", err: "err-region",
+          check: function (el) { return el.value.trim() ? "" : "거주 지역(시·군·구)을 입력해 주세요."; }
+        },
+        {
+          id: "child-id", err: "err-child-id",
+          check: function (el) {
+            var v = el.value.trim().toLowerCase();
+            if (!v) return "아동용 아이디를 입력하거나 '자동 생성'을 눌러 주세요.";
+            return ID_PATTERN.test(v) ? "" : "아동용 아이디는 영문 소문자·숫자·하이픈(-) 3~20자로 입력해 주세요.";
+          }
+        },
+        {
+          id: "child-grade", err: "err-grade",
+          check: function (el) { return el.value ? "" : "아이 학년(초1~초6)을 선택해 주세요."; }
+        },
+        {
+          id: "consent-signed", err: "err-consent",
+          check: function (el) { return el.checked ? "" : "법정대리인 동의에 체크해 주세요."; }
+        }
+      ];
+
+      function setFieldError(field, message) {
+        var el = document.getElementById(field.id);
+        document.getElementById(field.err).textContent = message;
+        if (message) el.setAttribute("aria-invalid", "true");
+        else el.removeAttribute("aria-invalid");
+      }
+
+      // 모든 필수 항목을 검사하고, 빠진 항목마다 안내를 표시한다. 반환: 문제 목록.
+      function validate() {
+        var problems = [];
+        FIELDS.forEach(function (field) {
+          var message = field.check(document.getElementById(field.id));
+          setFieldError(field, message);
+          if (message) problems.push({ id: field.id, message: message });
+        });
+
+        summary.textContent = "";
+        if (problems.length) {
+          var title = document.createElement("strong");
+          title.textContent = "아래 " + problems.length + "개 항목을 확인해 주세요.";
+          var list = document.createElement("ul");
+          problems.forEach(function (p) {
+            var li = document.createElement("li");
+            var btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "su-error-link";
+            btn.textContent = p.message;
+            btn.addEventListener("click", function () { document.getElementById(p.id).focus(); });
+            li.appendChild(btn);
+            list.appendChild(li);
+          });
+          summary.appendChild(title);
+          summary.appendChild(list);
+          summary.hidden = false;
+        } else {
+          summary.hidden = true;
+        }
+        return problems;
+      }
+
+      // 첫 제출 시도 이후에는 입력할 때마다 안내가 바로 갱신된다.
+      FIELDS.forEach(function (field) {
+        var el = document.getElementById(field.id);
+        var evt = (el.type === "checkbox" || el.tagName === "SELECT") ? "change" : "input";
+        el.addEventListener(evt, function () { if (attempted) validate(); });
+      });
 
       document.getElementById("child-id-generate").addEventListener("click", function () {
         idInput.value = EduSession.generateChildId();
         idInput.focus();
+        if (attempted) validate();
       });
 
       form.addEventListener("submit", function (event) {
         event.preventDefault();
-        errorBox.textContent = "";
+        serverError.textContent = "";
+        attempted = true;
 
-        if (!EDU_CONFIG.USE_MOCK) {
-          // TODO: EDU_CONFIG.API_BASE_URL 로 실제 가입·연동 API 호출
-          errorBox.textContent = "실제 API 가입은 아직 연결되지 않았습니다. (USE_MOCK=true 에서 사용하세요)";
+        // 필수 항목이 하나라도 빠지면 아래 가입 처리로 넘어가지 않는다.
+        if (validate().length) {
+          summary.focus();
           return;
         }
 
+        var supportTags = Array.prototype.map.call(
+          form.querySelectorAll('input[name="supportTags"]:checked'),
+          function (box) { return box.value; }
+        );
+        var consentSignedAt = new Date().toISOString();
+
+        if (!EDU_CONFIG.USE_MOCK) {
+          // TODO(USE_MOCK=false): 아래 payload 를 HTTPS 로 POST /api/v1/auth/parent-signup (FastAPI) 에 보낸다.
+          //   - supportTags 는 서버로만 전송한다. 브라우저(localStorage 등)에는 저장하지 않는다.
+          //   - 서버가 supportTags 를 암호화해 Supabase 에 보관한다.
+          //   - 응답에서는 hasSupportFilter(boolean) 등 최소 정보만 받아 EduSession 에 반영한다.
+          //   - 주민등록번호·생년월일·점수·등급은 보내지도, 받지도 않는다.
+          //   payload 예시:
+          //   {
+          //     "nickname": "하늘맘",
+          //     "region": "[예시] 시·군·구",
+          //     "childId": "sky-kid",
+          //     "childName": "하늘이",            // 선택
+          //     "childGrade": 3,                  // 1~6 (초1~초6)
+          //     "supportTags": ["edu-benefit"],   // 선택. "edu-benefit" | "care-gap" | "mentoring"
+          //     "consentSigned": true,
+          //     "consentSignedAt": "2026-01-01T09:00:00.000Z"
+          //   }
+          serverError.textContent = "실제 API 가입은 아직 연결되지 않았습니다. (USE_MOCK=true 에서 사용하세요)";
+          return;
+        }
+
+        // USE_MOCK=true: supportTags 원문은 registerParent 안에서 hasSupportFilter(boolean) 계산에만 쓰이고 저장되지 않는다.
         var result = EduSession.registerParent(
           {
             nickname: document.getElementById("parent-nickname").value,
-            region: document.getElementById("parent-region").value
+            region: document.getElementById("parent-region").value,
+            consentSigned: document.getElementById("consent-signed").checked,
+            consentSignedAt: consentSignedAt,
+            supportTags: supportTags
           },
-          { id: idInput.value, name: document.getElementById("child-name").value }
+          {
+            id: idInput.value,
+            name: document.getElementById("child-name").value,
+            childGrade: Number(document.getElementById("child-grade").value)
+          }
         );
 
         if (!result.ok) {
-          errorBox.textContent = result.error;
+          serverError.textContent = result.error;
           return;
         }
         location.href = "../parent/feed/index.html";

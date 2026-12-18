@@ -1,0 +1,135 @@
+/* 보호자 지도 전용 스타일 (접두어: .map-*). 공통 토큰·부품은 shared/common.css 의 --e-* / .e-* 를 재사용한다. */
+.map-main { padding-top: var(--e-s8); }
+
+.map-layout { display: grid; grid-template-columns: 420px 1fr; gap: var(--e-s6); align-items: start; }
+
+/* 좌: 검색 + 종류칩 + 목록 */
+.map-side { display: flex; flex-direction: column; gap: var(--e-s3); min-width: 0; }
+.map-search { display: flex; gap: var(--e-s2); }
+.map-search .e-input { flex: 1; min-width: 0; }
+.map-search .e-btn { flex: none; padding: 0 var(--e-s4); }
+.map-count { margin: 0; color: var(--e-text2); font-size: 0.9375rem; }
+.map-list { display: flex; flex-direction: column; gap: var(--e-s2); max-height: 560px; margin: 0; padding: 0; overflow-y: auto; list-style: none; }
+.map-item {
+  display: flex;
+  gap: var(--e-s3);
+  width: 100%;
+  padding: var(--e-s3) var(--e-s4);
+  border: 1px solid var(--e-border);
+  border-radius: var(--e-r-btn);
+  background: #fff;
+  color: var(--e-text);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.map-item:hover { background: var(--e-accent-subtle); }
+.map-item[aria-current="true"] { border: 2px solid var(--e-ink); background: var(--e-yellow-subtle); }
+.map-item__no {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--e-accent);
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+.map-item[aria-current="true"] .map-item__no { background: var(--e-yellow); color: var(--e-ink); }
+.map-item__name { display: block; font-weight: 700; }
+.map-item__meta { display: block; font-size: 0.875rem; color: var(--e-muted); }
+.map-empty { padding: var(--e-s6) var(--e-s4); border: 1px dashed var(--e-border-strong); border-radius: var(--e-r-btn); color: var(--e-muted); text-align: center; }
+
+/* 우: 지도 + 번호핀 (네이버 지도형: 연한 지형, 도로, 물길) */
+.map-view { position: relative; min-width: 0; }
+.map-canvas {
+  position: relative;
+  height: 620px;
+  overflow: hidden;
+  border: 1px solid var(--e-border-strong);
+  border-radius: var(--e-r-card);
+  background-color: #EAF1E4;
+  background-image:
+    linear-gradient(115deg, transparent 0 46%, #FFFFFF 46% 49%, #F6D98B 49% 50%, #FFFFFF 50% 53%, transparent 53%),
+    linear-gradient(20deg, transparent 0 62%, #FFFFFF 62% 64%, transparent 64%),
+    linear-gradient(0deg, transparent 0 30%, #FFFFFF 30% 31.5%, transparent 31.5%),
+    linear-gradient(90deg, transparent 0 18%, #FFFFFF 18% 19.2%, transparent 19.2%),
+    linear-gradient(160deg, transparent 0 78%, #BFDDF0 78% 90%, transparent 90%),
+    linear-gradient(rgba(27, 33, 48, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(27, 33, 48, 0.04) 1px, transparent 1px);
+  background-size: auto, auto, auto, auto, auto, 48px 48px, 48px 48px;
+}
+.map-canvas__badge {
+  position: absolute;
+  top: var(--e-s3);
+  left: var(--e-s3);
+  margin: 0;
+  padding: var(--e-s1) var(--e-s3);
+  border-radius: var(--e-s2);
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--e-text2);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+.map-pins { position: absolute; inset: 0; }
+.map-pin {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 3px solid #fff;
+  border-radius: 50% 50% 50% 0;
+  background: var(--e-accent);
+  color: #fff;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 700;
+  box-shadow: 0 4px 10px rgba(27, 33, 48, 0.3);
+  transform: translate(-50%, -100%) rotate(-45deg);
+  cursor: pointer;
+}
+.map-pin span { transform: rotate(45deg); }
+.map-pin[aria-pressed="true"] { z-index: 2; width: 44px; height: 44px; background: var(--e-yellow); color: var(--e-ink); border-color: var(--e-ink); }
+.map-pin[hidden] { display: none; }
+
+/* 선택한 기관 상세카드 */
+.map-detail {
+  position: absolute;
+  left: var(--e-s4);
+  right: var(--e-s4);
+  bottom: var(--e-s4);
+  z-index: 3;
+  max-width: 420px;
+  padding: var(--e-s6);
+  border: 1px solid var(--e-border);
+  border-radius: var(--e-r-card);
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(27, 33, 48, 0.18);
+}
+.map-detail[hidden] { display: none; }
+.map-detail__close { position: absolute; top: var(--e-s2); right: var(--e-s2); height: 40px; padding: 0 var(--e-s3); }
+.map-detail__name { margin: var(--e-s2) 0; font-size: 1.25rem; }
+.map-detail__row { margin: 0; font-size: 0.9375rem; }
+.map-detail__actions { display: flex; gap: var(--e-s2); margin-top: var(--e-s4); }
+.map-detail__actions .e-btn { flex: 1; padding: 0 var(--e-s3); }
+.map-detail__status { margin: var(--e-s2) 0 0; min-height: 1.7em; color: var(--e-accent-strong); font-size: 0.875rem; font-weight: 500; }
+
+@media (max-width: 767px) {
+  .map-main { padding-top: var(--e-s6); }
+  .map-layout { grid-template-columns: 1fr; gap: var(--e-s4); }
+  /* 모바일 1열: 검색·칩 → 지도 → 목록 순서 */
+  .map-side { display: contents; }
+  .map-search { order: 1; }
+  .map-side .e-chips { order: 2; flex-wrap: nowrap; overflow-x: auto; padding-bottom: var(--e-s1); }
+  .map-view { order: 3; }
+  .map-count { order: 4; }
+  .map-list { order: 5; max-height: none; overflow: visible; }
+  .map-canvas { height: 360px; }
+  .map-detail { left: var(--e-s2); right: var(--e-s2); bottom: var(--e-s2); max-width: none; padding: var(--e-s4); }
+}

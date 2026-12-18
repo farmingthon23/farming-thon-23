@@ -15,7 +15,7 @@
       title.textContent = item.title;
 
       var desc = document.createElement("p");
-      desc.className = "text-muted";
+      desc.className = "e-muted";
       desc.textContent = item.description || "";
 
       li.appendChild(title);
