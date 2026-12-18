@@ -344,14 +344,21 @@ def normalize(api_key, spec, list_item, detail, today):
     source = "복지로(한국사회보장정보원 %s)" % ("중앙부처복지서비스" if api_key == "central" else "지자체복지서비스")
     if owner or dept:
         source += " · " + " ".join(x for x in (owner, dept) if x)
+    content = pick("content")
+    # 목록용 한 줄 요약: API 의 servDgst 를 그대로 쓰고, 없으면 content 앞 60자. (내용을 지어내지 않는다)
+    summary = list_item.get("servDgst") or d.get("servDgst")
+    if not summary and content:
+        flat = re.sub(r"\s+", " ", content).strip()
+        summary = flat[:60] + ("…" if len(flat) > 60 else "")
     return {
         "id": "%s-%s" % ("central" if api_key == "central" else "local", serv_id),
         "name": name,
         "level": level,
         "district": district,
         "category": category,
+        "summary": summary or None,
         "target": pick("target"),
-        "content": pick("content"),
+        "content": content,
         "howToApply": pick("howToApply"),
         "contact": pick("contact"),
         "url": make_link(pick("url")),
