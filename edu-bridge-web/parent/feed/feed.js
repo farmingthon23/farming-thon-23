@@ -54,6 +54,45 @@
     week.setAttribute("aria-label", "이번 주 놀이 참여 " + label);
   }
 
+  // ── 자녀 추가 (mock: EduSession.addChild) ────────────────────
+  (function setupAddChild() {
+    var toggle = document.getElementById("feed-add-toggle");
+    var form = document.getElementById("feed-add");
+    if (!toggle || !form) return;
+    var idEl = document.getElementById("add-id");
+    var errEl = document.getElementById("add-err");
+
+    function close() {
+      form.hidden = true;
+      form.reset();
+      errEl.textContent = "";
+      toggle.setAttribute("aria-expanded", "false");
+      toggle.focus();
+    }
+    toggle.addEventListener("click", function () {
+      if (!form.hidden) { close(); return; }
+      form.hidden = false;
+      toggle.setAttribute("aria-expanded", "true");
+      document.getElementById("add-name").focus();
+    });
+    document.getElementById("add-cancel").addEventListener("click", close);
+    document.getElementById("add-gen").addEventListener("click", function () {
+      idEl.value = EduSession.generateChildId();
+    });
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var res = EduSession.addChild({
+        id: idEl.value,
+        name: document.getElementById("add-name").value,
+        childGrade: Number(document.getElementById("add-grade").value)
+      });
+      if (!res.ok) { errEl.textContent = res.error; return; }
+      close();
+      renderChildren(null);
+      EduEventBus.emit("parent:child-changed", { childId: res.childId });
+    });
+  })();
+
   // ── 숏폼 배너 (3개 순환) ─────────────────────────────────────
   function show(i) {
     if (!items.length) return;

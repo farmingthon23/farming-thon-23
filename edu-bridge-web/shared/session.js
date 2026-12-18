@@ -180,6 +180,38 @@
     return saved ? { ok: true, childId: childId } : fail("브라우저 저장소를 사용할 수 없습니다.");
   };
 
+  /**
+   * 자녀 추가 (mock). 가입한 보호자 세션에 아이를 한 명 더 연결한다. 성공 시 {ok:true, childId}.
+   * child : { id, name?, childGrade }  최대 5명. 백엔드 연동 시 POST 로 교체한다.
+   */
+  global.EduSession.addChild = function (child) {
+    var childId = normalizeId(child && child.id);
+    var childName = String((child && child.name) || "").trim();
+    var childGrade = Number(child && child.childGrade);
+
+    if (!ID_PATTERN.test(childId)) return fail(ID_RULE_MESSAGE);
+    if (childId === DEMO_CHILD_ID) return fail(DEMO_CHILD_ID + " 는 데모용 예약 아이디입니다. 다른 아이디를 사용하세요.");
+    if (childName.length > 20) return fail("아이 이름은 20자 이내로 입력하세요.");
+    if (!isGrade(childGrade)) return fail("아이의 학년(초1~초6)을 선택하세요.");
+
+    var cur = get();
+    if (cur.children.length >= 5) return fail("자녀는 최대 5명까지 연결할 수 있어요.");
+    if (cur.children.some(function (c) { return c.id === childId; })) return fail("이미 연결된 아이디예요. 다른 아이디를 사용하세요.");
+
+    var children = cur.children.map(function (c) { return { id: c.id, name: c.name || "", grade: c.grade }; });
+    children.push({ id: childId, name: childName, grade: childGrade });
+
+    var saved = writeRaw(KEYS.SESSION, JSON.stringify({
+      parent: { nickname: cur.parent.nickname, region: cur.parent.region },
+      children: children,
+      activeChildId: childId,
+      consentSigned: cur.consentSigned,
+      consentSignedAt: cur.consentSignedAt,
+      hasSupportFilter: cur.hasSupportFilter
+    }));
+    return saved ? { ok: true, childId: childId } : fail("브라우저 저장소를 사용할 수 없습니다.");
+  };
+
   /** 아동 로그인 (mock). 보호자가 등록한 아이디 또는 데모 아이디만 허용. */
   global.EduSession.loginChild = function (id) {
     var childId = normalizeId(id);

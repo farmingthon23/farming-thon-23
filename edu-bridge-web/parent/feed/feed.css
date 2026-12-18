@@ -99,6 +99,10 @@
   background: #fff;
 }
 .feed-child__title { margin: 0; font-size: 1.25rem; }
+.feed-add-btn { align-self: flex-start; }
+.feed-add { padding: var(--e-s4); border: 1px solid var(--e-border); border-radius: var(--e-r-btn); }
+.feed-add__row { display: flex; gap: var(--e-s2); align-items: center; }
+.feed-add__row .e-input { flex: 1; min-width: 0; }
 .feed-child__label { margin: 0; color: var(--e-text2); }
 .feed-week { display: flex; gap: var(--e-s2); margin-bottom: var(--e-s2); }
 .feed-week__dot {
